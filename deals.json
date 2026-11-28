@@ -23,35 +23,15 @@
       "best": false
     },
     {
-      "brand": "El Pollo Loco",
-      "cat": "Chicken",
-      "color": "#e4002b",
-      "ic": "E",
-      "deal": "Buy 2 Sides, Get 1 Free",
-      "desc": "Buy two jumbo or extra-large holiday sides and get a third free in the app or at the register.",
-      "tags": [
-        "app"
-      ],
-      "value": 4,
-      "expires": "Through November 29, 2026",
-      "url": "https://www.elpolloloco.com/promotions",
-      "est_savings": 4,
-      "region": "West & Southwest",
-      "id": "cad9c186",
-      "isNew": true,
-      "endingSoon": true,
-      "expires_on": "2026-11-29",
-      "verified_on": "2026-11-28",
-      "best": false
-    },
-    {
       "brand": "Jamba",
       "cat": "Smoothies",
       "color": "#f68d2e",
       "ic": "J",
       "deal": "$5 Small Bananas Focker Smoothie",
-      "desc": "Get a small Banana Cream Pie smoothie for $5 with code FOCKER, in-store or online.",
-      "tags": [],
+      "desc": "Enter code FOCKER online or say it in store. Through Tuesday, December 1.",
+      "tags": [
+        "code"
+      ],
       "value": 3,
       "expires": "Through December 1, 2026",
       "url": "https://www.jamba.com/menu",
@@ -102,7 +82,7 @@
       "expires": "November 28, 2026 only",
       "est_savings": 7,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-11-28",
       "verified_on": "2026-11-28",
       "id": "da8998da"

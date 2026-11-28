@@ -199,25 +199,6 @@
 <div class="card">
   
   <div class="brandrow">
-    <div class="brand-ic" style="background:#e4002b"><span>E</span><img class="brand-logo" src="https://www.google.com/s2/favicons?domain=elpolloloco.com&amp;sz=128" alt="El Pollo Loco logo" loading="lazy" onerror="this.remove()"></div>
-    <div class="brandtxt"><h2 class="brand-name">El Pollo Loco</h2><div class="brand-cat">Chicken</div></div>
-    <a class="near" href="https://www.google.com/maps/search/El%20Pollo%20Loco+near+me" target="_blank" rel="noopener">Nearest</a>
-  </div>
-  <div class="offers">
-<div class="offer">
-    <h3 class="deal">Buy 2 Sides, Get 1 Free</h3>
-    <div class="desc">Buy two jumbo or extra-large holiday sides and get a third free in the app or at the register.</div>
-    <div class="metarow"><span class="pill region">WEST &amp; SOUTHWEST</span><span class="pill app">APP ONLY</span><span class="pill save" title="Estimated savings vs regular price">SAVE ~$4</span></div>
-    <div class="foot">
-      <span class="expires">Ends Nov 29</span>
-      <a class="cta" href="https://www.elpolloloco.com/promotions" target="_blank" rel="noopener" data-goatcounter-click="deal/elpolloloco" data-goatcounter-title="El Pollo Loco: Buy 2 Sides, Get 1 Free">Get deal &rarr;</a>
-    </div>
-  </div>
-  </div>
-</div>
-<div class="card">
-  
-  <div class="brandrow">
     <div class="brand-ic" style="background:#f68d2e"><span>J</span><img class="brand-logo" src="https://www.google.com/s2/favicons?domain=jamba.com&amp;sz=128" alt="Jamba logo" loading="lazy" onerror="this.remove()"></div>
     <div class="brandtxt"><h2 class="brand-name">Jamba</h2><div class="brand-cat">Smoothies</div></div>
     <a class="near" href="https://www.google.com/maps/search/Jamba+near+me" target="_blank" rel="noopener">Nearest</a>
@@ -225,8 +206,8 @@
   <div class="offers">
 <div class="offer">
     <h3 class="deal">$5 Small Bananas Focker Smoothie</h3>
-    <div class="desc">Get a small Banana Cream Pie smoothie for $5 with code FOCKER, in-store or online.</div>
-    <div class="metarow"><button class="pill codechip" onclick="navigator.clipboard&&navigator.clipboard.writeText('FOCKER');this.textContent='✓ COPIED!'" title="Tap to copy">CODE: FOCKER</button><span class="pill save" title="Estimated savings vs regular price">SAVE ~$3</span></div>
+    <div class="desc">Enter code FOCKER online or say it in store. Through Tuesday, December 1.</div>
+    <div class="metarow"><button class="pill codechip" onclick="navigator.clipboard&&navigator.clipboard.writeText('FOCKER');this.textContent='✓ COPIED!'" title="Tap to copy">CODE: FOCKER</button><span class="pill app">APP ONLY</span><span class="pill save" title="Estimated savings vs regular price">SAVE ~$3</span></div>
     <div class="foot">
       <span class="expires">Ends Dec 1</span>
       <a class="cta" href="https://www.jamba.com/menu" target="_blank" rel="noopener" data-goatcounter-click="deal/jamba" data-goatcounter-title="Jamba: $5 Small Bananas Focker Smoothie">Get deal &rarr;</a>
@@ -526,35 +507,15 @@ const DEALS = [
     "best": false
   },
   {
-    "brand": "El Pollo Loco",
-    "cat": "Chicken",
-    "color": "#e4002b",
-    "ic": "E",
-    "deal": "Buy 2 Sides, Get 1 Free",
-    "desc": "Buy two jumbo or extra-large holiday sides and get a third free in the app or at the register.",
-    "tags": [
-      "app"
-    ],
-    "value": 4,
-    "expires": "Through November 29, 2026",
-    "url": "https://www.elpolloloco.com/promotions",
-    "est_savings": 4,
-    "region": "West & Southwest",
-    "id": "cad9c186",
-    "isNew": true,
-    "endingSoon": true,
-    "expires_on": "2026-11-29",
-    "verified_on": "2026-11-28",
-    "best": false
-  },
-  {
     "brand": "Jamba",
     "cat": "Smoothies",
     "color": "#f68d2e",
     "ic": "J",
     "deal": "$5 Small Bananas Focker Smoothie",
-    "desc": "Get a small Banana Cream Pie smoothie for $5 with code FOCKER, in-store or online.",
-    "tags": [],
+    "desc": "Enter code FOCKER online or say it in store. Through Tuesday, December 1.",
+    "tags": [
+      "code"
+    ],
     "value": 3,
     "expires": "Through December 1, 2026",
     "url": "https://www.jamba.com/menu",
@@ -605,7 +566,7 @@ const DEALS = [
     "expires": "November 28, 2026 only",
     "est_savings": 7,
     "isNew": true,
-    "endingSoon": true,
+    "endingSoon": false,
     "expires_on": "2026-11-28",
     "verified_on": "2026-11-28",
     "id": "da8998da"
@@ -850,7 +811,7 @@ const DEALS = [
     "id": "d880bd78"
   }
 ];
-const META = {"verifiedAt":"2026-11-28T11:07:06.294Z"};
+const META = {"verifiedAt":"2026-11-28T22:16:50.888Z"};
 const AFFILIATES = {"instacart":"","grocery":["publix","sprouts","kroger","fred meyer","ralphs","fry's","king soopers","smith's","qfc","harris teeter","safeway","albertsons","vons","jewel-osco","acme markets","shaw's","tom thumb","randalls","food lion","lowe's foods","wegmans","h-e-b","hy-vee","meijer","giant eagle","whole foods market","winn-dixie","shoprite","stop & shop","giant food","market district","walmart","weis markets","lowes foods","hannaford","dierbergs","target","aldi","raley's","lunds & byerlys","heinen's","earth fare","rouses markets"],"active":false};
 /* DEALS:END */
 const today = new Date();
