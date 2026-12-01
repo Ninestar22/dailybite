@@ -492,6 +492,48 @@
       "expires_on": "2026-12-01",
       "verified_on": "2026-12-01",
       "id": "9ef2c818"
+    },
+    {
+      "brand": "Inca Social",
+      "cat": "Peruvian",
+      "color": "#b5121b",
+      "ic": "IS",
+      "deal": "25% Off Carryout",
+      "desc": "Every Tuesday. Enter code Tuesday25 on the restaurant's website or app. Not valid on other specials.",
+      "tags": [
+        "code"
+      ],
+      "value": 4,
+      "expires": "Tuesdays only",
+      "url": "https://incasocial.com/vienna-virginia-inca-social/",
+      "best": false,
+      "region": "Arlington & Vienna, VA",
+      "est_savings": 5,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-01",
+      "id": "876d1590"
+    },
+    {
+      "brand": "Señor Ramon Taqueria",
+      "cat": "Mexican",
+      "color": "#d35400",
+      "ic": "SR",
+      "deal": "2 Traditional Tacos for $6",
+      "desc": "Every Tuesday, all day. Traditional tacos are $4.25 to $5 each on other days. Just order as usual.",
+      "tags": [],
+      "value": 4,
+      "expires": "Tuesdays only",
+      "url": "https://www.senorramon.com/",
+      "best": false,
+      "region": "Leesburg, Sterling, Chantilly & Reston, VA",
+      "est_savings": 3,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-01",
+      "id": "a1fe6e29"
     }
   ]
 }

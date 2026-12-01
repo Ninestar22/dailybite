@@ -84,6 +84,28 @@ export const EVERGREEN = [
     // Naf Naf Grill "$9.99 Pita Meal Deal" retired 2026-11-15: nafnafgrill.com shows it only as a January 2026 press headline
     // and the chain's own order menu (order.thanx.com/nafnafgrill) lists no meal deal (Stuffed Pita Sandwich $9.95 alone).
     // (Edit scripts used the old line as an insertion anchor: deal: "$9.99 Pita Meal Deal" -- insert new entries below.)
+    // Inca Social (Peruvian, full service; Arlington and Vienna, VA), read on incasocial.com/vienna-virginia-inca-social/ and the
+    //   Arlington page on 2026-12-01: "inca family Mondays: Kids EAT FREE - Every Monday open to close, off our kids menu. *Kids
+    //   that are 12 and under*" / "Get 25% OFF Carryout when you order through our website or Mobile APP, using the code
+    //   "Tuesday25". <Discount does not apply to promotions>" / "Saltado Wednesdays ... $12 Chicken or Veggie Saltado" / "$13
+    //   Arroz con Pollo <Lunch Special>" (Thursdays) / "$12 Ceviche Nikkei <Lunch Special>" (Fridays) / "ASK ABOUT OUR DAILY
+    //   LUNCH SPECIALS - 11:00 AM - 3:00PM Dine in only (excluding Holidays)". Regular prices on its own ordering menu the same
+    //   day (order.toasttab.com/online/inca-social-vienna-2670-avenir-pl-suite-i): Arroz con Pollo $21.00, Saltados $18.00+,
+    //   ceviches $20 and up. Lunch portion sizes are not stated. No end date: re-check monthly. "alongside" on every entry
+    //   because yesterday's Inca card is still in deals.json when the next day's card is injected.
+    { until: "2027-02-28", dow: 1, alongside: true, deal: { "brand":"Inca Social","cat":"Peruvian","color":"#b5121b","ic":"IS","deal":"Kids Eat Free","desc":"Every Monday, open to close, from the kids menu. Ages 12 and under.","tags":["free"],"value":4,"expires":"Mondays only","url":"https://incasocial.com/vienna-virginia-inca-social/","best":false,"region":"Arlington & Vienna, VA","est_savings":8 } },
+    { until: "2027-02-28", dow: 2, alongside: true, deal: { "brand":"Inca Social","cat":"Peruvian","color":"#b5121b","ic":"IS","deal":"25% Off Carryout","desc":"Every Tuesday. Enter code Tuesday25 on the restaurant's website or app. Not valid on other specials.","tags":["code"],"value":4,"expires":"Tuesdays only","url":"https://incasocial.com/vienna-virginia-inca-social/","best":false,"region":"Arlington & Vienna, VA","est_savings":5 } },
+    { until: "2027-02-28", dow: 3, alongside: true, deal: { "brand":"Inca Social","cat":"Peruvian","color":"#b5121b","ic":"IS","deal":"$12 Chicken or Veggie Saltado","desc":"Every Wednesday. Saltados start at $18 on the regular menu. Just order as usual.","tags":[],"value":4,"expires":"Wednesdays only","url":"https://incasocial.com/vienna-virginia-inca-social/","best":false,"region":"Arlington & Vienna, VA","est_savings":6 } },
+    { until: "2027-02-28", dow: 4, alongside: true, deal: { "brand":"Inca Social","cat":"Peruvian","color":"#b5121b","ic":"IS","deal":"$13 Arroz con Pollo at Lunch","desc":"Every Thursday, 11 AM to 3 PM, dine-in only. It is $21 on the regular menu.","tags":[],"value":4,"expires":"Thursdays only","url":"https://incasocial.com/vienna-virginia-inca-social/","best":false,"region":"Arlington & Vienna, VA","est_savings":8 } },
+    { until: "2027-02-28", dow: 5, alongside: true, deal: { "brand":"Inca Social","cat":"Peruvian","color":"#b5121b","ic":"IS","deal":"$12 Tuna Ceviche at Lunch","desc":"Every Friday, 11 AM to 3 PM, dine-in only. Ceviches start at $20 on the regular menu.","tags":[],"value":4,"expires":"Fridays only","url":"https://incasocial.com/vienna-virginia-inca-social/","best":false,"region":"Arlington & Vienna, VA","est_savings":8 } },
+    // Señor Ramon Taqueria (Leesburg, Sterling, Chantilly, Reston), read on senorramon.com on 2026-12-01: "Taco Tuesday.
+    //   Celebrate Tuesdays the right way: 2 Traditional Tacos for $6. 2 Specialty Tacos + a soft drink for $10". Traditional
+    //   tacos are $4.25 (pollo, carnitas, al pastor) to $5.00 (carne asada) on its Chantilly ordering menu. Re-check monthly.
+    { until: "2027-02-28", dow: 2, deal: { "brand":"Señor Ramon Taqueria","cat":"Mexican","color":"#d35400","ic":"SR","deal":"2 Traditional Tacos for $6","desc":"Every Tuesday, all day. Traditional tacos are $4.25 to $5 each on other days. Just order as usual.","tags":[],"value":4,"expires":"Tuesdays only","url":"https://www.senorramon.com/","best":false,"region":"Leesburg, Sterling, Chantilly & Reston, VA","est_savings":3 } },
+    // The Fresh Market (about 160 stores; DC area: Alexandria VA and Rockville MD), read on thefreshmarket.com/dailydeals on
+    //   2026-12-01: "$7 meals every day ... See all of the $7 meals for TFM Rewards! members below!" / "Sunday: Can't-Miss $7
+    //   Sushi ... $7.00 ea | Limit 4". The page prints "Save at least" figures per roll from $0.99 (vegetable) to $3.99 (tuna).
+    { until: "2027-02-28", dow: 0, deal: { "brand":"The Fresh Market","cat":"Sushi","color":"#4a7729","ic":"FM","deal":"$7 Sushi Rolls","desc":"Every Sunday for TFM Rewards members (free account). Seven kinds, limit four. Tuna rolls are about $4 less than usual.","tags":["app"],"value":3,"expires":"Sundays only","url":"https://www.thefreshmarket.com/dailydeals","best":false,"region":"22 states (Southeast, Mid-Atlantic & Midwest)","est_savings":3 } },
     // SoBoL (acai and smoothie bowls; 86 shops: NY 59, CT 6, MA 5, NJ 5, FL 4, NC 3, DE, MD, NH, PA and VA [Gainesville] 1 each),
     //   read on the mysobol.com homepage on 2026-11-24: "Every Tuesday at SoBoL: Kids Eat Free. Buy a classic bowl. Your kid's
     //   bowl is on us. 1 Come in on a Tuesday 2 Order a classic and kids size bowl 3 Kids get a free kids-size bowl. One free
