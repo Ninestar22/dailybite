@@ -7,8 +7,8 @@
       "cat": "Smoothies",
       "color": "#e2231a",
       "ic": "TS",
-      "deal": "$6 Acai Bowls, Every Day",
-      "desc": "Join Tropic Rewards (free account) to get any acai bowl for $6 on every order, through December 13.",
+      "deal": "$6 Acai Bowls",
+      "desc": "Any acai bowl is $6 for Tropic Rewards members (free account), every day through December 13.",
       "tags": [
         "free"
       ],
@@ -18,7 +18,7 @@
       "region": "National",
       "est_savings": 4,
       "id": "38d7aed4",
-      "isNew": true,
+      "isNew": false,
       "endingSoon": false,
       "expires_on": "2026-12-13",
       "verified_on": "2026-12-01",
@@ -134,8 +134,8 @@
       "cat": "Smoothies",
       "color": "#c8102e",
       "ic": "SK",
-      "deal": "Free 12 oz Peppermint Smoothie",
-      "desc": "Tuesday, December 1, for Healthy Rewards members (free account), while supplies last. No purchase is mentioned.",
+      "deal": "Free 12 oz Holiday Smoothie",
+      "desc": "Today only for Healthy Rewards members (free account). One per customer, while supplies last.",
       "tags": [
         "free",
         "app"
@@ -462,7 +462,7 @@
       "value": 4,
       "expires": "Mondays, Tuesdays, Wednesdays and Thursdays",
       "url": "https://www.lunagrill.com/kids-eat-free",
-      "best": true,
+      "best": false,
       "region": "SoCal & Texas",
       "est_savings": 7,
       "isNew": false,
@@ -470,6 +470,28 @@
       "expires_on": null,
       "verified_on": "2026-12-01",
       "id": "55a8faa4"
+    },
+    {
+      "brand": "Jason's Deli",
+      "cat": "Salads",
+      "color": "#00703c",
+      "ic": "JD",
+      "deal": "$5 Salad Bar",
+      "desc": "Today only for Deli Dollars members (free account). The offer is loaded into your account.",
+      "tags": [
+        "app"
+      ],
+      "value": 5,
+      "expires": "December 1, 2026 only",
+      "url": "https://www.jasonsdeli.com/landings/50-years-worth-deli-brating/",
+      "best": true,
+      "region": "27 states (South & Central)",
+      "est_savings": 6,
+      "isNew": true,
+      "endingSoon": true,
+      "expires_on": "2026-12-01",
+      "verified_on": "2026-12-01",
+      "id": "9ef2c818"
     }
   ]
 }
