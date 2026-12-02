@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-02",
-  "updatedAt": "2026-12-02T11:06:34.654Z",
+  "updatedAt": "2026-12-02T17:07:49.917Z",
   "deals": [
     {
       "brand": "Tropical Smoothie Cafe",
@@ -595,6 +595,29 @@
       "expires_on": null,
       "verified_on": "2026-12-02",
       "id": "55a8faa4"
+    },
+    {
+      "brand": "Jason's Deli",
+      "cat": "Cafe",
+      "color": "#00573f",
+      "ic": "JD",
+      "deal": "$5 California Club Sandwich",
+      "desc": "Offer loaded to your free Deli Dollars account, valid today only.",
+      "tags": [
+        "app",
+        "free"
+      ],
+      "value": 3,
+      "expires": "December 2, 2026 only",
+      "url": "https://www.jasonsdeli.com",
+      "region": "South & Central",
+      "est_savings": 4,
+      "id": "716ce68b",
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": "2026-12-02",
+      "verified_on": "2026-12-02",
+      "best": false
     }
   ]
 }
