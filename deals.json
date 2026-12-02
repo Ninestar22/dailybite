@@ -47,28 +47,6 @@
       "best": false
     },
     {
-      "brand": "Luna Grill",
-      "cat": "Mediterranean",
-      "color": "#6AA84F",
-      "ic": "LG",
-      "deal": "25% Off Plates for Club Luna",
-      "desc": "Club Luna Rewards members get 25% off plates. Free account required through the Luna Grill app.",
-      "tags": [
-        "app"
-      ],
-      "value": 3,
-      "expires": "Ongoing",
-      "url": "https://lunagrill.com/",
-      "est_savings": 3,
-      "region": "SoCal & Texas",
-      "id": "3ce78387",
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": null,
-      "verified_on": "2026-12-02",
-      "best": false
-    },
-    {
       "brand": "Giant Food",
       "cat": "Deli",
       "color": "#E4002B",
@@ -87,29 +65,6 @@
       "expires_on": null,
       "verified_on": "2026-12-02",
       "best": false
-    },
-    {
-      "brand": "Chick-fil-A",
-      "cat": "Chicken",
-      "color": "#DD0033",
-      "ic": "CFA",
-      "deal": "Free 5-ct Nuggets or 2-ct Strips",
-      "desc": "Chick-fil-A One members in the Dallas-Fort Worth area get a free entree through 12/12 via the app. Free account required.",
-      "tags": [
-        "app",
-        "free"
-      ],
-      "value": 5,
-      "expires": "Through December 12, 2026",
-      "url": "https://www.chick-fil-a.com/customer-support/events-and-promotions/market-level-giveaways/how-do-i-receive-an-offer-from-a-market-level-giveaway",
-      "est_savings": 5,
-      "region": "Dallas-Fort Worth, TX area only",
-      "id": "693a018d",
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-12",
-      "verified_on": "2026-12-02",
-      "best": true
     },
     {
       "brand": "Sprouts",

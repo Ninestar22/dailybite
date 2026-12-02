@@ -1559,6 +1559,10 @@ function main() {
       // 2026-11-30: a $1 side with a purchase and $2 off a sub are under the value bar (about $4 or 25% off, owner 2026-11-20).
       { brand: /el pollo loco/i, title: /chips and guac/i },
       { brand: /publix/i, title: /\$2 off .*sub/i },
+      // 2026-12-02: Chick-fil-A market giveaways are one metro area and fried items; Luna Grill "25% off plates" is its Luna
+      // Legends offer for guests 65 and over, 2 to 5 PM, dine-in (lunagrill.com/luna-legends/), not a deal for every member.
+      { brand: /chick-fil-a/i, title: /nuggets|strips/i },
+      { brand: /luna grill/i, title: /25% off plates/i },
       // Jamba "50% Off Your Order, Up to $20" (2026-11-02): jamba.com states only the new-member welcome offer
       // ("Join Jamba Rewards and get 50% off any smoothie"); the "50% Off Ends Soon" email behind the card reached the
       // deals mailbox as a fresh signup. Welcome offer, not a chain-wide deal.
@@ -1728,6 +1732,15 @@ function main() {
   const APPROVED = new Set(["Sweetgreen","CAVA","Chipotle","Chick-fil-A","Panera","Panera Bread","Potbelly","Nando's PERi-PERi","Nando's","District Taco","Moe's Southwest Grill","Moe's","Pollo Campero","Jersey Mike's","Noodles & Company","Just Salad","Qdoba","Naf Naf Grill","Smoothie King","Tropical Smoothie","Tropical Smoothie Cafe","Jamba","El Pollo Loco","The Halal Guys","Naz's Halal Food","Naz's Halal","Nazs Halal","Shah's Halal Food","Shah's Halal","Shahs Halal","Kura Sushi","Sarku Japan","Marugame Udon","Yoshinoya","Rock N Roll Sushi","Sushi Maki","Pokeworks","Island Fin Poke","Starbucks","Tijuana Flats","Publix","DoorDash","Uber Eats","Grubhub","Pollo Tropical","Rubio's","Rubio's Coastal Grill","Rubios","Waba Grill","Panda Express","Pei Wei","Pei Wei Asian Kitchen","Teriyaki Madness","Honeygrow","Playa Bowls","Nekter Juice Bar","Nekter","Jason's Deli","Jasons Deli","McAlister's Deli","McAlisters Deli","Chicken Salad Chick","Taziki's","Taziki's Mediterranean Cafe","Tazikis","Chopt","Chopt Creative Salad","Chopt Creative Salad Co.","Saladworks","Salata","Salata Salad Kitchen","Crisp & Green","Crisp and Green","Bibibop","Bibibop Asian Grill","Cafe Zupas","Zupas","Clean Juice","Robeks","Luna Grill","Schlotzsky's","Schlotzsky's Deli","Capriotti's","Capriotti's Sandwich Shop","Jimmy John's","Modern Market","Modern Market Eatery","Mezeh","Mezeh Mediterranean Grill","Corner Bakery Cafe","Corner Bakery","Freebirds World Burrito","Freebirds","Blowfish Poke","Blowfish Poke Hawaiian Grill","Bento Asian Kitchen + Sushi","Bento Asian Kitchen","Blue Sushi Sake Grill","Pancheros Mexican Grill","Pancheros","Cowboy Chicken","Protein Bar & Kitchen","Roots Natural Kitchen","Pita Way","Surfside","Bandit Taco","Taco Rock","Uncle Julio's","Crisp & Green","The Big Greek Cafe","Big Greek Cafe","SoBoL","Inca Social","Señor Ramon Taqueria","Dig","Dig Inn","Bolay","Bolay Fresh Bold Kitchen","Fresh Kitchen","Little Greek Fresh Grill","Little Greek","The Great Greek Mediterranean Grill","Great Greek Mediterranean Grill","The Great Greek","Clean Eatz","Vitality Bowls","Everbowl","Rush Bowls","Pressed Juicery","Pressed","Flame Broiler","The Flame Broiler","Roti","Roti Modern Mediterranean","Garbanzo","Garbanzo Mediterranean Fresh","Pita Pit","Newk's Eatery","Newk's","Newks"].map(canonBrand)); // roster widened 2026-08-27 (healthy fast-casual), 2026-08-29 (salad/bowl expansion) and 2026-09-07 (healthy-only: Five Guys, Shake Shack, Wingstop, Chili's removed; bowl/Mediterranean/acai chains added)
   for (const g of GROCERY) APPROVED.add(g);
   deals = deals.filter(d => APPROVED.has(canonBrand(d.brand))); // owner: approved quality/healthy brands + grocery roster only
+  // ONE-CITY OFFERS (owner, 2026-12-02: a Chick-fil-A giveaway "exclusive to the Dallas TX area ... remove that"): an offer a
+  // chain runs in a single city or metro area ("market-level giveaway") is never listed. The iOS app shows every card in the
+  // feed to every user, so a Dallas-only card reached a Virginia phone. State-level labels of regional chains are untouched.
+  {
+    const ONE_METRO = /\barea only\b|\bmetro(?:plex)? only\b|\bmarket only\b|market-level|\b(?:members|guests|customers|fans) in the [A-Z][A-Za-z .\-]{2,30}(?:area|metro|metroplex|market)\b/i;
+    const beforeMetro = deals.length;
+    deals = deals.filter(d => !ONE_METRO.test([d.region, d.deal, d.desc, d.url].map(x => x || "").join(" ")));
+    if (deals.length < beforeMetro) console.log(`Excluded ${beforeMetro - deals.length} one-city offer(s).`);
+  }
 
   // Deterministic REGIONAL HONESTY backstop (2026-08-29): the refresh prompt forbids
   // labeling these chains "National" and forbids marking them best, but the model can
