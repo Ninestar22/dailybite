@@ -1563,6 +1563,13 @@ function main() {
       // Legends offer for guests 65 and over, 2 to 5 PM, dine-in (lunagrill.com/luna-legends/), not a deal for every member.
       { brand: /chick-fil-a/i, title: /nuggets|strips/i },
       { brand: /luna grill/i, title: /25% off plates/i },
+      // 2026-12-03 (owner asked again for more healthy deals): fried items and offers under the value bar are not healthy deals.
+      // Pollo Campero "$12 Box" is fried chicken, nuggets and fries and its $5.99 sandwich is a fried chicken sandwich; Rubio's
+      // Fish & Chips is fried and part of its everyday "$7+ Meal Menu"; El Pollo Loco's 12 Days offers of Dec 3 ($10 3pc Leg &
+      // Thigh, $11 3pc Breast & Wing: about $2 off) and Dec 4 (20% off) are under the $4 / 25% bar.
+      { brand: /pollo campero/i, title: /nuggets|fries|chicken sandwich|fried/i },
+      { brand: /rubio/i, title: /fish (?:&|and) chips/i },
+      { brand: /el pollo loco/i, title: /leg (?:&|and) thigh|breast (?:&|and) wing|\b20% off\b/i },
       // Jamba "50% Off Your Order, Up to $20" (2026-11-02): jamba.com states only the new-member welcome offer
       // ("Join Jamba Rewards and get 50% off any smoothie"); the "50% Off Ends Soon" email behind the card reached the
       // deals mailbox as a fresh signup. Welcome offer, not a chain-wide deal.
