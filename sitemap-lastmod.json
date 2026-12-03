@@ -1,6 +1,6 @@
 {
  "/": {
-  "hash": "bd4cd166b2e7",
+  "hash": "8f5c807eb72c",
   "lastmod": "2026-12-03"
  },
  "/sushi-deals": {
@@ -12,7 +12,7 @@
   "lastmod": "2026-10-19"
  },
  "/verification-log": {
-  "hash": "0c66dde2747d",
+  "hash": "6d0122394b73",
   "lastmod": "2026-12-03"
  },
  "/about": {
@@ -180,7 +180,7 @@
   "lastmod": "2026-12-03"
  },
  "/hy-vee-deals": {
-  "hash": "aa57f7169ae4",
+  "hash": "d95ff6dfd099",
   "lastmod": "2026-12-03"
  },
  "/shoprite-deals": {
@@ -232,7 +232,7 @@
   "lastmod": "2026-12-03"
  },
  "/hy-vee-sushi-wednesday": {
-  "hash": "bb03d67ecbb3",
+  "hash": "0e85c4079aa5",
   "lastmod": "2026-12-03"
  },
  "/shoprite-sushi-wednesday": {
@@ -304,7 +304,7 @@
   "lastmod": "2026-11-23"
  },
  "/press": {
-  "hash": "8c8c61f6aad2",
+  "hash": "1a9009c81b7c",
   "lastmod": "2026-12-03"
  },
  "/cava-rewards": {
@@ -369,10 +369,6 @@
  },
  "/jersey-mikes-deals": {
   "hash": "a5439e9a4401",
-  "lastmod": "2026-12-03"
- },
- "/el-pollo-loco-12-days-of-deals": {
-  "hash": "c4b2b082387a",
   "lastmod": "2026-12-03"
  }
 }
