@@ -84,6 +84,44 @@ export const EVERGREEN = [
     // Naf Naf Grill "$9.99 Pita Meal Deal" retired 2026-11-15: nafnafgrill.com shows it only as a January 2026 press headline
     // and the chain's own order menu (order.thanx.com/nafnafgrill) lists no meal deal (Stuffed Pita Sandwich $9.95 alone).
     // (Edit scripts used the old line as an insertion anchor: deal: "$9.99 Pita Meal Deal" -- insert new entries below.)
+    // Added 2026-12-03 (owner asked again for more healthy deals).
+    // Mezeh, read on mezeh.com (homepage hero) on 2026-12-03: "holiday family packs for $55 / feed 5-6 people with fresh
+    //   mediterranean favorites! order through the mezeh app or website, choose pickup or delivery. november 23 - december 31 /
+    //   USE CODE: FAMILY55". Regular price the same day at mezeh.com/menu/build-your-own/small-pack: "small pack, serves 5-6",
+    //   $68.00 (lamb or steak +$17.50). Code not tested at checkout. mezeh.com/all-locations lists VA (incl. Reston, 12120
+    //   Sunset Hills Rd), MD, DC, PA, NJ, NY, NC.
+    { from: "2026-12-03", until: "2026-12-31", deal: { "brand":"Mezeh","cat":"Mediterranean","color":"#f07d00","ic":"MZ","deal":"$55 Family Pack for 5 or 6","desc":"Through Dec 31. Enter code FAMILY55 on mezeh.com or in the Mezeh app, pickup or delivery. The pack is $68 without the code.","tags":["code"],"value":5,"expires":"Through Dec 31, 2026","url":"https://mezeh.com/","best":false,"region":"VA, MD, DC, PA, NJ, NY & NC","est_savings":13 } },
+    // California Tortilla (about 20 stores: DC, MD, Tysons Corner VA, PA, NJ, SC), read on californiatortilla.com/december2026/
+    //   (image CT1575-December_Wed_Grid_All.jpg) on 2026-12-03: "WEDNESDAY, DECEMBER 9 FREE TACO WITH ANY PURCHASE" - "Free taco
+    //   has been added to your Burrito Elito account and is available to use today only." / "WEDNESDAY, DECEMBER 23 $5 BURRITO
+    //   BUCKS AVAILABLE TODAY ONLY". Dec 16 is chips and queso (a side: not listed). Tacos are $5.39 on the Tysons ordering page
+    //   (research agent; not re-read by me). The page does not say whether an account opened that day gets the reward.
+    { from: "2026-12-09", until: "2026-12-09", alongside: true, deal: { "brand":"California Tortilla","cat":"Mexican","color":"#7ab800","ic":"CT","deal":"Free Taco with Any Purchase","desc":"Wednesday, Dec 9 only, for Burrito Elito members (free account). The taco is loaded into your account; join before the day.","tags":["app"],"value":4,"expires":"December 9, 2026 only","url":"https://californiatortilla.com/december2026/","best":false,"region":"DC, MD, VA, PA, NJ & SC","est_savings":5 } },
+    { from: "2026-12-23", until: "2026-12-23", alongside: true, deal: { "brand":"California Tortilla","cat":"Mexican","color":"#7ab800","ic":"CT","deal":"$5 Off for Rewards Members","desc":"Wednesday, Dec 23 only. Burrito Elito members (free account) get $5 in Burrito Bucks to spend that day; join before the day.","tags":["app"],"value":4,"expires":"December 23, 2026 only","url":"https://californiatortilla.com/december2026/","best":false,"region":"DC, MD, VA, PA, NJ & SC","est_savings":5 } },
+    // Hot Head Burritos (89 stores per hotheadburritos.com/api/locations: OH 61, IN 11, FL 6, KY 5, MA 2, PA 2, CT 1, TX 1, TN 1),
+    //   read on hotheadburritos.com/deals on 2026-12-03: "Sunday & Monday 2 for $16.99 - Buy two burritos or bowls and get them
+    //   for just $16.99! Every Sunday all day and Monday after 5pm. Discount does not apply to upcharges" / "Taco Tuesday - Tacos
+    //   are discounted to $2.50 all day Tuesday! Whether you order online or visit us in person". Regular prices at the Dayton
+    //   store (research agent, hotheadburritos.qu-ordering.com/890/menu): burrito or bowl $10.75, taco $4.00. Monday is a time
+    //   window (after 5 PM), so only Sunday is listed. Undated standing specials: re-check monthly.
+    { until: "2027-02-28", dow: 0, alongside: true, deal: { "brand":"Hot Head Burritos","cat":"Mexican","color":"#c8102e","ic":"HH","deal":"2 Burritos or Bowls for $16.99","desc":"Every Sunday, all day. Two at regular price are about $21.50. Extras cost more. Just order as usual.","tags":[],"value":3,"expires":"Sundays only","url":"https://hotheadburritos.com/deals","best":false,"region":"OH, IN, KY, FL & 4 more states","est_savings":4 } },
+    { until: "2027-02-28", dow: 2, alongside: true, deal: { "brand":"Hot Head Burritos","cat":"Mexican","color":"#c8102e","ic":"HH","deal":"$2.50 Tacos","desc":"Every Tuesday, all day, in store or online. Tacos are about $4 each on other days.","tags":[],"value":3,"expires":"Tuesdays only","url":"https://hotheadburritos.com/deals","best":false,"region":"OH, IN, KY, FL & 4 more states","est_savings":4 } },
+    // Westover Taco (one restaurant, 5849 Washington Blvd, Arlington VA), read on westovertaco.com/specials on 2026-12-03:
+    //   "Thursday $10 OFF FAMILY or GROUP MEAL DEAL ... only $59 (normally $69). It feeds a family or group of four with 12 tacos,
+    //   beans, and rice ... Dine in ... or grab it to go. 11:00 AM - 10:00 PM" / "$3 TACO TUESDAYS ... Offer applies to regular a
+    //   la carte tacos and does not include specialty tacos. 11:00 AM - 10:00 PM" / "Sunday KIDS EAT FREE!! ... with the purchase
+    //   of an adult meal. 10:00 AM - 10:00 PM". westovertaco.com/food-menu the same day: a la carte tacos $5.50, kids meal $10.00,
+    //   Family Taco Meal $69.00. Not listed: $12 lunch special (about $1 off), wings, margaritas. Re-check monthly.
+    { until: "2027-02-28", dow: 2, alongside: true, deal: { "brand":"Westover Taco","cat":"Mexican","color":"#e85d04","ic":"WT","deal":"$3 Tacos","desc":"Every Tuesday, 11 AM to 10 PM. Regular tacos are $5.50 on other days. Specialty tacos are not included.","tags":[],"value":4,"expires":"Tuesdays only","url":"https://westovertaco.com/specials","best":false,"region":"Arlington, VA","est_savings":5 } },
+    { until: "2027-02-28", dow: 4, alongside: true, deal: { "brand":"Westover Taco","cat":"Mexican","color":"#e85d04","ic":"WT","deal":"$59 Taco Meal for Four","desc":"Every Thursday: 12 tacos, beans and rice for four, dine in or to go. It is $69 on other days.","tags":[],"value":4,"expires":"Thursdays only","url":"https://westovertaco.com/specials","best":false,"region":"Arlington, VA","est_savings":10 } },
+    { until: "2027-02-28", dow: 0, alongside: true, deal: { "brand":"Westover Taco","cat":"Mexican","color":"#e85d04","ic":"WT","deal":"Kids Eat Free","desc":"Every Sunday with the purchase of an adult meal. A kids meal is $10 on other days.","tags":["free"],"value":4,"expires":"Sundays only","url":"https://westovertaco.com/specials","best":false,"region":"Arlington, VA","est_savings":10 } },
+    // Jason's Deli 50th anniversary, read on jasonsdeli.com/landings/50-years-worth-deli-brating/ on 2026-12-03: "December 3rd:
+    //   00's voting choices: Club Royale, Chicken Caesar Salad, Southwest Chicken Chili" / "December 4th: 10's voting choices:
+    //   Amy's Turkey-O, Pollo Mexicano, Turkey Wrap" / "These offers are for Deli Dollars members". The winner is posted on
+    //   facebook.com/JasonsDeli late morning each day (Dec 2: California Club); not yet posted at 9 AM ET on Dec 3, and the
+    //   Dec 4 poll was still open, so the cards name the three candidates.
+    { from: "2026-12-03", until: "2026-12-03", alongside: true, deal: { "brand":"Jason's Deli","cat":"Salads","color":"#00703c","ic":"JD","deal":"$5 Fan-Voted Menu Item","desc":"Today only for Deli Dollars members (free account). The $5 pick is Club Royale, Chicken Caesar Salad or Southwest Chicken Chili.","tags":["app"],"value":5,"expires":"December 3, 2026 only","url":"https://www.jasonsdeli.com/landings/50-years-worth-deli-brating/","best":false,"region":"27 states (South & Central)","est_savings":5 } },
+    { from: "2026-12-04", until: "2026-12-04", alongside: true, deal: { "brand":"Jason's Deli","cat":"Salads","color":"#00703c","ic":"JD","deal":"$5 Fan-Voted Menu Item","desc":"Today only for Deli Dollars members (free account). The $5 pick is Amy's Turkey-O, Pollo Mexicano potato or Turkey Wrap.","tags":["app"],"value":5,"expires":"December 4, 2026 only","url":"https://www.jasonsdeli.com/landings/50-years-worth-deli-brating/","best":false,"region":"27 states (South & Central)","est_savings":5 } },
     // Inca Social (Peruvian, full service; Arlington and Vienna, VA), read on incasocial.com/vienna-virginia-inca-social/ and the
     //   Arlington page on 2026-12-01: "inca family Mondays: Kids EAT FREE - Every Monday open to close, off our kids menu. *Kids
     //   that are 12 and under*" / "Get 25% OFF Carryout when you order through our website or Mobile APP, using the code
@@ -364,7 +402,10 @@ export const EVERGREEN = [
     // Flame Broiler Double Fire Deal, read from flamebroilerusa.com homepage on 2026-11-04: "Two charbroiled chicken or tofu
     // bowls with two add-ons for just $20. Available for a limited time at participating locations." No end date: re-check
     // the homepage before 2026-11-30 and extend or drop.
-    { until: "2026-11-30", deal: { brand: "Flame Broiler", cat: "Bowls", color: "#d62e1f", ic: "FB", deal: "Two Bowls with Add-Ons for $20", desc: "Two chicken or tofu bowls plus two add-ons. Bowls are usually $11 to $12 each.", tags: [], value: 3, expires: "Limited time", url: "https://flamebroilerusa.com/", best: false, region: "CA & Southwest", est_savings: 6 } },
+    // Re-read 2026-12-03: still on flamebroilerusa.com (homepage and menu, "$20 Meal for Two - 2 bowls + 2 add-ons"). At the San
+    // Dimas CA store the deal allows regular chicken ($10.11), tofu ($11.13), spicy chicken ($10.62) or white meat chicken
+    // ($12.14) bowls at no upcharge. Stores per its locations page: CA 107, FL 5, AZ 3, NC 1, OK 1. Re-check before 2026-12-31.
+    { until: "2026-12-31", deal: { brand: "Flame Broiler", cat: "Bowls", color: "#d62e1f", ic: "FB", deal: "Two Bowls with Add-Ons for $20", desc: "Two chicken or tofu bowls plus two add-ons. Bowls are $10 to $12 each on their own. Just order as usual.", tags: [], value: 3, expires: "Limited time", url: "https://flamebroilerusa.com/", best: false, region: "CA, AZ & FL", est_savings: 5 } },
     // Playa Bowls free cold brew, read from playabowls.com/policies/current-promotions on 2026-11-04: "Receive a free 16oz
     // Playola Cold Brew or 16oz Sweet Cream Cold Brew with the purchase of a Chocolate Coconut Joy Bowl or Chocolate Covered
     // Strawberry Bowl ... Valid only from 11/9/2026 to 11/13/2026 ... Must be a Playa Rewards Loyalty member to redeem."
