@@ -972,38 +972,6 @@
       "sodium": 530
     },
     {
-      "brand": "Trader Joe's",
-      "kind": "high-protein",
-      "meal": "Chicken Sausage Breakfast Bowl",
-      "build": "one frozen bowl: chicken sausage, egg, potatoes and vegetables",
-      "price": 4.29,
-      "price_source_type": "official",
-      "price_url": "https://www.traderjoes.com/home/products/pdp/chicken-sausage-breakfast-bowl",
-      "price_location": "traderjoes.com national list price (checked October 4, 2026)",
-      "calories": 380,
-      "protein": 32,
-      "sodium": 690,
-      "nutrition_url": "https://www.traderjoes.com/home/products/pdp/chicken-sausage-breakfast-bowl",
-      "vegetarian": false,
-      "order_url": "https://www.traderjoes.com/home/products/pdp/chicken-sausage-breakfast-bowl"
-    },
-    {
-      "brand": "Trader Joe's",
-      "kind": "high-protein",
-      "meal": "Vegan Pasta Bolognese Bowl",
-      "build": "one frozen bowl: pasta with a plant-based bolognese",
-      "price": 3.49,
-      "price_source_type": "official",
-      "price_url": "https://www.traderjoes.com/home/products/pdp/vegan-pasta-bolognese-bowl",
-      "price_location": "traderjoes.com national list price (checked October 4, 2026)",
-      "calories": 430,
-      "protein": 30,
-      "sodium": 690,
-      "nutrition_url": "https://www.traderjoes.com/home/products/pdp/vegan-pasta-bolognese-bowl",
-      "vegetarian": true,
-      "order_url": "https://www.traderjoes.com/home/products/pdp/vegan-pasta-bolognese-bowl"
-    },
-    {
       "brand": "Potbelly",
       "kind": "high-protein",
       "meal": "Skinny Chicken Salad & Provolone",
