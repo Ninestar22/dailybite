@@ -139,6 +139,12 @@ export const EVERGREEN = [
     // Señor Ramon Taqueria (Leesburg, Sterling, Chantilly, Reston), read on senorramon.com on 2026-12-01: "Taco Tuesday.
     //   Celebrate Tuesdays the right way: 2 Traditional Tacos for $6. 2 Specialty Tacos + a soft drink for $10". Traditional
     //   tacos are $4.25 (pollo, carnitas, al pastor) to $5.00 (carne asada) on its Chantilly ordering menu. Re-check monthly.
+    // Silver Diner (23 diners in Virginia, Maryland, DC and New Jersey; Reston is one), added at the owner's request on
+    //   2026-12-04. Read on silverdiner.com/menu-blueplates: "Blue Plate Lunch Favorites ... Available Monday - Friday 11am - 4pm.
+    //   No substitutions, not available to go or on national holidays ... Lemon Chicken Piccata (heart healthy) ... 13.99".
+    //   The same dish is 19.99 on silverdiner.com/menu-entrees. The other Blue Plate items are burgers, melts and fish and
+    //   chips, so only the piccata is listed. "Pricing and availability may vary by location." Re-check monthly.
+    { until: "2027-02-28", dow: [1, 2, 3, 4, 5], deal: { "brand":"Silver Diner","cat":"American","color":"#c8102e","ic":"SD","deal":"$13.99 Lemon Chicken Piccata Lunch","desc":"Weekdays 11 AM to 4 PM, dine-in only. It is $19.99 on the regular menu. Comes with farro and fresh veggies. Not on national holidays.","tags":[],"value":5,"expires":"Weekdays, 11 AM to 4 PM","url":"https://www.silverdiner.com/menu-blueplates","best":false,"region":"VA, MD, DC & NJ","est_savings":6 } },
     { until: "2027-02-28", dow: 2, deal: { "brand":"Señor Ramon Taqueria","cat":"Mexican","color":"#d35400","ic":"SR","deal":"2 Traditional Tacos for $6","desc":"Every Tuesday, all day. Traditional tacos are $4.25 to $5 each on other days. Just order as usual.","tags":[],"value":4,"expires":"Tuesdays only","url":"https://www.senorramon.com/","best":false,"region":"Leesburg, Sterling, Chantilly & Reston, VA","est_savings":3 } },
     // The Fresh Market (about 160 stores; DC area: Alexandria VA and Rockville MD), read on thefreshmarket.com/dailydeals on
     //   2026-12-01: "$7 meals every day ... See all of the $7 meals for TFM Rewards! members below!" / "Sunday: Can't-Miss $7
