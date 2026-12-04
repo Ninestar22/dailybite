@@ -282,7 +282,10 @@ export const EVERGREEN = [
     //   Leesburg, College Park.
     // Taco Rock, thetacorock.com/specials ("dine-in specials every day"): "Taco Tuesdays: Buy 3 Specialty Tacos, get 1 Classic
     //   Taco FREE"; "Fajita Fridays: $3 off Fajitas". Alexandria, Rosslyn, Falls Church, Oakton, Lorton.
-    { until: "2026-12-31", dow: 2, deal: { "brand":"Surfside","cat":"Mexican","color":"#1ba3c6","ic":"SF","deal":"Buy 2 Tacos, Get 1 Free","desc":"Order at the counter, dine-in or take-out. Not valid online. Confirm at the register.","tags":["free"],"value":4,"expires":"Tuesdays only","url":"https://surfsidedc.com/weekly-specials/","best":false,"region":"DC & McLean, VA","est_savings":5 } },
+    // Late hours (2026-12-04, owner asked for deals at places open past 11 PM), read on surfsidedc.com/menu: Dupont "Open Daily 24 hours";
+    // Wharf "Sun - Thu: 10am - 12am, Fri - Sat: 10am - 2am"; McLean closes 9:30pm on Tuesdays. Pollo Tropical store pages
+    // (Aventura, Brandon, Boca Raton) read "Mon - Sun 10:30 AM - 12:00 AM".
+    { until: "2026-12-31", dow: 2, deal: { "brand":"Surfside","cat":"Mexican","color":"#1ba3c6","ic":"SF","deal":"Buy 2 Tacos, Get 1 Free","desc":"Dine-in or take-out, not online. The Dupont Circle stand is open 24 hours and the Wharf stand until midnight.","tags":["free"],"value":4,"expires":"Tuesdays only","url":"https://surfsidedc.com/weekly-specials/","best":false,"region":"DC & McLean, VA","est_savings":5 } },
     { until: "2026-12-31", dow: 2, deal: { "brand":"Bandit Taco","cat":"Mexican","color":"#d94f30","ic":"BT","deal":"$2.75 Tacos","desc":"The day's featured tacos, usually $4 to $4.75.","tags":[],"value":4,"expires":"Tuesdays only","url":"https://bandittacodc.com/washington-bandit-taco-happy-hours-specials","best":false,"region":"DC, Leesburg VA & College Park MD","est_savings":4 } },
     { until: "2026-12-31", dow: 2, deal: { "brand":"Taco Rock","cat":"Mexican","color":"#111111","ic":"TR","deal":"Buy 3 Tacos, Get 1 Free","desc":"Buy three specialty tacos and get a classic taco free. Dine-in only.","tags":["free"],"value":3,"expires":"Tuesdays only","url":"https://www.thetacorock.com/specials","best":false,"region":"Northern Virginia only","est_savings":4 } },
     { until: "2026-12-31", dow: 5, deal: { "brand":"Taco Rock","cat":"Mexican","color":"#111111","ic":"TR","deal":"$3 Off Fajitas","desc":"Dine-in only at Taco Rock's five Northern Virginia restaurants.","tags":[],"value":3,"expires":"Fridays only","url":"https://www.thetacorock.com/specials","best":false,"region":"Northern Virginia only","est_savings":3 } },
@@ -497,7 +500,7 @@ export const EVERGREEN = [
     // original family meal for only $15 every Monday"; the homepage lists the family meal at $20.99. MyPollo Rewards
     // is the chain's free app program. Mondays only under the WEEKLY LOYALTY SPECIAL EXCEPTION (owner, 2026-09-30),
     // the same footing as Moe Monday. Florida chain: never National, never best.
-    { until: "2026-12-31", dow: 1, deal: { brand: "Pollo Tropical", cat: "Chicken", color: "#f58220", ic: "PT", deal: "$15 Family Meal", desc: "The Original Family Meal, usually $20.99, for MyPollo Rewards members (free app).", tags: ["app"], value: 4, expires: "Mondays only", url: "https://www.pollotropical.com/mypollo-rewards-lp", best: false, region: "Florida", est_savings: 6 } },
+    { until: "2026-12-31", dow: 1, deal: { brand: "Pollo Tropical", cat: "Chicken", color: "#f58220", ic: "PT", deal: "$15 Family Meal", desc: "The Original Family Meal, usually $20.99, for MyPollo Rewards members (free app). Most stores are open until midnight.", tags: ["app"], value: 4, expires: "Mondays only", url: "https://www.pollotropical.com/mypollo-rewards-lp", best: false, region: "Florida", est_savings: 6 } },
     // Noodles & Company code RAMEN7, read from noodles.com/offers-terms-conditions on 2026-10-29: "Offer valid from
     // 10/14/2026-11/15/2026", any regular-sized ramen for $7 with the code online or given to a team member in the
     // restaurant, one per order, first 243,000 redemptions, no third-party delivery. No account needed. The code is

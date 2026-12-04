@@ -38,6 +38,7 @@ export const CHAIN_DOMAINS = [
   "dierbergs.com", "freshthyme.com", "walmart.com",
   "target.com", "aldi.us", "aldi.com", "moes.com", // added to the roster 2026-10-16
   "campero.com", "jerseymikes.com", // added to the roster 2026-10-28 (Pollo Campero, Jersey Mike's)
+  "shahshalalfood.com", "nazshalal.com", "pancheros.com", "jimmyjohns.com", // 2026-12-04: roster chains open past 11 PM whose offers go out by app and email
 ];
 
 const senderDomain = (from) => {
