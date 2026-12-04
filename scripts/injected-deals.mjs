@@ -236,6 +236,12 @@ export const EVERGREEN = [
     // about 40 characters, with no campaign name, day name or promo code. The description is one or two short sentences, at
     // most 150 characters: how to get it and the one catch. Sources and quotes go in these comments, never on the card.
     // No gift card deals.
+    // Uncle Julio's Taco Bar Tuesday, read on unclejulios.com and unclejulios.com/menu on 2026-12-04: "Taco Bar Tuesday. Only $12
+    //   Per Person* ... Pulled chicken, ground beef, roasted corn, cotija cheese ... upgrade to Fajita Beef or Chicken for an
+    //   additional charge" / "All for only $12 per person (minimum 2 people). Available only on Tuesdays" under "Dine-In
+    //   Specials". The site prints no menu prices, so no regular price is stated on the card; the owner can test it at Reston
+    //   Town Center. Added 2026-12-04 (owner: "add any other places that may have good meal deals that are healthy").
+    { until: "2027-02-28", dow: 2, alongside: true, deal: { "brand":"Uncle Julio's","cat":"Mexican","color":"#7a1f1f","ic":"UJ","deal":"$12 Taco Bar per Person","desc":"Every Tuesday, dine-in, two people or more. Build your own tacos with pulled chicken or ground beef. Fajita meat costs extra.","tags":[],"value":4,"expires":"Tuesdays only","url":"https://unclejulios.com/menu/","best":false,"region":"VA, MD, TX, IL, FL, CO, NJ, OK, TN & WI","est_savings":4 } },
     // Uncle Julio's 40th anniversary, read on unclejulios.com and unclejulios.com/anniversary on 2026-11-17: "40TH ANNIVERSARY
     // NOVEMBER 17, 2026 ... AT 1986 PRICES VEGETABLE $8.14 CHICKEN $9.25 SHRIMP $9.64 STEAK $9.95". Hours 11 a.m. to 9 p.m. come
     // from the chain's PR Newswire release of 2026-11-10. Locator: VA (Ashburn, Fairfax, Gainesville, Reston, Woodbridge), CO,
@@ -334,11 +340,25 @@ export const EVERGREEN = [
     // Just Salad grand openings, read from justsalad.com/grandopening on 2026-11-15: "$5 Meals. Get a $5 chef-designed salad,
     // wrap, warm bowl, or market plate. In-store only at 280 W. Main Street, Unit #100 [Freehold, New Jersey]. From 11/20/2026 -
     // 11/21/2026 ... One per person." Same terms at 3085 Sheridan Drive, Suite #410, Amherst (Station Twelve). Two stores only.
+    // Just Salad "$9.99 Market Plate", read on justsalad.com/terms on 2026-12-04: "Promo Details - $9.99 Market Plate -
+    //   12/1/2026 - 12/31/2026. Valid in-store, online, and on the Just Salad app at all Just Salad locations ... Valid on any
+    //   Market Plate ... One per person ... Exclusively available through JS Rewards." Market plates are $14.99 on
+    //   order.justsalad.com (City Hall, New York store). JS Rewards is the chain's free account.
+    { from: "2026-12-04", until: "2026-12-31", alongside: true, deal: { "brand":"Just Salad","cat":"Salads","color":"#f15a29","ic":"JS","deal":"$9.99 Market Plates","desc":"Any market plate, usually up to $14.99, for JS Rewards members (free account). In store, online or in the app. One per person.","tags":["app"],"value":5,"expires":"Through Dec 31, 2026","url":"https://www.justsalad.com/terms","best":false,"region":"Northeast & Select states","est_savings":5,"expires_on":"2026-12-31" } },
     { from: "2026-11-20", until: "2026-11-21", alongside: true, deal: { "brand":"Just Salad","cat":"Salads","color":"#f15a29","ic":"JS","deal":"$5 Salads, Wraps and Bowls","desc":"November 20 and 21 at the new Freehold, NJ and Amherst, NY stores. One per person, in store.","tags":[],"value":5,"expires":"November 20 to 21, 2026","url":"https://www.justsalad.com/grandopening","best":false,"region":"Freehold, NJ & Amherst, NY only","est_savings":8 } },
     // Bento Asian Kitchen + Sushi, read from eatatbento.com/specials on 2026-11-14: "$5 SUSHI ROLLS, EVERY WEDNESDAY! Enjoy
     // fresh, made-to-order rolls, every Wednesday at select locations. In-store only. Spicy Tuna Roll-$5, Mex Roll-$5, Florida
     // Roll-$5, Veggie Roll-$5, Cali Roll-$5". 13 Florida locations; the page does not name the select locations. Shows
     // Wednesdays only. Owner asked for more poke and sushi places (2026-11-13).
+    // Bento "12 Days of BENTO, December 13-24", read on the flyer image on eatatbento.com/specials on 2026-12-04: "December 19th
+    //   $7 any 1 protein poke bowl", "December 23rd $11 any signature sushi bowl", "December 24th $12 any signature sushi roll";
+    //   "Available in-store only; dine-in or take-out. Limit 1 redemption per check, while supplies last." Regular prices on
+    //   order.eatatbento.com (Boca Raton): Poke Bowl, 1 Protein $12.95; signature sushi bowls $15.50; signature rolls $16.50.
+    //   Not listed: Dec 13-17 (drink, wontons, dumplings, bao, kids meal), Dec 18 ($6 classic roll, the Wednesday card is
+    //   cheaper), Dec 20 (fried rice), Dec 21 (the pictured chicken bowl is fried) and Dec 22 (noodle bowl).
+    { from: "2026-12-19", until: "2026-12-19", deal: { brand: "Bento Asian Kitchen + Sushi", cat: "Sushi", color: "#e03a3e", ic: "BE", deal: "$7 Poke Bowl", desc: "Any one-protein poke bowl, usually $12.95. In store only, dine-in or take-out. One per check, while supplies last.", tags: [], value: 5, expires: "December 19, 2026 only", url: "https://www.eatatbento.com/specials", best: false, region: "Florida only", est_savings: 6 } },
+    { from: "2026-12-23", until: "2026-12-23", deal: { brand: "Bento Asian Kitchen + Sushi", cat: "Sushi", color: "#e03a3e", ic: "BE", deal: "$11 Signature Sushi Bowl", desc: "Any signature sushi bowl, usually $15.50. In store only, dine-in or take-out. One per check, while supplies last.", tags: [], value: 5, expires: "December 23, 2026 only", url: "https://www.eatatbento.com/specials", best: false, region: "Florida only", est_savings: 4 } },
+    { from: "2026-12-24", until: "2026-12-24", deal: { brand: "Bento Asian Kitchen + Sushi", cat: "Sushi", color: "#e03a3e", ic: "BE", deal: "$12 Signature Sushi Roll", desc: "Any signature roll, usually $16.50. In store only, dine-in or take-out. One per check, while supplies last.", tags: [], value: 5, expires: "December 24, 2026 only", url: "https://www.eatatbento.com/specials", best: false, region: "Florida only", est_savings: 4 } },
     { until: "2026-12-31", dow: 3, deal: { brand: "Bento Asian Kitchen + Sushi", cat: "Sushi", color: "#e03a3e", ic: "BE", deal: "$5 Sushi Rolls", desc: "Spicy Tuna, California, Veggie, Florida and Mex rolls, in store at select locations. Ask before ordering.", tags: [], value: 4, expires: "Wednesdays only", url: "https://www.eatatbento.com/specials", best: false, region: "Florida only", est_savings: 3 } },
     // Blue Sushi Sake Grill, read from bluesushisakegrill.com/daily-specials on 2026-11-14: "VEGAN & SAKE TUESDAY. 25% OFF VEGAN
     // ITEMS (VG). all day. all vegan items. every tuesday." 24 full-service restaurants in 13 states. Shows Tuesdays only.
