@@ -1,46 +1,70 @@
 {
-  "updated": "2026-12-05",
-  "updatedAt": "2026-12-05T17:06:50.339Z",
+  "updated": "2026-12-06",
+  "updatedAt": "2026-12-06T11:06:01.062Z",
   "deals": [
+    {
+      "brand": "El Pollo Loco",
+      "cat": "Chicken",
+      "color": "#e4002b",
+      "ic": "EPL",
+      "deal": "$20 Off 12pc Family Meal + Churros",
+      "desc": "Loco Rewards members get $20 off a 12pc Leg and Thigh Family Meal with 6 churros today only. Free account required.",
+      "tags": [
+        "app"
+      ],
+      "value": 5,
+      "expires": "Today only (Dec 6, 2026)",
+      "url": "https://www.elpolloloco.com/promotions/twelve-days-of-pollo",
+      "best": false,
+      "est_savings": 20,
+      "region": "Select states (mostly CA, AZ, TX, NV)",
+      "id": "d6d6b3fd",
+      "isNew": true,
+      "endingSoon": true,
+      "expires_on": "2026-12-06",
+      "verified_on": "2026-12-06"
+    },
     {
       "brand": "Tropical Smoothie Cafe",
       "cat": "Bowls",
-      "color": "#00a99d",
+      "color": "#e2231a",
       "ic": "TS",
-      "deal": "$6 Acai Bowls",
-      "desc": "Tropic Rewards members (free account) get any acai bowl for $6 in the app or online through Dec 13.",
+      "deal": "Any Acai Bowl for $6",
+      "desc": "Tropic Rewards members get any acai bowl for $6 on every order through Dec 13. Free account required.",
       "tags": [
         "app"
       ],
       "value": 3,
       "expires": "Through December 13, 2026",
       "url": "https://www.tropicalsmoothiecafe.com/acai-bowl-promo",
+      "best": false,
       "est_savings": 3.5,
-      "id": "1d6b0175",
+      "region": "National",
+      "id": "01c89c15",
       "isNew": true,
       "endingSoon": false,
       "expires_on": "2026-12-13",
-      "verified_on": "2026-12-05",
-      "best": false
+      "verified_on": "2026-12-06"
     },
     {
-      "brand": "Smoothie King",
-      "cat": "Smoothies",
-      "color": "#e4002b",
-      "ic": "SK",
-      "deal": "Flatbread & Smoothie Bundle $9.99",
-      "desc": "Pair any Chicken Flatbread with a 20oz Fruit Classic Smoothie for one bundle price; price varies by location.",
+      "brand": "Tijuana Flats",
+      "cat": "Mexican",
+      "color": "#f7941e",
+      "ic": "TF",
+      "deal": "Buy One Entree, Get One Free",
+      "desc": "Use code BOGODEC on Sundays through Dec 27 for a free lower-priced entree. Dine-in only.",
       "tags": [],
-      "value": 3,
-      "expires": "Ongoing",
-      "url": "https://www.smoothieking.com/landing-pages/chicken-flatbread-smoothie-bundle/",
-      "est_savings": 4,
-      "id": "a0ad8975",
+      "value": 4,
+      "expires": "Sundays only, through December 27, 2026",
+      "url": "https://www.tijuanaflats.com/promotions/specials-and-deals",
+      "best": false,
+      "est_savings": 8,
+      "region": "FL & Southeast",
+      "id": "a5f40fb4",
       "isNew": true,
       "endingSoon": false,
-      "expires_on": null,
-      "verified_on": "2026-12-05",
-      "best": false
+      "expires_on": "2026-12-27",
+      "verified_on": "2026-12-06"
     },
     {
       "brand": "Mezeh",
@@ -59,7 +83,7 @@
       "region": "VA, MD, DC, PA, NJ, NY & NC",
       "est_savings": 13,
       "expires_on": "2026-12-31",
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "a7d5df9c",
       "isNew": false,
       "endingSoon": false
@@ -81,7 +105,7 @@
       "est_savings": 5,
       "id": "3d9d78ea",
       "expires_on": "2026-12-31",
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "best": false,
       "isNew": false,
       "endingSoon": false
@@ -103,52 +127,96 @@
       "region": "Northeast & Select states",
       "est_savings": 5,
       "expires_on": "2026-12-31",
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "a052c11c",
       "isNew": false,
       "endingSoon": false
     },
     {
-      "brand": "Tijuana Flats",
+      "brand": "Hot Head Burritos",
       "cat": "Mexican",
-      "color": "#d0342c",
-      "ic": "TF",
-      "deal": "Two Entrees, Drinks and a Starter for $24",
-      "desc": "In store, online or in the app. Select menu items.",
+      "color": "#c8102e",
+      "ic": "HH",
+      "deal": "2 Burritos or Bowls for $16.99",
+      "desc": "Every Sunday, all day. Two at regular price are about $21.50. Extras cost more. Just order as usual.",
       "tags": [],
-      "value": 4,
-      "expires": "Saturdays only",
-      "url": "https://www.tijuanaflats.com/promotions/offer-terms",
+      "value": 3,
+      "expires": "Sundays only",
+      "url": "https://hotheadburritos.com/deals",
       "best": false,
-      "region": "FL & Southeast",
-      "est_savings": 8,
+      "region": "OH, IN, KY, FL & 4 more states",
+      "est_savings": 4,
       "isNew": true,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
-      "id": "f33afdf4"
+      "verified_on": "2026-12-06",
+      "id": "e9ac8934"
     },
     {
-      "brand": "El Pollo Loco",
-      "cat": "Chicken",
-      "color": "#e4002b",
-      "ic": "EPL",
-      "deal": "$10 Off a $35 Order",
-      "desc": "Saturday only, for Loco Rewards members (free account). Apply the reward in the app or online, or scan the app in store.",
+      "brand": "Westover Taco",
+      "cat": "Mexican",
+      "color": "#e85d04",
+      "ic": "WT",
+      "deal": "Kids Eat Free",
+      "desc": "Every Sunday with the purchase of an adult meal. A kids meal is $10 on other days.",
       "tags": [
-        "app"
+        "free"
       ],
       "value": 4,
-      "expires": "December 5, 2026 only",
-      "url": "https://www.elpolloloco.com/promotions/12-days-of-pollo-offer-terms",
+      "expires": "Sundays only",
+      "url": "https://westovertaco.com/specials",
       "best": false,
-      "region": "West & Southwest",
+      "region": "Arlington, VA",
       "est_savings": 10,
       "isNew": true,
       "endingSoon": false,
-      "expires_on": "2026-12-05",
-      "verified_on": "2026-12-05",
-      "id": "63f83194"
+      "expires_on": null,
+      "verified_on": "2026-12-06",
+      "id": "a3d5fe1a"
+    },
+    {
+      "brand": "The Fresh Market",
+      "cat": "Sushi",
+      "color": "#4a7729",
+      "ic": "FM",
+      "deal": "$7 Sushi Rolls",
+      "desc": "Every Sunday for TFM Rewards members (free account). Seven kinds, limit four. Tuna rolls are about $4 less than usual.",
+      "tags": [
+        "app"
+      ],
+      "value": 3,
+      "expires": "Sundays only",
+      "url": "https://www.thefreshmarket.com/dailydeals",
+      "best": false,
+      "region": "22 states (Southeast, Mid-Atlantic & Midwest)",
+      "est_savings": 3,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-06",
+      "id": "404e5d07"
+    },
+    {
+      "brand": "Tropical Smoothie Cafe",
+      "cat": "Smoothies",
+      "color": "#00A651",
+      "ic": "TSC",
+      "deal": "$2 Smoothie with Any Food Item",
+      "desc": "A 24 oz smoothie for $2 when you buy a wrap, flatbread or bowl. Enter code SCORE online or in the app. Not valid in the cafe.",
+      "tags": [
+        "code"
+      ],
+      "value": 5,
+      "expires": "Sundays and Mondays only",
+      "url": "https://www.tropicalsmoothiecafe.com/football",
+      "best": true,
+      "region": "National",
+      "est_savings": 5,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-06",
+      "id": "d0b60663"
     },
     {
       "brand": "Pita Way",
@@ -169,7 +237,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "43255cdd"
     },
     {
@@ -186,10 +254,10 @@
       "value": 4,
       "expires": "Saturdays and Sundays only",
       "est_savings": 15,
-      "isNew": true,
+      "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "f4e72a37"
     },
     {
@@ -211,7 +279,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "e8405f00"
     },
     {
@@ -231,7 +299,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "f70ab7f0"
     },
     {
@@ -251,10 +319,10 @@
       "best": false,
       "region": "Texas only",
       "est_savings": 6,
-      "isNew": true,
+      "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "c62efff7"
     },
     {
@@ -277,7 +345,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "8b327ebc"
     },
     {
@@ -299,7 +367,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "f954f784"
     },
     {
@@ -319,7 +387,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "dc1705e8"
     },
     {
@@ -341,31 +409,8 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-05",
+      "verified_on": "2026-12-06",
       "id": "29b7c84b"
-    },
-    {
-      "brand": "Jason's Deli",
-      "cat": "Salads",
-      "color": "#00543d",
-      "ic": "JD",
-      "deal": "$5 Salad Bar Today Only",
-      "desc": "Free Deli Dollars account required, loaded today only. Must order in person at your local deli.",
-      "tags": [
-        "free",
-        "app"
-      ],
-      "value": 4,
-      "expires": "Today, December 5, 2026 only",
-      "url": "https://www.jasonsdeli.com",
-      "est_savings": 4,
-      "id": "5b74af15",
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-05",
-      "verified_on": "2026-12-05",
-      "region": "South & Central",
-      "best": true
     }
   ]
 }
