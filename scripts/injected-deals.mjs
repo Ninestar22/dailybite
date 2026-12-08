@@ -139,6 +139,37 @@ export const EVERGREEN = [
     // Señor Ramon Taqueria (Leesburg, Sterling, Chantilly, Reston), read on senorramon.com on 2026-12-01: "Taco Tuesday.
     //   Celebrate Tuesdays the right way: 2 Traditional Tacos for $6. 2 Specialty Tacos + a soft drink for $10". Traditional
     //   tacos are $4.25 (pollo, carnitas, al pastor) to $5.00 (carne asada) on its Chantilly ordering menu. Re-check monthly.
+    // WEEKDAY LUNCH SPECIALS NEAR RESTON (owner, 2026-12-06, after approving Silver Diner's lunch special and asking a third
+    //   time for more healthy deals). Each was read on the restaurant's own site on 2026-12-06/07; only healthy dishes whose
+    //   regular price is printed on the same site are listed. Re-check monthly.
+    // Sa-ao Thai & Sushi, 11730 Plaza America Dr, Reston: saaothaisushi.com food menu, "Sushi - Lunch Bowl ... Poke Don $16.50"
+    //   (also Chirashi $18.50), "Dine-In Only. Monday - Friday 11:00 am - 03:00 pm. Excluding Holidays. Included a choice of
+    //   Miso Soup or House Salad"; regular "Poke Don $27.95", "Chirashi $30.95".
+    // Kusshi, Reston Town Center: kusshisushi.com/menu-reston-town-center "Lunch Menu Monday-Friday Open-3pm"; lunch PDF "Sushi
+    //   Combos: Pick 2 for $14 -or- Pick 3 for $19", "Sushi Bowls $22"; the same rolls are $9 each and the bowls $28 to $35 on
+    //   the dinner PDF dated 2026-11-23.
+    // Kumo Sushi, 2338 Woodland Crossing Dr, Herndon: herndonkumosushi.com order page, "Maki Lunch Special, Monday to Friday,
+    //   11:00am to 3:00pm ... Maki Any Three Rolls (Lunch) $15.75"; spicy tuna, salmon and yellowtail rolls are $7.25 each on
+    //   its All Day Menu.
+    // Nan Thai, 13021 Worldgate Dr, Herndon: nanthairestaurant.com/menu, "Lunch Special - Entrees. Mon-Thu 10:45 AM - 2:45 PM,
+    //   Fri 10:45 AM - 12:45 PM, Sat-Sun 11:45 AM - 2:45 PM ... Lunch SP - Kapow ... $16.00+"; regular Kapow $20.00+, Garlic
+    //   Pepper and Pad Pik Pow $22.00+.
+    // Joon, 8045 Leesburg Pike, Vienna (Tysons): eatjoon.com/menus lunch PDF, "$20 LUNCH. Tuesday through Friday | 11:30am - 4pm
+    //   ... Chicken Kabob ... Choice of mast-o musir or cucumber salad"; the chicken kabob is $27 on its dinner PDF.
+    // Sushi Prince, Main St, Fairfax: sushi-prince.com/lunchspecial "Lunch Special Mon. - Sat. 11:30am - 2:30pm ... Lunch
+    //   Chirash Bowl $24"; sushi-prince.com/entrees "Chirashi Bowl $39".
+    { until: "2027-02-28", dow: [1, 2, 3, 4, 5], alongside: true, deal: { "brand":"Sa-ao Thai & Sushi","cat":"Sushi","color":"#8a1c1c","ic":"SA","deal":"$16.50 Poke Bowl at Lunch","desc":"Weekdays 11 AM to 3 PM, dine-in only, with miso soup or salad. The Poke Don is $27.95 on the regular menu. Not on holidays.","tags":[],"value":5,"expires":"Weekdays, 11 AM to 3 PM","url":"https://saaothaisushi.com/reston-saao-thai-and-sushi-food-menu","best":false,"region":"Reston, VA","est_savings":11 } },
+    { until: "2027-02-28", dow: [1, 2, 3, 4, 5], alongside: true, deal: { "brand":"Kusshi","cat":"Sushi","color":"#b08d57","ic":"KU","deal":"3 Sushi Rolls for $19 at Lunch","desc":"Weekdays until 3 PM at Reston Town Center. The same rolls are $9 each at dinner. Sushi bowls are $22 at lunch.","tags":[],"value":5,"expires":"Weekdays until 3 PM","url":"https://www.kusshisushi.com/menu-reston-town-center/","best":false,"region":"Reston, VA","est_savings":8 } },
+    { until: "2027-02-28", dow: [1, 2, 3, 4, 5], alongside: true, deal: { "brand":"Kumo Sushi","cat":"Sushi","color":"#1f3a5f","ic":"KS","deal":"3 Sushi Rolls for $15.75 at Lunch","desc":"Weekdays 11 AM to 3 PM, with soup or salad. Rolls such as spicy tuna are $7.25 each on the regular menu.","tags":[],"value":5,"expires":"Weekdays, 11 AM to 3 PM","url":"https://www.herndonkumosushi.com/","best":false,"region":"Herndon, VA","est_savings":6 } },
+    { until: "2027-02-28", alongside: true, deal: { "brand":"Nan Thai","cat":"Thai","color":"#c77d0a","ic":"NT","deal":"$16 Thai Stir-Fry Lunch","desc":"Basil, ginger, cashew or garlic pepper stir-fry with jasmine rice, $20 to $22 at dinner. Lunch ends 2:45 PM, or 12:45 PM on a Friday.","tags":[],"value":4,"expires":"Daily at lunch","url":"https://nanthairestaurant.com/menu","best":false,"region":"Herndon, VA","est_savings":4 } },
+    { until: "2027-02-28", dow: [2, 3, 4, 5], alongside: true, deal: { "brand":"Joon","cat":"Mediterranean","color":"#1f4e79","ic":"JO","deal":"$20 Chicken Kabob Lunch","desc":"Tuesday to Friday, 11:30 AM to 4 PM, with a yogurt dip or cucumber salad. The chicken kabob is $27 at dinner.","tags":[],"value":5,"expires":"Tuesday to Friday, 11:30 AM to 4 PM","url":"https://eatjoon.com/menus","best":false,"region":"Vienna, VA","est_savings":7 } },
+    { until: "2027-02-28", dow: [1, 2, 3, 4, 5, 6], alongside: true, deal: { "brand":"Sushi Prince","cat":"Sushi","color":"#22313f","ic":"SP","deal":"$24 Chirashi Bowl at Lunch","desc":"Monday to Saturday, 11:30 AM to 2:30 PM. The chirashi bowl is $39 on the regular menu.","tags":[],"value":5,"expires":"Monday to Saturday, 11:30 AM to 2:30 PM","url":"https://sushi-prince.com/lunchspecial","best":false,"region":"Fairfax, VA","est_savings":15 } },
+    // HALF-PRICE OYSTER NIGHTS (owner said yes to oysters on 2026-12-06). PassionFish Reston, passionfishreston.com/event/
+    //   passionfish-perks: "1/2 price oysters on Thursdays" (the other perks are wine and cocktails and are not listed).
+    //   Kalypso's Sports Tavern, Lake Anne, kalypsossportstavern.com: "Thursday: half-price oysters, raw or chargrilled",
+    //   "Dine-in only for all specials & events", "Sun - Thu 11 am - 1 am, Fri - Sat 11 am - 2 am".
+    { until: "2027-02-28", dow: 4, alongside: true, deal: { "brand":"PassionFish","cat":"Seafood","color":"#0b5c7a","ic":"PF","deal":"Half-Price Oysters","desc":"Every Thursday at the Reston Town Center restaurant. Ask your server.","tags":[],"value":5,"expires":"Thursdays only","url":"https://www.passionfishreston.com/event/passionfish-perks/","best":false,"region":"Reston, VA","est_savings":9 } },
+    { until: "2027-02-28", dow: 4, alongside: true, deal: { "brand":"Kalypso's Sports Tavern","cat":"Seafood","color":"#1d4f91","ic":"KA","deal":"Half-Price Oysters","desc":"Every Thursday, raw or chargrilled, dine-in only at Lake Anne. Open until 1 AM.","tags":[],"value":5,"expires":"Thursdays only","url":"https://www.kalypsossportstavern.com/","best":false,"region":"Reston, VA","est_savings":9 } },
     // Silver Diner (23 diners in Virginia, Maryland, DC and New Jersey; Reston is one), added at the owner's request on
     //   2026-12-04. Read on silverdiner.com/menu-blueplates: "Blue Plate Lunch Favorites ... Available Monday - Friday 11am - 4pm.
     //   No substitutions, not available to go or on national holidays ... Lemon Chicken Piccata (heart healthy) ... 13.99".
@@ -149,6 +180,13 @@ export const EVERGREEN = [
     // The Fresh Market (about 160 stores; DC area: Alexandria VA and Rockville MD), read on thefreshmarket.com/dailydeals on
     //   2026-12-01: "$7 meals every day ... See all of the $7 meals for TFM Rewards! members below!" / "Sunday: Can't-Miss $7
     //   Sushi ... $7.00 ea | Limit 4". The page prints "Save at least" figures per roll from $0.99 (vegetable) to $3.99 (tuna).
+    // Same page, read 2026-12-04: "Wednesday ... Grab and Go Sandwiches: $7.00 ea, Green Leaf Salads: $7.00 ea, Wraps: $7.00 ea
+    //   ... Excludes paninis and produce snack packs | Limit 4"; "Thursday ... $7 Bistro Meals ... Only $7.00 per meal ... Limit 4"
+    //   and "$7 Roasted Chicken ... Save at least $1.99 ea ... Limit 2". Wraps and sandwiches are $10.09 on
+    //   shop.thefreshmarket.com (delivery prices run about 12% above the shelf). Listed from 2026-12-07, after the owner
+    //   allowed savings of $2 to $3. Not listed: Monday comfort bowls (mac and cheese, meatloaf), pizza and wings days.
+    { until: "2027-02-28", dow: 3, deal: { "brand":"The Fresh Market","cat":"Grocery","color":"#4a7729","ic":"FM","deal":"$7 Salads, Wraps and Sandwiches","desc":"Every Wednesday for TFM Rewards members (free account). Grab-and-go items, about $9 to $10 on other days. Limit four.","tags":["app"],"value":3,"expires":"Wednesdays only","url":"https://www.thefreshmarket.com/dailydeals","best":false,"region":"22 states (Southeast, Mid-Atlantic & Midwest)","est_savings":2 } },
+    { until: "2027-02-28", dow: 4, deal: { "brand":"The Fresh Market","cat":"Grocery","color":"#4a7729","ic":"FM","deal":"$7 Roasted Chicken or Bistro Meal","desc":"Every Thursday for TFM Rewards members (free account). The whole roasted chicken is at least $1.99 off. Heat-and-serve meals are $7 too.","tags":["app"],"value":3,"expires":"Thursdays only","url":"https://www.thefreshmarket.com/dailydeals","best":false,"region":"22 states (Southeast, Mid-Atlantic & Midwest)","est_savings":2 } },
     { until: "2027-02-28", dow: 0, deal: { "brand":"The Fresh Market","cat":"Sushi","color":"#4a7729","ic":"FM","deal":"$7 Sushi Rolls","desc":"Every Sunday for TFM Rewards members (free account). Seven kinds, limit four. Tuna rolls are about $4 less than usual.","tags":["app"],"value":3,"expires":"Sundays only","url":"https://www.thefreshmarket.com/dailydeals","best":false,"region":"22 states (Southeast, Mid-Atlantic & Midwest)","est_savings":3 } },
     // SoBoL (acai and smoothie bowls; 86 shops: NY 59, CT 6, MA 5, NJ 5, FL 4, NC 3, DE, MD, NH, PA and VA [Gainesville] 1 each),
     //   read on the mysobol.com homepage on 2026-11-24: "Every Tuesday at SoBoL: Kids Eat Free. Buy a classic bowl. Your kid's
