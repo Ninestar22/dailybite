@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-08",
-  "updatedAt": "2026-12-08T11:05:12.084Z",
+  "updatedAt": "2026-12-09T02:27:39.062Z",
   "deals": [
     {
       "brand": "Tropical Smoothie Cafe",
@@ -24,29 +24,6 @@
       "endingSoon": false,
       "expires_on": "2026-12-13",
       "verified_on": "2026-12-08"
-    },
-    {
-      "brand": "El Pollo Loco",
-      "cat": "Chicken",
-      "color": "#e4002b",
-      "ic": "EPL",
-      "deal": "$5 Off a $20 Order",
-      "desc": "Free Loco Rewards account required. Part of 12 Days of Pollo, code valid through today only.",
-      "tags": [
-        "free",
-        "app"
-      ],
-      "value": 4,
-      "expires": "Through December 8, 2026",
-      "url": "https://www.elpolloloco.com/promotions/twelve-days-of-pollo",
-      "est_savings": 5,
-      "region": "West & Southwest",
-      "id": "c6c5c82e",
-      "isNew": false,
-      "endingSoon": true,
-      "expires_on": "2026-12-08",
-      "verified_on": "2026-12-08",
-      "best": false
     },
     {
       "brand": "Giant Food",
@@ -417,28 +394,6 @@
       "id": "c6ebdf27"
     },
     {
-      "brand": "El Pollo Loco",
-      "cat": "Chicken",
-      "color": "#e4002b",
-      "ic": "EPL",
-      "deal": "3 Tacos for $6",
-      "desc": "Tuesday only, for Loco Rewards members (free account). Apply the reward in the app or online, or scan the app in store.",
-      "tags": [
-        "app"
-      ],
-      "value": 4,
-      "expires": "December 8, 2026 only",
-      "url": "https://www.elpolloloco.com/promotions/12-days-of-pollo-offer-terms",
-      "best": false,
-      "region": "West & Southwest",
-      "est_savings": 4,
-      "isNew": true,
-      "endingSoon": true,
-      "expires_on": "2026-12-08",
-      "verified_on": "2026-12-08",
-      "id": "c7f63b7f"
-    },
-    {
       "brand": "Uncle Julio's",
       "cat": "Mexican",
       "color": "#7a1f1f",
@@ -796,6 +751,25 @@
       "expires_on": null,
       "verified_on": "2026-12-08",
       "id": "55a8faa4"
+    },
+    {
+      "brand": "Pei Wei",
+      "cat": "Asian",
+      "color": "#e2231a",
+      "ic": "PW",
+      "deal": "10% Off $100+ Catering Orders",
+      "desc": "Use code JINGLE10 at catering.peiwei.com.",
+      "tags": [],
+      "value": 3,
+      "expires": "Through December 31, 2026",
+      "url": "https://catering.peiwei.com",
+      "est_savings": 10,
+      "id": "59e0da0f",
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": "2026-12-31",
+      "verified_on": "2026-12-08",
+      "best": false
     }
   ]
 }
