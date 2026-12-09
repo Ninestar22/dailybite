@@ -938,169 +938,6 @@ export const EXTRA_EXPLAINERS = [
     "more": "<p>The $7 days make The Fresh Market one of the few grocers with a ready-to-eat deal every day of the week. For a quick healthy dinner the Thursday roasted chicken is the simplest pick, and Sunday is the store's sushi day: see how it compares in the <a href=\"/sushi-deals\" style=\"color:var(--accent2)\">grocery sushi guide</a> and the <a href=\"/rotisserie-chicken-prices\" style=\"color:var(--accent2)\">rotisserie chicken price list</a>. The cards for the three healthy days appear on <a href=\"/\" style=\"color:var(--accent2)\">today's list</a> on their day.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-04): <a href=\"https://www.thefreshmarket.com/dailydeals\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">thefreshmarket.com/dailydeals</a></p>"
   },
   {
-    "slug": "silver-diner-blue-plate-specials",
-    "brand": "Silver Diner",
-    "chainSlug": null,
-    "day": null,
-    "title": "Silver Diner Blue Plate Specials: Menu, Prices and Hours (2026)",
-    "h1": "Silver Diner Blue Plate Specials",
-    "desc": "Silver Diner's weekday Blue Plate Specials: breakfast with coffee and juice from $11.99 until 11 AM, and lunch plates at $12.99 to $13.99 from 11 AM to 4 PM. The full list with prices, the healthiest pick and the dine-in rules.",
-    "answer": "Silver Diner's <strong>Blue Plate Specials</strong> run <strong>Monday through Friday</strong>, dine-in only. Breakfast plates are <strong>$11.99 to $14.99 with coffee and juice included</strong> until 11 AM, and lunch plates are <strong>$12.99 or $13.99 from 11 AM to 4 PM</strong>. The best healthy value is the <strong>Lemon Chicken Piccata at $13.99</strong>: the same dish is $19.99 on the regular menu.",
-    "facts": [
-      [
-        "Days",
-        "Monday through Friday; not available on national holidays"
-      ],
-      [
-        "Breakfast",
-        "Until 11 AM, $11.99 to $14.99, coffee and juice included"
-      ],
-      [
-        "Lunch",
-        "11 AM to 4 PM, $12.99 or $13.99"
-      ],
-      [
-        "Rules",
-        "Dine-in only: no substitutions and not available to go"
-      ],
-      [
-        "Healthiest pick",
-        "Lemon Chicken Piccata, $13.99 (600 calories, 45 g protein, marked heart healthy); $19.99 on the regular menu"
-      ],
-      [
-        "Where",
-        "23 diners in Virginia, Maryland, Washington DC and New Jersey; pricing and availability may vary by location"
-      ],
-      [
-        "Checked",
-        "December 4, 2026, on silverdiner.com"
-      ]
-    ],
-    "table": {
-      "head": [
-        "Meal",
-        "Plate",
-        "Price"
-      ],
-      "rows": [
-        [
-          "Lunch",
-          "Lemon Chicken Piccata with farro and vegetables (600 cal)",
-          "$13.99"
-        ],
-        [
-          "Lunch",
-          "Choose Two: half sandwich, soup bowl or side salad",
-          "$12.99"
-        ],
-        [
-          "Lunch",
-          "Classic BLT",
-          "$12.99"
-        ],
-        [
-          "Lunch",
-          "Grilled Cheese Classic Combo with tomato bisque",
-          "$13.99"
-        ],
-        [
-          "Lunch",
-          "Albacore Tuna Salad Melt",
-          "$13.99"
-        ],
-        [
-          "Lunch",
-          "Creekstone Farms Smash Burger",
-          "$13.99"
-        ],
-        [
-          "Lunch",
-          "Turkey and Avocado Smash Burger",
-          "$13.99"
-        ],
-        [
-          "Lunch",
-          "Beyond Meat Smash Burger",
-          "$13.99"
-        ],
-        [
-          "Lunch",
-          "Alaskan Cod Fish and Chips",
-          "$13.99"
-        ],
-        [
-          "Breakfast",
-          "Avocado Toast and Eggs (500 cal)",
-          "$11.99"
-        ],
-        [
-          "Breakfast",
-          "Jack Cheddar Cheese Omelet",
-          "$11.99"
-        ],
-        [
-          "Breakfast",
-          "Country Griddle",
-          "$12.99"
-        ],
-        [
-          "Breakfast",
-          "Egg Sandwich",
-          "$12.99"
-        ],
-        [
-          "Breakfast",
-          "The American Favorite",
-          "$13.99"
-        ],
-        [
-          "Breakfast",
-          "Oat Milk Protein Pancakes, short stack (25 g protein)",
-          "$13.99"
-        ],
-        [
-          "Breakfast",
-          "Quinoa and Coconut Pancakes, short stack (520 cal)",
-          "$13.99"
-        ],
-        [
-          "Breakfast",
-          "Buttermilk Pancakes and Eggs",
-          "$14.99"
-        ],
-        [
-          "Breakfast",
-          "Chili Crisp Egg Burrito",
-          "$14.99"
-        ]
-      ],
-      "note": "Breakfast prices include coffee and juice. Read on silverdiner.com/menu-blueplates on December 4, 2026."
-    },
-    "faq": [
-      [
-        "What time are Silver Diner's Blue Plate Specials?",
-        "Breakfast specials run Monday through Friday until 11 AM, and lunch specials run Monday through Friday from 11 AM to 4 PM. They are not offered on weekends or national holidays."
-      ],
-      [
-        "Can I order a Blue Plate Special to go?",
-        "No. Silver Diner's menu says the Blue Plate Specials are not available to go and allow no substitutions."
-      ],
-      [
-        "What is the healthiest Blue Plate Special?",
-        "At lunch, the Lemon Chicken Piccata: 600 calories and 45 grams of protein, served with farro and vegetables, and marked heart healthy on the menu. At breakfast, the Avocado Toast and Eggs is 500 calories."
-      ],
-      [
-        "How much do you save?",
-        "The Lemon Chicken Piccata is $13.99 as a Blue Plate lunch and $19.99 on the regular menu, so $6 less. The breakfast plates also include coffee and juice."
-      ],
-      [
-        "Is there a senior menu?",
-        "Yes. Silver Senior Favorites are $9.99 breakfast plates for guests 65 and older. Coffee and juice are not included with those."
-      ]
-    ],
-    "more": "<p>Silver Diner is a sit-down chain, so its Blue Plate Specials work like an early-bird menu: the same kitchen and the same dishes at a lower weekday price, as long as you eat in. DailyBite lists the Lemon Chicken Piccata because it is the one clearly healthy plate with a posted regular price to compare. More weekday lunch prices near the Reston diner are on the <a href=\"/reston-lunch-specials\" style=\"color:var(--accent2)\">Reston lunch specials page</a>, and every repeating deal is in <a href=\"/food-deals-by-day\" style=\"color:var(--accent2)\">food deals by day</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-04): <a href=\"https://www.silverdiner.com/menu-blueplates\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">silverdiner.com/menu-blueplates</a> &middot; <a href=\"https://www.silverdiner.com/menu-entrees\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">silverdiner.com/menu-entrees</a></p>"
-  },
-  {
     "slug": "uncle-julios-taco-bar-tuesday",
     "brand": "Uncle Julio's",
     "chainSlug": null,
@@ -1223,12 +1060,6 @@ export const EXTRA_EXPLAINERS = [
           "Rolls $9 each; bowls $28 to $35 at dinner"
         ],
         [
-          "Silver Diner, Reston",
-          "Lemon Chicken Piccata $13.99",
-          "Monday to Friday, 11 AM to 4 PM, dine-in",
-          "$19.99"
-        ],
-        [
           "Kumo Sushi, Woodland Crossing, Herndon",
           "Three sushi rolls $15.75, with soup or salad",
           "Monday to Friday, 11 AM to 3 PM",
@@ -1301,7 +1132,7 @@ export const EXTRA_EXPLAINERS = [
         "No. These are menu prices at set times. Order from the lunch menu or name the special."
       ]
     ],
-    "more": "<p>This page covers Reston, Herndon and Tysons because DailyBite's owner lives in Reston and tests these deals in person. Every row is a posted special with a time window, not an everyday price, and only healthy dishes are listed: sushi and poke, grilled chicken, kabobs, stir-fries and oysters. For Silver Diner's full weekday list see <a href=\"/silver-diner-blue-plate-specials\" style=\"color:var(--accent2)\">Blue Plate Specials</a>; for the Tuesday tray see <a href=\"/uncle-julios-taco-bar-tuesday\" style=\"color:var(--accent2)\">Uncle Julio's Taco Bar Tuesday</a>; for the Friday rolls see <a href=\"/harris-teeter-5-sushi-friday\" style=\"color:var(--accent2)\">Harris Teeter sushi Friday</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (December 4 to 7, 2026): <a href=\"https://saaothaisushi.com/reston-saao-thai-and-sushi-food-menu\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">saaothaisushi.com</a> &middot; <a href=\"https://www.kusshisushi.com/menu-reston-town-center/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">kusshisushi.com</a> &middot; <a href=\"https://www.silverdiner.com/menu-blueplates\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">silverdiner.com</a> &middot; <a href=\"https://www.herndonkumosushi.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">herndonkumosushi.com</a> &middot; <a href=\"https://nanthairestaurant.com/menu\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">nanthairestaurant.com</a> &middot; <a href=\"https://eatjoon.com/menus\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">eatjoon.com</a> &middot; <a href=\"https://unclejulios.com/menu/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">unclejulios.com</a> &middot; <a href=\"https://www.senorramon.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">senorramon.com</a> &middot; <a href=\"https://www.passionfishreston.com/event/passionfish-perks/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">passionfishreston.com</a> &middot; <a href=\"https://www.kalypsossportstavern.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">kalypsossportstavern.com</a></p>"
+    "more": "<p>This page covers Reston, Herndon and Tysons because DailyBite's owner lives in Reston and tests these deals in person. Every row is a posted special with a time window, not an everyday price, and only healthy dishes are listed: sushi and poke, kabobs, stir-fries and oysters. For the Tuesday tray see <a href=\"/uncle-julios-taco-bar-tuesday\" style=\"color:var(--accent2)\">Uncle Julio's Taco Bar Tuesday</a>; for the Friday rolls see <a href=\"/harris-teeter-5-sushi-friday\" style=\"color:var(--accent2)\">Harris Teeter sushi Friday</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (December 4 to 7, 2026): <a href=\"https://saaothaisushi.com/reston-saao-thai-and-sushi-food-menu\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">saaothaisushi.com</a> &middot; <a href=\"https://www.kusshisushi.com/menu-reston-town-center/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">kusshisushi.com</a> &middot; <a href=\"https://www.herndonkumosushi.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">herndonkumosushi.com</a> &middot; <a href=\"https://nanthairestaurant.com/menu\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">nanthairestaurant.com</a> &middot; <a href=\"https://eatjoon.com/menus\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">eatjoon.com</a> &middot; <a href=\"https://unclejulios.com/menu/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">unclejulios.com</a> &middot; <a href=\"https://www.senorramon.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">senorramon.com</a> &middot; <a href=\"https://www.passionfishreston.com/event/passionfish-perks/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">passionfishreston.com</a> &middot; <a href=\"https://www.kalypsossportstavern.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">kalypsossportstavern.com</a></p>"
   },
   {
     "slug": "taco-tuesday-deals",
