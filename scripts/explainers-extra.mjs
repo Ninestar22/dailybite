@@ -702,4 +702,735 @@ export const EXTRA_EXPLAINERS = [
     ],
     "more": "<p>Noodles Rewards has the steepest ladder of the chains DailyBite has covered, and the tiers are the point: a regular at Premier earns 50% more per dollar than a new member, and the birthday reward grows from a dessert to a full entrée. The 150-point add-on and the 300-point dessert are the only redemptions that arrive after a visit or two. Noodles also runs Extra Goodness, a rotating members-only daily perk announced as a $1 dessert with a qualifying purchase; the current offer changes monthly and shows in the app. For today's verified Noodles &amp; Company offers and app promos, see the <a href=\"/noodles-and-company-deals\" style=\"color:var(--accent2)\">Noodles &amp; Company page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-10-20): <a href=\"https://www.noodles.com/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/rewards</a> &middot; <a href=\"https://www.noodles.com/rewards/rewards-terms-conditions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/rewards/rewards-terms-conditions</a> &middot; <a href=\"https://www.noodles.com/app-termsandconditions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/app-termsandconditions</a> &middot; <a href=\"https://www.noodles.com/faqs\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/faqs</a> &middot; <a href=\"https://www.noodles.com/faq/when-do-rewards-expire\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/faq</a> &middot; <a href=\"https://www.noodles.com/blog/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/blog/rewards</a> &middot; <a href=\"https://www.noodles.com/blog/top-10-questions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/blog/top-10-questions</a> &middot; <a href=\"https://investor.noodles.com/news-releases/news-release-details/noodles-company-continues-expand-its-loyalty-program-extra\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">investor.noodles.com</a> &middot; <a href=\"https://investor.noodles.com/news-releases/news-release-details/crave-customize-and-collect-noodles-company-rolls-out-new\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">investor.noodles.com</a>.</p>"
   },
+  // 2026-12-08 (owner: "more healthy deals on the website that would incur more clicks and traffic"): GoatCounter shows visits
+  // come to pages about named deals (Publix sushi Wednesday, Chick-fil-A One, Publix sub of the week), so each of these deals
+  // gets its own page. Facts were read on the stores' own sites on the dates stated in each page.
+  {
+    "slug": "kids-eat-free-healthy-restaurants",
+    "brand": "Roots Natural Kitchen",
+    "chainSlug": null,
+    "day": null,
+    "title": "Kids Eat Free at Healthy Restaurants: Days and Rules (2026)",
+    "h1": "Kids Eat Free at Healthy Restaurants",
+    "desc": "Nine healthy restaurants where kids eat free with an adult meal: which days, what ages, and which are dine-in only. Bowls, Mediterranean, rotisserie chicken and tacos, each read on the restaurant's own site.",
+    "answer": "Kids eat free <strong>every day</strong> at Roots Natural Kitchen and Pita Way, and on weekday evenings and all weekend at WaBa Grill. Other healthy places do it on set days: <strong>Monday</strong> at Cowboy Chicken (after 4 PM) and Inca Social, <strong>Monday to Thursday</strong> at Luna Grill, <strong>Tuesday</strong> at SoBoL, <strong>Saturday and Sunday</strong> at Freebirds World Burrito, and <strong>Sunday</strong> at Westover Taco. Each free kids meal needs one paying adult meal.",
+    "facts": [
+      [
+        "Every day",
+        "Roots Natural Kitchen, Pita Way"
+      ],
+      [
+        "Weekday evenings and weekends",
+        "WaBa Grill: weekdays after 4 PM, all day Saturday and Sunday"
+      ],
+      [
+        "Monday",
+        "Cowboy Chicken (after 4 PM), Inca Social, Luna Grill"
+      ],
+      [
+        "Tuesday to Thursday",
+        "Luna Grill; SoBoL on Tuesday"
+      ],
+      [
+        "Weekend",
+        "Freebirds World Burrito on Saturday and Sunday; Westover Taco on Sunday"
+      ],
+      [
+        "Usual rules",
+        "One free kids meal per adult entree, ages 10 or 12 and under, mostly dine-in"
+      ],
+      [
+        "Checked",
+        "Each offer was read on the restaurant's own site between October 29 and December 3, 2026"
+      ]
+    ],
+    "table": {
+      "head": [
+        "Restaurant",
+        "When",
+        "Rules",
+        "Where"
+      ],
+      "rows": [
+        [
+          "Roots Natural Kitchen",
+          "Every day",
+          "One child under 12 eats free with each adult bowl; the child must be with you",
+          "VA, PA, OH, NC, DE and WV"
+        ],
+        [
+          "Pita Way",
+          "Every day",
+          "Up to two free kids bowls per adult entree, ages 12 and under, dine-in only",
+          "MI, OH, TN and IN"
+        ],
+        [
+          "WaBa Grill",
+          "Weekdays after 4 PM, all day Saturday and Sunday",
+          "A free kids mini bowl with each full-price entree",
+          "CA, AZ, NV and TX"
+        ],
+        [
+          "Luna Grill",
+          "Monday to Thursday",
+          "One kids meal per adult entree, ages 10 and under, dine-in, with a free Club Luna account",
+          "Southern California and Texas"
+        ],
+        [
+          "Cowboy Chicken",
+          "Monday after 4 PM",
+          "One kids meal per adult entree, ages 10 and under, in store, up to four per order",
+          "TX, OK, GA and FL"
+        ],
+        [
+          "SoBoL",
+          "Tuesday",
+          "A free kids-size bowl with each classic bowl bought in the shop",
+          "NY, CT, MA, NJ, FL, NC and five more states"
+        ],
+        [
+          "Freebirds World Burrito",
+          "Saturday and Sunday",
+          "Kids under 12 with an adult entree; online orders use code KIDSEATFREE",
+          "Texas"
+        ],
+        [
+          "Inca Social",
+          "Monday",
+          "From the kids menu, open to close, ages 12 and under",
+          "Arlington and Vienna, VA"
+        ],
+        [
+          "Westover Taco",
+          "Sunday",
+          "With the purchase of an adult meal; a kids meal is $10 on other days",
+          "Arlington, VA"
+        ]
+      ],
+      "note": "Participation can vary by location. Check your restaurant's page before you go."
+    },
+    "faq": [
+      [
+        "Where do kids eat free every day?",
+        "Roots Natural Kitchen and Pita Way run kids eat free every day, not just on one weekday. WaBa Grill runs it every weekday after 4 PM and all day on weekends."
+      ],
+      [
+        "Do I need a coupon or an app?",
+        "Mostly no: you order an adult meal and ask for the kids meal. Luna Grill needs its free Club Luna account, and Freebirds asks for the code KIDSEATFREE on online orders."
+      ],
+      [
+        "Is kids eat free dine-in only?",
+        "Usually. Pita Way, Luna Grill and Cowboy Chicken say dine-in or in store, SoBoL says in the shop, and Roots says the child must be with you. Freebirds also takes the offer online with a code."
+      ],
+      [
+        "What ages count?",
+        "It depends on the restaurant: 12 and under at Pita Way and Inca Social, under 12 at Roots and Freebirds, and 10 and under at Luna Grill and Cowboy Chicken."
+      ],
+      [
+        "Why are pizza and burger places missing?",
+        "DailyBite lists healthy restaurants only: grain and acai bowls, Mediterranean, rotisserie chicken and tacos. Plenty of pizza and burger chains run kids nights, but they are outside this list."
+      ]
+    ],
+    "more": "<p>A free kids meal is worth about $6 to $10, which makes these some of the largest savings a family can get at a healthy restaurant. They also repeat every week, so the same table works next month. For every other deal that repeats on a weekday, see <a href=\"/food-deals-by-day\" style=\"color:var(--accent2)\">food deals by day</a>; the deals that are live right now are on <a href=\"/\" style=\"color:var(--accent2)\">today's list</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (October 29 to December 3, 2026): <a href=\"https://www.rootsnaturalkitchen.com/locations/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">rootsnaturalkitchen.com</a> &middot; <a href=\"https://pitaway.com/specials\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">pitaway.com</a> &middot; <a href=\"https://www.wabagrill.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">wabagrill.com</a> &middot; <a href=\"https://www.lunagrill.com/kids-eat-free\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">lunagrill.com</a> &middot; <a href=\"https://www.cowboychicken.com/kids-corral/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">cowboychicken.com</a> &middot; <a href=\"https://mysobol.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">mysobol.com</a> &middot; <a href=\"https://freebirds.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">freebirds.com</a> &middot; <a href=\"https://incasocial.com/vienna-virginia-inca-social/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">incasocial.com</a> &middot; <a href=\"https://westovertaco.com/specials\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">westovertaco.com</a></p>"
+  },
+  {
+    "slug": "fresh-market-7-dollar-meals",
+    "brand": "The Fresh Market",
+    "chainSlug": null,
+    "day": null,
+    "title": "The Fresh Market $7 Meals: Each Day's Deal (2026)",
+    "h1": "The Fresh Market $7 Meals",
+    "desc": "The Fresh Market sells a different $7 meal each day to its free rewards members: sushi on Sunday, salads, wraps and sandwiches on Wednesday, bistro meals and roasted chicken on Thursday. The full week, the limits and how to get the price.",
+    "answer": "The Fresh Market runs <strong>$7 meals every day</strong> for TFM Rewards members, and the account is free. The healthiest days are <strong>Sunday ($7 sushi rolls)</strong>, <strong>Wednesday ($7 grab-and-go salads, wraps and sandwiches)</strong> and <strong>Thursday ($7 bistro meals and a $7 whole roasted chicken)</strong>. Monday is comfort bowls, Tuesday and Saturday are pizza, and Friday is wings at $7 a pound.",
+    "facts": [
+      [
+        "Price",
+        "$7 each; Friday wings are $7 a pound"
+      ],
+      [
+        "What you need",
+        "A free TFM Rewards account, from the store's site or app"
+      ],
+      [
+        "Healthiest days",
+        "Sunday sushi, Wednesday salads and wraps, Thursday bistro meals and roasted chicken"
+      ],
+      [
+        "Limits",
+        "Four per guest on sushi, comfort bowls, sandwiches and bistro meals; two on roasted chicken and pizza; five pounds of wings"
+      ],
+      [
+        "Where",
+        "About 160 stores in 22 states across the Southeast, Mid-Atlantic and Midwest"
+      ],
+      [
+        "Checked",
+        "December 4, 2026, on thefreshmarket.com/dailydeals"
+      ]
+    ],
+    "table": {
+      "head": [
+        "Day",
+        "$7 deal",
+        "Details from the store's page"
+      ],
+      "rows": [
+        [
+          "Sunday",
+          "Sushi rolls",
+          "Seven kinds, limit four. Savings run from at least $0.99 on the vegetable roll to at least $3.99 on the Tuna Cado roll"
+        ],
+        [
+          "Monday",
+          "Comfort Bowls",
+          "Heat and eat, eight varieties, limit four: Grilled Chicken and Mac and Cheese, Sesame Orange Chicken, Peppered Steak Rice Bowl and more"
+        ],
+        [
+          "Tuesday",
+          "Fresh 12-inch pizza",
+          "From the deli, limit two, save at least $0.99"
+        ],
+        [
+          "Wednesday",
+          "Grab-and-go sandwiches, Green Leaf salads, wraps and deli snack packs",
+          "Limit four. Paninis and produce snack packs are excluded"
+        ],
+        [
+          "Thursday",
+          "Bistro Meals and whole roasted chicken",
+          "Bistro Meals: more than 28 heat-and-serve options, limit four. Roasted chicken: save at least $1.99, limit two"
+        ],
+        [
+          "Friday",
+          "Chicken wings at $7 a pound",
+          "Fully cooked, save at least $7.99 a pound, five-pound limit"
+        ],
+        [
+          "Saturday",
+          "Take and bake 12-inch pizza",
+          "Save at least $1.99"
+        ]
+      ],
+      "note": "Read on thefreshmarket.com/dailydeals on December 4, 2026. The store can change the lineup at any time."
+    },
+    "faq": [
+      [
+        "Do I have to pay for TFM Rewards?",
+        "No. TFM Rewards is The Fresh Market's free loyalty program. The $7 prices are for members, so sign up before you shop."
+      ],
+      [
+        "Which $7 meals are the healthiest?",
+        "Sunday's sushi rolls, Wednesday's Green Leaf salads and wraps, and Thursday's roasted chicken and bistro meals. DailyBite lists those three days and leaves out the pizza, wings and comfort bowl days."
+      ],
+      [
+        "How much do you save?",
+        "The store's page gives a saving for some items: at least $1.99 on the roasted chicken, and $0.99 to $3.99 on the sushi rolls. It gives none for the salads, wraps and sandwiches; those were listed at $10.09 on the store's shopping site for delivery, where prices run above the shelf price."
+      ],
+      [
+        "Is there a limit?",
+        "Yes. It is four per guest for sushi, comfort bowls, sandwiches and bistro meals, two for roasted chickens and pizzas, and five pounds for wings."
+      ],
+      [
+        "What else is on sale on those days?",
+        "The same page lists other daily deals, such as 20% off Market Meal Kits on Mondays, ground chuck and chicken breasts on Tuesdays and buy one, get one free items on Wednesdays."
+      ]
+    ],
+    "more": "<p>The $7 days make The Fresh Market one of the few grocers with a ready-to-eat deal every day of the week. For a quick healthy dinner the Thursday roasted chicken is the simplest pick, and Sunday is the store's sushi day: see how it compares in the <a href=\"/sushi-deals\" style=\"color:var(--accent2)\">grocery sushi guide</a> and the <a href=\"/rotisserie-chicken-prices\" style=\"color:var(--accent2)\">rotisserie chicken price list</a>. The cards for the three healthy days appear on <a href=\"/\" style=\"color:var(--accent2)\">today's list</a> on their day.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-04): <a href=\"https://www.thefreshmarket.com/dailydeals\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">thefreshmarket.com/dailydeals</a></p>"
+  },
+  {
+    "slug": "silver-diner-blue-plate-specials",
+    "brand": "Silver Diner",
+    "chainSlug": null,
+    "day": null,
+    "title": "Silver Diner Blue Plate Specials: Menu, Prices and Hours (2026)",
+    "h1": "Silver Diner Blue Plate Specials",
+    "desc": "Silver Diner's weekday Blue Plate Specials: breakfast with coffee and juice from $11.99 until 11 AM, and lunch plates at $12.99 to $13.99 from 11 AM to 4 PM. The full list with prices, the healthiest pick and the dine-in rules.",
+    "answer": "Silver Diner's <strong>Blue Plate Specials</strong> run <strong>Monday through Friday</strong>, dine-in only. Breakfast plates are <strong>$11.99 to $14.99 with coffee and juice included</strong> until 11 AM, and lunch plates are <strong>$12.99 or $13.99 from 11 AM to 4 PM</strong>. The best healthy value is the <strong>Lemon Chicken Piccata at $13.99</strong>: the same dish is $19.99 on the regular menu.",
+    "facts": [
+      [
+        "Days",
+        "Monday through Friday; not available on national holidays"
+      ],
+      [
+        "Breakfast",
+        "Until 11 AM, $11.99 to $14.99, coffee and juice included"
+      ],
+      [
+        "Lunch",
+        "11 AM to 4 PM, $12.99 or $13.99"
+      ],
+      [
+        "Rules",
+        "Dine-in only: no substitutions and not available to go"
+      ],
+      [
+        "Healthiest pick",
+        "Lemon Chicken Piccata, $13.99 (600 calories, 45 g protein, marked heart healthy); $19.99 on the regular menu"
+      ],
+      [
+        "Where",
+        "23 diners in Virginia, Maryland, Washington DC and New Jersey; pricing and availability may vary by location"
+      ],
+      [
+        "Checked",
+        "December 4, 2026, on silverdiner.com"
+      ]
+    ],
+    "table": {
+      "head": [
+        "Meal",
+        "Plate",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Lunch",
+          "Lemon Chicken Piccata with farro and vegetables (600 cal)",
+          "$13.99"
+        ],
+        [
+          "Lunch",
+          "Choose Two: half sandwich, soup bowl or side salad",
+          "$12.99"
+        ],
+        [
+          "Lunch",
+          "Classic BLT",
+          "$12.99"
+        ],
+        [
+          "Lunch",
+          "Grilled Cheese Classic Combo with tomato bisque",
+          "$13.99"
+        ],
+        [
+          "Lunch",
+          "Albacore Tuna Salad Melt",
+          "$13.99"
+        ],
+        [
+          "Lunch",
+          "Creekstone Farms Smash Burger",
+          "$13.99"
+        ],
+        [
+          "Lunch",
+          "Turkey and Avocado Smash Burger",
+          "$13.99"
+        ],
+        [
+          "Lunch",
+          "Beyond Meat Smash Burger",
+          "$13.99"
+        ],
+        [
+          "Lunch",
+          "Alaskan Cod Fish and Chips",
+          "$13.99"
+        ],
+        [
+          "Breakfast",
+          "Avocado Toast and Eggs (500 cal)",
+          "$11.99"
+        ],
+        [
+          "Breakfast",
+          "Jack Cheddar Cheese Omelet",
+          "$11.99"
+        ],
+        [
+          "Breakfast",
+          "Country Griddle",
+          "$12.99"
+        ],
+        [
+          "Breakfast",
+          "Egg Sandwich",
+          "$12.99"
+        ],
+        [
+          "Breakfast",
+          "The American Favorite",
+          "$13.99"
+        ],
+        [
+          "Breakfast",
+          "Oat Milk Protein Pancakes, short stack (25 g protein)",
+          "$13.99"
+        ],
+        [
+          "Breakfast",
+          "Quinoa and Coconut Pancakes, short stack (520 cal)",
+          "$13.99"
+        ],
+        [
+          "Breakfast",
+          "Buttermilk Pancakes and Eggs",
+          "$14.99"
+        ],
+        [
+          "Breakfast",
+          "Chili Crisp Egg Burrito",
+          "$14.99"
+        ]
+      ],
+      "note": "Breakfast prices include coffee and juice. Read on silverdiner.com/menu-blueplates on December 4, 2026."
+    },
+    "faq": [
+      [
+        "What time are Silver Diner's Blue Plate Specials?",
+        "Breakfast specials run Monday through Friday until 11 AM, and lunch specials run Monday through Friday from 11 AM to 4 PM. They are not offered on weekends or national holidays."
+      ],
+      [
+        "Can I order a Blue Plate Special to go?",
+        "No. Silver Diner's menu says the Blue Plate Specials are not available to go and allow no substitutions."
+      ],
+      [
+        "What is the healthiest Blue Plate Special?",
+        "At lunch, the Lemon Chicken Piccata: 600 calories and 45 grams of protein, served with farro and vegetables, and marked heart healthy on the menu. At breakfast, the Avocado Toast and Eggs is 500 calories."
+      ],
+      [
+        "How much do you save?",
+        "The Lemon Chicken Piccata is $13.99 as a Blue Plate lunch and $19.99 on the regular menu, so $6 less. The breakfast plates also include coffee and juice."
+      ],
+      [
+        "Is there a senior menu?",
+        "Yes. Silver Senior Favorites are $9.99 breakfast plates for guests 65 and older. Coffee and juice are not included with those."
+      ]
+    ],
+    "more": "<p>Silver Diner is a sit-down chain, so its Blue Plate Specials work like an early-bird menu: the same kitchen and the same dishes at a lower weekday price, as long as you eat in. DailyBite lists the Lemon Chicken Piccata because it is the one clearly healthy plate with a posted regular price to compare. More weekday lunch prices near the Reston diner are on the <a href=\"/reston-lunch-specials\" style=\"color:var(--accent2)\">Reston lunch specials page</a>, and every repeating deal is in <a href=\"/food-deals-by-day\" style=\"color:var(--accent2)\">food deals by day</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-04): <a href=\"https://www.silverdiner.com/menu-blueplates\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">silverdiner.com/menu-blueplates</a> &middot; <a href=\"https://www.silverdiner.com/menu-entrees\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">silverdiner.com/menu-entrees</a></p>"
+  },
+  {
+    "slug": "uncle-julios-taco-bar-tuesday",
+    "brand": "Uncle Julio's",
+    "chainSlug": null,
+    "day": 2,
+    "title": "Uncle Julio's Taco Bar Tuesday: $12 a Person, How It Works (2026)",
+    "h1": "Uncle Julio's Taco Bar Tuesday",
+    "desc": "Uncle Julio's Taco Bar Tuesday is a build-your-own taco tray for $12 a person, dine-in on Tuesdays with at least two people. What comes on it, what costs extra and how to check your location.",
+    "answer": "On Tuesdays, Uncle Julio's serves a <strong>build-your-own Taco Bar for $12 a person</strong>, with a <strong>two-person minimum</strong>, at the table. The spinning tray comes with hand-pulled chicken, ground beef, roasted corn, cheese, cotija, crema and fresh tortillas. <strong>Fajita steak or chicken costs extra.</strong> It is a dine-in special, and no coupon is needed.",
+    "facts": [
+      [
+        "Day",
+        "Tuesdays only"
+      ],
+      [
+        "Price",
+        "$12 per person, minimum two people"
+      ],
+      [
+        "What you get",
+        "A shareable tray: pulled chicken, ground beef, cheese, lettuce, tomato, roasted corn, onion, cilantro, jalapeno, cotija, crema, chipotle crema and fresh tortillas"
+      ],
+      [
+        "Costs extra",
+        "Fajita steak or fajita chicken"
+      ],
+      [
+        "How",
+        "Dine-in; just order it. The menu lists it under Dine-In Specials"
+      ],
+      [
+        "Where",
+        "Uncle Julio's restaurants in VA, MD, TX, IL, FL, CO, NJ, OK, TN and WI; the chain says to check your location's menu for pricing and availability"
+      ],
+      [
+        "Checked",
+        "December 4, 2026, on unclejulios.com"
+      ]
+    ],
+    "faq": [
+      [
+        "How much is Taco Bar Tuesday at Uncle Julio's?",
+        "$12 per person with a minimum of two people, on Tuesdays only. Upgrading to fajita steak or fajita chicken is an additional charge."
+      ],
+      [
+        "Is Taco Bar Tuesday all you can eat?",
+        "Uncle Julio's site does not say so. It describes a shareable tray priced per person, so ask your server whether refills are included."
+      ],
+      [
+        "Can I get the Taco Bar to go?",
+        "It is listed under Dine-In Specials on the chain's menu page, so plan to eat in."
+      ],
+      [
+        "Do I need a coupon or the app?",
+        "No. It is a menu item on Tuesdays. Tell your server you want the Taco Bar."
+      ],
+      [
+        "Is it at every Uncle Julio's?",
+        "The menu page says pricing and availability depend on the location and points to each restaurant's own menu. Call ahead if you are making a trip for it."
+      ]
+    ],
+    "more": "<p>Uncle Julio's prints no prices on its website menu, so DailyBite cannot state what the Taco Bar saves against a regular taco plate. What is certain is the price: $12 a head for a table of two or more. Other Taco Tuesday prices, and every deal that repeats on a weekday, are in <a href=\"/food-deals-by-day\" style=\"color:var(--accent2)\">food deals by day</a>. Near the Reston Town Center restaurant, see the <a href=\"/reston-lunch-specials\" style=\"color:var(--accent2)\">Reston lunch specials page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-04): <a href=\"https://unclejulios.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">unclejulios.com</a> &middot; <a href=\"https://unclejulios.com/menu/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">unclejulios.com/menu</a></p>"
+  },
+  {
+    "slug": "reston-lunch-specials",
+    "brand": "Kusshi",
+    "chainSlug": null,
+    "day": null,
+    "title": "Reston Lunch Specials and Weekly Food Deals (2026)",
+    "h1": "Reston Lunch Specials and Weekly Deals",
+    "desc": "Verified lunch specials and weekly food deals in Reston and Herndon, Virginia: a $16.50 poke bowl, three sushi rolls for $15.75, $16 Thai lunches, half-price oysters on Thursdays and $6 sushi on Fridays. Each price is from the restaurant's own menu.",
+    "answer": "The biggest healthy lunch saving in Reston is the <strong>$16.50 Poke Don at Sa-ao Thai &amp; Sushi</strong>, weekdays 11 AM to 3 PM; it is $27.95 on the regular menu. For sushi, <strong>Kusshi</strong> in Reston Town Center sells three rolls for $19 at weekday lunch and <strong>Kumo Sushi</strong> in Herndon sells three for $15.75. On Thursdays, <strong>PassionFish</strong> and <strong>Kalypso's</strong> serve oysters at half price.",
+    "facts": [
+      [
+        "Best saving",
+        "Sa-ao Thai & Sushi Poke Don: $16.50 at weekday lunch, $27.95 regular"
+      ],
+      [
+        "Cheapest sushi lunch",
+        "Kumo Sushi, Herndon: three rolls for $15.75 with soup or salad"
+      ],
+      [
+        "Every day",
+        "Nan Thai, Herndon: stir-fry lunch from $16, including weekends"
+      ],
+      [
+        "Tuesday",
+        "Uncle Julio's $12 Taco Bar; Senor Ramon two tacos for $6"
+      ],
+      [
+        "Thursday",
+        "Half-price oysters at PassionFish and Kalypso's"
+      ],
+      [
+        "Friday",
+        "Harris Teeter $6 sushi rolls"
+      ],
+      [
+        "Checked",
+        "December 4 to 7, 2026, on each restaurant's own site; Harris Teeter confirmed in the Reston store"
+      ]
+    ],
+    "table": {
+      "head": [
+        "Place",
+        "Deal",
+        "When",
+        "Regular price"
+      ],
+      "rows": [
+        [
+          "Sa-ao Thai & Sushi, Plaza America, Reston",
+          "Poke Don $16.50; Chirashi $18.50; with miso soup or salad",
+          "Monday to Friday, 11 AM to 3 PM, dine-in, not on holidays",
+          "$27.95; $30.95"
+        ],
+        [
+          "Kusshi, Reston Town Center",
+          "Three sushi rolls $19, two for $14; sushi bowls $22",
+          "Monday to Friday until 3 PM",
+          "Rolls $9 each; bowls $28 to $35 at dinner"
+        ],
+        [
+          "Silver Diner, Reston",
+          "Lemon Chicken Piccata $13.99",
+          "Monday to Friday, 11 AM to 4 PM, dine-in",
+          "$19.99"
+        ],
+        [
+          "Kumo Sushi, Woodland Crossing, Herndon",
+          "Three sushi rolls $15.75, with soup or salad",
+          "Monday to Friday, 11 AM to 3 PM",
+          "$7.25 each"
+        ],
+        [
+          "Nan Thai, Worldgate, Herndon",
+          "Stir-fry with jasmine rice from $16",
+          "Lunch daily: Monday to Thursday until 2:45 PM, Friday until 12:45 PM, weekends 11:45 AM to 2:45 PM",
+          "From $20 to $22"
+        ],
+        [
+          "Joon, Leesburg Pike, Tysons",
+          "Chicken kabob lunch $20, with yogurt dip or cucumber salad",
+          "Tuesday to Friday, 11:30 AM to 4 PM",
+          "$27 at dinner"
+        ],
+        [
+          "Uncle Julio's, Reston Town Center",
+          "Taco Bar, $12 a person, two people or more",
+          "Tuesday, dine-in",
+          "Not posted"
+        ],
+        [
+          "Senor Ramon Taqueria, Reston",
+          "Two traditional tacos for $6",
+          "Tuesday, all day",
+          "$4.25 to $5 each"
+        ],
+        [
+          "PassionFish, Reston Town Center",
+          "Half-price oysters",
+          "Thursday",
+          "Half the menu price"
+        ],
+        [
+          "Kalypso's Sports Tavern, Lake Anne",
+          "Half-price oysters, raw or chargrilled",
+          "Thursday, dine-in; open until 1 AM",
+          "Half the menu price"
+        ],
+        [
+          "Harris Teeter, Reston",
+          "$6 sushi rolls: California, Vegetable, Spicy Tuna, Spicy Salmon",
+          "Friday",
+          "$9.49 to $10.49"
+        ]
+      ],
+      "note": "Menus change. The price you pay is the one on the menu that day."
+    },
+    "faq": [
+      [
+        "What is the best lunch special in Reston?",
+        "For savings on a healthy meal, the Poke Don at Sa-ao Thai & Sushi: $16.50 with miso soup or salad on weekdays from 11 AM to 3 PM, against $27.95 on the regular menu. It is dine-in only and not offered on holidays."
+      ],
+      [
+        "Where is the cheapest sushi lunch near Reston?",
+        "Kumo Sushi in Herndon sells any three rolls for $15.75 with soup or salad on weekdays from 11 AM to 3 PM. Kusshi in Reston Town Center sells three rolls for $19, or two for $14, on weekdays until 3 PM."
+      ],
+      [
+        "Who has half-price oysters in Reston?",
+        "PassionFish in Reston Town Center and Kalypso's Sports Tavern at Lake Anne both serve half-price oysters on Thursdays. Kalypso's serves them raw or chargrilled and only for dine-in."
+      ],
+      [
+        "Are any of these lunch specials on weekends?",
+        "Nan Thai in Herndon runs its lunch special on Saturday and Sunday from 11:45 AM to 2:45 PM. The other lunch prices are weekday only."
+      ],
+      [
+        "Do I need a coupon?",
+        "No. These are menu prices at set times. Order from the lunch menu or name the special."
+      ]
+    ],
+    "more": "<p>This page covers Reston, Herndon and Tysons because DailyBite's owner lives in Reston and tests these deals in person. Every row is a posted special with a time window, not an everyday price, and only healthy dishes are listed: sushi and poke, grilled chicken, kabobs, stir-fries and oysters. For Silver Diner's full weekday list see <a href=\"/silver-diner-blue-plate-specials\" style=\"color:var(--accent2)\">Blue Plate Specials</a>; for the Tuesday tray see <a href=\"/uncle-julios-taco-bar-tuesday\" style=\"color:var(--accent2)\">Uncle Julio's Taco Bar Tuesday</a>; for the Friday rolls see <a href=\"/harris-teeter-5-sushi-friday\" style=\"color:var(--accent2)\">Harris Teeter sushi Friday</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (December 4 to 7, 2026): <a href=\"https://saaothaisushi.com/reston-saao-thai-and-sushi-food-menu\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">saaothaisushi.com</a> &middot; <a href=\"https://www.kusshisushi.com/menu-reston-town-center/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">kusshisushi.com</a> &middot; <a href=\"https://www.silverdiner.com/menu-blueplates\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">silverdiner.com</a> &middot; <a href=\"https://www.herndonkumosushi.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">herndonkumosushi.com</a> &middot; <a href=\"https://nanthairestaurant.com/menu\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">nanthairestaurant.com</a> &middot; <a href=\"https://eatjoon.com/menus\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">eatjoon.com</a> &middot; <a href=\"https://unclejulios.com/menu/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">unclejulios.com</a> &middot; <a href=\"https://www.senorramon.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">senorramon.com</a> &middot; <a href=\"https://www.passionfishreston.com/event/passionfish-perks/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">passionfishreston.com</a> &middot; <a href=\"https://www.kalypsossportstavern.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">kalypsossportstavern.com</a></p>"
+  },
+  {
+    "slug": "taco-tuesday-deals",
+    "brand": "Rubio's Coastal Grill",
+    "chainSlug": null,
+    "day": 2,
+    "title": "Taco Tuesday Deals: 10 Verified Prices, from $2.50 (2026)",
+    "h1": "Taco Tuesday Deals",
+    "desc": "Ten Taco Tuesday deals read on the restaurants' own sites: $2.50 tacos at Rubio's and Hot Head Burritos, two tacos with chips and a drink for $7.99 at Tijuana Flats, a $12 taco bar at Uncle Julio's, and six Washington, DC area specials.",
+    "answer": "The lowest Taco Tuesday prices at chains are <strong>$2.50 a taco</strong>: Rubio's for the Original Fish Taco or Classic Chicken Taco, and Hot Head Burritos for any taco, all day. <strong>Tijuana Flats</strong> sells two tacos, chips and a drink for $7.99, and <strong>Uncle Julio's</strong> serves a build-your-own taco bar for $12 a person. None of them needs a coupon. Around Washington, DC, six local taquerias run their own Tuesday prices, from $2.75 a taco.",
+    "facts": [
+      [
+        "Cheapest",
+        "$2.50 a taco at Rubio's (fish or chicken) and Hot Head Burritos"
+      ],
+      [
+        "Meal deals",
+        "Tijuana Flats: two tacos, chips and a drink for $7.99. Freebirds: the same for $8 with a free rewards account"
+      ],
+      [
+        "Sit-down",
+        "Uncle Julio's Taco Bar, $12 a person, two people or more, dine-in"
+      ],
+      [
+        "Washington, DC area",
+        "Bandit Taco $2.75, Westover Taco $3, Senor Ramon two for $6, Surfside and Taco Rock free-taco offers"
+      ],
+      [
+        "What you need",
+        "Nothing at most of them: order as usual on a Tuesday"
+      ],
+      [
+        "Checked",
+        "December 8, 2026, on each restaurant's own site; Freebirds was read on November 11, 2026"
+      ]
+    ],
+    "table": {
+      "head": [
+        "Restaurant",
+        "Tuesday deal",
+        "Details",
+        "Where"
+      ],
+      "rows": [
+        [
+          "Rubio's Coastal Grill",
+          "$2.50 fish or chicken tacos",
+          "Original Fish Taco or Classic Chicken Taco $2.50; Fish Taco Especial or Classic Steak Taco $3. Prices may vary at some locations",
+          "CA, AZ and NV"
+        ],
+        [
+          "Hot Head Burritos",
+          "$2.50 tacos",
+          "All day, in store or online; about $4 on other days. The discount does not cover upcharges",
+          "OH, IN, KY, FL and four more states"
+        ],
+        [
+          "Tijuana Flats",
+          "Two tacos, chips and a drink for $7.99",
+          "In store, online or in the app at participating locations; not through delivery apps",
+          "Florida and the Southeast"
+        ],
+        [
+          "Freebirds World Burrito",
+          "Two tacos, chips and a drink for $8",
+          "For Freebirds Rewards members (free account); $9.99 without one",
+          "Texas"
+        ],
+        [
+          "Uncle Julio's",
+          "Taco Bar, $12 a person",
+          "Dine-in, two people or more; fajita steak or chicken costs extra",
+          "VA, MD, TX, IL, FL, CO, NJ, OK, TN and WI"
+        ],
+        [
+          "Bandit Taco",
+          "$2.75 tacos",
+          "The day's featured tacos, 11 AM to 9 PM; usually $4 to $4.75",
+          "Washington DC, Leesburg VA and College Park MD"
+        ],
+        [
+          "Westover Taco",
+          "$3 tacos",
+          "Regular a la carte tacos, 11 AM to 10 PM; $5.50 on other days. Specialty tacos are not included",
+          "Arlington, VA"
+        ],
+        [
+          "Senor Ramon Taqueria",
+          "Two traditional tacos for $6",
+          "All day; $4.25 to $5 each on other days",
+          "Leesburg, Sterling, Chantilly and Reston, VA"
+        ],
+        [
+          "Surfside",
+          "Buy two tacos, get the third free",
+          "Dine-in or take-out; not for online orders",
+          "Washington DC and McLean, VA"
+        ],
+        [
+          "Taco Rock",
+          "Buy three specialty tacos, get a classic taco free",
+          "Dine-in only",
+          "Northern Virginia"
+        ]
+      ],
+      "note": "Offers can vary by location. The price you pay is the one on the menu that day."
+    },
+    "faq": [
+      [
+        "Who has the cheapest Taco Tuesday?",
+        "Among chains, Rubio's and Hot Head Burritos at $2.50 a taco. Rubio's price covers the Original Fish Taco and the Classic Chicken Taco; Hot Head's covers its tacos all day, with upcharges extra."
+      ],
+      [
+        "Do I need a coupon or an app for Taco Tuesday?",
+        "Not at most places: the price applies when you order on a Tuesday. Freebirds gives its $8 price to rewards members and charges $9.99 without an account."
+      ],
+      [
+        "Does Taco Tuesday work for online orders?",
+        "At Rubio's, Hot Head Burritos and Tijuana Flats, yes, on their own sites or apps. Tijuana Flats excludes third-party delivery apps, Surfside excludes online orders, and Uncle Julio's and Taco Rock are dine-in only."
+      ],
+      [
+        "What is the healthiest Taco Tuesday order?",
+        "Grilled fish, grilled chicken or shrimp on soft corn tortillas with salsa. Rubio's Classic Chicken Taco and a grilled option at any of these places keep it lighter than fried fish or cheese-heavy tacos."
+      ],
+      [
+        "Is there a Taco Tuesday deal near Reston, Virginia?",
+        "Yes. Senor Ramon Taqueria in Reston sells two traditional tacos for $6, and Uncle Julio's at Reston Town Center serves its $12 Taco Bar. Bandit Taco in Leesburg has $2.75 tacos."
+      ]
+    ],
+    "more": "<p>Taco Tuesday is one of the most common weekly restaurant deals, and prices change often. Every row here was read on the restaurant's own site, and the deals that are live show on <a href=\"/\" style=\"color:var(--accent2)\">today's list</a> each Tuesday. For the sit-down option see <a href=\"/uncle-julios-taco-bar-tuesday\" style=\"color:var(--accent2)\">Uncle Julio's Taco Bar Tuesday</a>; for Tijuana Flats' other weekday prices see the <a href=\"/tijuana-flats-deals\" style=\"color:var(--accent2)\">Tijuana Flats page</a>; every other repeating deal is in <a href=\"/food-deals-by-day\" style=\"color:var(--accent2)\">food deals by day</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-08): <a href=\"https://rubios.com/weekly-deals/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">rubios.com</a> &middot; <a href=\"https://hotheadburritos.com/deals\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">hotheadburritos.com</a> &middot; <a href=\"https://www.tijuanaflats.com/promotions/specials-and-deals\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">tijuanaflats.com</a> &middot; <a href=\"https://freebirds.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">freebirds.com</a> &middot; <a href=\"https://unclejulios.com/menu/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">unclejulios.com</a> &middot; <a href=\"https://bandittacodc.com/washington-bandit-taco-happy-hours-specials\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">bandittacodc.com</a> &middot; <a href=\"https://westovertaco.com/specials\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">westovertaco.com</a> &middot; <a href=\"https://www.senorramon.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">senorramon.com</a> &middot; <a href=\"https://surfsidedc.com/weekly-specials/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">surfsidedc.com</a> &middot; <a href=\"https://www.thetacorock.com/specials\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">thetacorock.com</a></p>"
+  },
 ];

@@ -840,8 +840,11 @@ ${matchedBlock}
 // Guide links per day (2026-10-12): the day note is plain escaped text, so the store guides that
 // belong to each day are linked on a line of their own under it.
 const DAY_LINKS = {
-  tuesday: [["Dierbergs $6 Sushi Tuesday", "dierbergs-sushi-tuesday"], ["Tijuana Flats Taco Tuesdaze", "tijuana-flats-deals"]],
-  wednesday: [["Publix", "publix-5-sushi-wednesday"], ["Sprouts", "sprouts-sushi-wednesday"], ["Kroger family", "kroger-sushi-wednesday"], ["Hannaford", "hannaford-sushi-wednesday"], ["Hy-Vee", "hy-vee-sushi-wednesday"], ["H-E-B", "heb-sushi-wednesday"], ["Meijer", "meijer-sushi-wednesday"], ["ShopRite", "shoprite-sushi-wednesday"]],
+  sunday: [["The Fresh Market $7 sushi", "fresh-market-7-dollar-meals"], ["Kids eat free", "kids-eat-free-healthy-restaurants"]],
+  monday: [["Kids eat free", "kids-eat-free-healthy-restaurants"], ["Silver Diner Blue Plate Specials", "silver-diner-blue-plate-specials"], ["Reston lunch specials", "reston-lunch-specials"]],
+  tuesday: [["Taco Tuesday deals", "taco-tuesday-deals"], ["Dierbergs $6 Sushi Tuesday", "dierbergs-sushi-tuesday"], ["Tijuana Flats Taco Tuesdaze", "tijuana-flats-deals"], ["Uncle Julio's Taco Bar", "uncle-julios-taco-bar-tuesday"]],
+  wednesday: [["The Fresh Market $7 meals", "fresh-market-7-dollar-meals"], ["Publix", "publix-5-sushi-wednesday"], ["Sprouts", "sprouts-sushi-wednesday"], ["Kroger family", "kroger-sushi-wednesday"], ["Hannaford", "hannaford-sushi-wednesday"], ["Hy-Vee", "hy-vee-sushi-wednesday"], ["H-E-B", "heb-sushi-wednesday"], ["Meijer", "meijer-sushi-wednesday"], ["ShopRite", "shoprite-sushi-wednesday"]],
+  thursday: [["The Fresh Market $7 roasted chicken", "fresh-market-7-dollar-meals"], ["Half-price oysters in Reston", "reston-lunch-specials"]],
   friday: [["Safeway $5 Friday", "safeway-5-friday-sushi"], ["Harris Teeter $6 sushi", "harris-teeter-5-sushi-friday"], ["Smoothie King Free Upsize Friday", "smoothie-king-free-upsize-friday"], ["Whole Foods Sushi Friday (needs Prime)", "whole-foods-sushi-friday"]],
   saturday: [["H-E-B $7 Saturday sushi", "heb-sushi-wednesday"]],
 };

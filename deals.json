@@ -770,6 +770,28 @@
       "expires_on": "2026-12-31",
       "verified_on": "2026-12-08",
       "best": false
+    },
+    {
+      "brand": "El Pollo Loco",
+      "cat": "Chicken",
+      "color": "#e4002b",
+      "ic": "EPL",
+      "deal": "3 Tacos for $6",
+      "desc": "Tuesday only, for Loco Rewards members (free account). Apply the reward in the app or online, or scan the app in store.",
+      "tags": [
+        "app"
+      ],
+      "value": 4,
+      "expires": "December 8, 2026 only",
+      "url": "https://www.elpolloloco.com/promotions/12-days-of-pollo-offer-terms",
+      "best": false,
+      "region": "West & Southwest",
+      "est_savings": 4,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": "2026-12-08",
+      "verified_on": "2026-12-08",
+      "id": "c7f63b7f"
     }
   ]
 }
