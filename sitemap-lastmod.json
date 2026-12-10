@@ -1,19 +1,19 @@
 {
  "/": {
-  "hash": "e091fdb38531",
-  "lastmod": "2026-12-09"
+  "hash": "4ebc22e2e70e",
+  "lastmod": "2026-12-10"
  },
  "/sushi-deals": {
-  "hash": "796a33976875",
-  "lastmod": "2026-12-09"
+  "hash": "99d4108b491e",
+  "lastmod": "2026-12-10"
  },
  "/trader-joes-healthy-meals": {
   "hash": "3c678727f807",
   "lastmod": "2026-10-19"
  },
  "/verification-log": {
-  "hash": "95e302c1be12",
-  "lastmod": "2026-12-09"
+  "hash": "480d2046bd89",
+  "lastmod": "2026-12-10"
  },
  "/about": {
   "hash": "1c057cd59f00",
@@ -104,16 +104,16 @@
   "lastmod": "2026-12-09"
  },
  "/tropical-smoothie-deals": {
-  "hash": "5c30caff9346",
-  "lastmod": "2026-12-09"
+  "hash": "d935a3ddba95",
+  "lastmod": "2026-12-10"
  },
  "/jamba-deals": {
   "hash": "d2c9adc7c209",
   "lastmod": "2026-12-09"
  },
  "/el-pollo-loco-deals": {
-  "hash": "1485f1f4146c",
-  "lastmod": "2026-12-09"
+  "hash": "1cc1839ee39d",
+  "lastmod": "2026-12-10"
  },
  "/halal-guys-deals": {
   "hash": "f5de902c3fa9",
@@ -128,8 +128,8 @@
   "lastmod": "2026-12-09"
  },
  "/tijuana-flats-deals": {
-  "hash": "f9171348a215",
-  "lastmod": "2026-12-09"
+  "hash": "d7738dfa4091",
+  "lastmod": "2026-12-10"
  },
  "/qdoba-deals": {
   "hash": "1721abf8d3bc",
@@ -164,28 +164,28 @@
   "lastmod": "2026-12-09"
  },
  "/kroger-deals": {
-  "hash": "4f20cfb085ea",
-  "lastmod": "2026-12-09"
+  "hash": "155960780cfc",
+  "lastmod": "2026-12-10"
  },
  "/sprouts-deals": {
-  "hash": "03ed8bc59824",
-  "lastmod": "2026-12-09"
+  "hash": "f484fdce21e6",
+  "lastmod": "2026-12-10"
  },
  "/publix-deals": {
-  "hash": "56dfcbafa142",
-  "lastmod": "2026-12-09"
+  "hash": "01c619652079",
+  "lastmod": "2026-12-10"
  },
  "/heb-deals": {
-  "hash": "761e67d0fa88",
-  "lastmod": "2026-12-09"
+  "hash": "2f9b84d153d6",
+  "lastmod": "2026-12-10"
  },
  "/hy-vee-deals": {
   "hash": "d95ff6dfd099",
   "lastmod": "2026-12-03"
  },
  "/shoprite-deals": {
-  "hash": "1b7a8d87f30b",
-  "lastmod": "2026-12-09"
+  "hash": "58130afd3912",
+  "lastmod": "2026-12-10"
  },
  "/meijer-deals": {
   "hash": "516d1a6f7eb5",
@@ -196,24 +196,24 @@
   "lastmod": "2026-12-09"
  },
  "/food-deals-by-day": {
-  "hash": "1c346f002049",
-  "lastmod": "2026-12-09"
+  "hash": "6cfd616eaf35",
+  "lastmod": "2026-12-10"
  },
  "/healthy-food-deals-report": {
   "hash": "385d5c9de562",
   "lastmod": "2026-10-21"
  },
  "/publix-5-sushi-wednesday": {
-  "hash": "ea0a5f640194",
-  "lastmod": "2026-12-09"
+  "hash": "fb9aa59d0983",
+  "lastmod": "2026-12-10"
  },
  "/sprouts-sushi-wednesday": {
-  "hash": "142820116b4a",
-  "lastmod": "2026-12-09"
+  "hash": "cc0d81b796e2",
+  "lastmod": "2026-12-10"
  },
  "/kroger-sushi-wednesday": {
-  "hash": "2fbaf2356b88",
-  "lastmod": "2026-12-09"
+  "hash": "13e802e26c20",
+  "lastmod": "2026-12-10"
  },
  "/safeway-5-friday-sushi": {
   "hash": "f5f9454b4ba4",
@@ -228,28 +228,28 @@
   "lastmod": "2026-12-09"
  },
  "/heb-sushi-wednesday": {
-  "hash": "aaa7548c306f",
-  "lastmod": "2026-12-09"
+  "hash": "25e066999f87",
+  "lastmod": "2026-12-10"
  },
  "/hy-vee-sushi-wednesday": {
-  "hash": "88486f784c36",
-  "lastmod": "2026-12-09"
+  "hash": "35e8f3d7c4f1",
+  "lastmod": "2026-12-10"
  },
  "/shoprite-sushi-wednesday": {
-  "hash": "d109ec460199",
-  "lastmod": "2026-12-09"
+  "hash": "c47a1cbaab73",
+  "lastmod": "2026-12-10"
  },
  "/meijer-sushi-wednesday": {
-  "hash": "74e0344b7648",
-  "lastmod": "2026-12-09"
+  "hash": "f137ce2d7f92",
+  "lastmod": "2026-12-10"
  },
  "/publix-sub-of-the-week": {
-  "hash": "566b6865ce2d",
-  "lastmod": "2026-12-09"
+  "hash": "21fda9d3c6ba",
+  "lastmod": "2026-12-10"
  },
  "/hannaford-sushi-wednesday": {
-  "hash": "9b2e4abab353",
-  "lastmod": "2026-12-09"
+  "hash": "9c500fb8c5bd",
+  "lastmod": "2026-12-10"
  },
  "/dierbergs-sushi-tuesday": {
   "hash": "749f9d40127a",
@@ -276,8 +276,8 @@
   "lastmod": "2026-12-09"
  },
  "/free-food-today": {
-  "hash": "faa83c04d69e",
-  "lastmod": "2026-12-09"
+  "hash": "f8974dc91872",
+  "lastmod": "2026-12-10"
  },
  "/nandos-deals": {
   "hash": "f7ef28516530",
@@ -296,16 +296,16 @@
   "lastmod": "2026-12-09"
  },
  "/moes-deals": {
-  "hash": "283d53d081d5",
-  "lastmod": "2026-12-09"
+  "hash": "3e5d7f2f44df",
+  "lastmod": "2026-12-10"
  },
  "/app": {
   "hash": "75c9124cfb97",
   "lastmod": "2026-11-23"
  },
  "/press": {
-  "hash": "c459fb3c6724",
-  "lastmod": "2026-12-09"
+  "hash": "d1ec8fefee2d",
+  "lastmod": "2026-12-10"
  },
  "/cava-rewards": {
   "hash": "ab7f93a07699",
@@ -316,8 +316,8 @@
   "lastmod": "2026-12-09"
  },
  "/tropical-smoothie-rewards": {
-  "hash": "9a6757563012",
-  "lastmod": "2026-12-09"
+  "hash": "a76823081189",
+  "lastmod": "2026-12-10"
  },
  "/holiday-gift-card-bonuses": {
   "hash": "2ed9cd32c75f",
@@ -328,8 +328,8 @@
   "lastmod": "2026-12-09"
  },
  "/food-lion-sushi-wednesday": {
-  "hash": "ab51010f6f8d",
-  "lastmod": "2026-12-09"
+  "hash": "ea3f48efeb85",
+  "lastmod": "2026-12-10"
  },
  "/starbucks-rewards": {
   "hash": "e1fd0e9dc457",
@@ -376,8 +376,8 @@
   "lastmod": "2026-12-09"
  },
  "/fresh-market-7-dollar-meals": {
-  "hash": "78f4c3d180d0",
-  "lastmod": "2026-12-09"
+  "hash": "3a33ae83b977",
+  "lastmod": "2026-12-10"
  },
  "/uncle-julios-taco-bar-tuesday": {
   "hash": "5ca09b6187e8",
