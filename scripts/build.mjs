@@ -14,6 +14,10 @@ import { EVERGREEN as INJECTED_DEALS } from "./injected-deals.mjs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
+// Hides a card once its hours have ended (owner, 2026-12-10: lunch deals must not show after lunch). Cards carry
+// data-ends (see ends_at_local below); this runs on every page that shows cards. The homepage does the same in index.html.
+const ENDS_SCRIPT = String.raw`<script>(function(){function p(x){return String(x).padStart(2,'0')}function run(){var n=new Date(),now=n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())+'T'+p(n.getHours())+':'+p(n.getMinutes());document.querySelectorAll('.offer[data-ends]').forEach(function(o){if(now<o.getAttribute('data-ends'))return;var c=o.closest('.card');o.remove();if(c&&!c.querySelector('.offer')){var g=c.parentElement;c.remove();if(g&&g.classList.contains('grid')&&!g.children.length){var h=g.previousElementSibling;if(h&&(h.tagName==='H2'||h.tagName==='H3'))h.remove();g.remove();}}});}run();setInterval(run,60000);})();</script>`;
+
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://dailybitedeals.com";
 
@@ -305,7 +309,7 @@ function shortExpires(x){
 function offerHTML(d) {
   const tags = (d.tags || []).map(t =>
     `<span class="pill ${t === "free" ? "free" : "app"}">${t === "free" ? "FREE" : "APP ONLY"}</span>`).join("");
-  return `<div class="offer">
+  return `<div class="offer"${d.ends_at_local ? ` data-ends="${esc(d.ends_at_local)}"` : ""}>
     <h3 class="deal">${esc(d.deal)}</h3>
     <div class="desc">${esc(d.desc)}</div>
     <div class="metarow">${d.region && d.region !== "National" ? `<span class="pill region">${esc(d.region.toUpperCase())}</span>` : ""}${codeChip(d)}${tags}${d.via ? `<span class="pill via">VIA ${esc(String(d.via).toUpperCase())}</span>` : ""}${d.fulfillment ? `<span class="pill ful">${esc(String(d.fulfillment).toUpperCase())}</span>` : ""}${Number.isFinite(d.est_savings) && d.est_savings > 0 ? `<span class="pill save" title="Estimated savings vs regular price">SAVE ~$${d.est_savings % 1 ? d.est_savings.toFixed(2) : d.est_savings}</span>` : ""}</div>
@@ -499,6 +503,7 @@ ${crumbScript(`${chain.name} Deals`, chain.slug)}
   ${REWARDS_NAV}
 </div>
 <footer>DailyBite is updated daily and is not affiliated with ${esc(chain.name)}.${AFF_NOTE} <a href="/about">About</a> &middot; <a href="/app">iPhone app</a> &middot; <a href="/press">Press</a> &middot; <a href="/privacy">Privacy &amp; Disclosures</a> &middot; <a href="https://www.instagram.com/dailybitedeals" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.pinterest.com/dailybitedeals/" target="_blank" rel="noopener">Pinterest</a> &middot; <a href="https://www.tiktok.com/@dailybitedeals" target="_blank" rel="noopener">TikTok</a> &middot; <a href="https://apps.apple.com/us/app/dailybite-healthy-food-deals/id6802622518" target="_blank" rel="noopener">Get the iOS app</a></footer>
+${ENDS_SCRIPT}
 </body>
 </html>`;
 }
@@ -607,6 +612,7 @@ ${tableRows}
   ${REWARDS_NAV}
 </div>
 <footer>DailyBite is updated daily and is not affiliated with any store or restaurant.${AFF_NOTE} <a href="/about">About</a> &middot; <a href="/app">iPhone app</a> &middot; <a href="/press">Press</a> &middot; <a href="/privacy">Privacy &amp; Disclosures</a> &middot; <a href="https://www.instagram.com/dailybitedeals" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.pinterest.com/dailybitedeals/" target="_blank" rel="noopener">Pinterest</a> &middot; <a href="https://www.tiktok.com/@dailybitedeals" target="_blank" rel="noopener">TikTok</a> &middot; <a href="https://apps.apple.com/us/app/dailybite-healthy-food-deals/id6802622518" target="_blank" rel="noopener">Get the iOS app</a></footer>
+${ENDS_SCRIPT}
 </body>
 </html>`;
 }
@@ -661,6 +667,7 @@ ${crumbScript("Free Food Today", "free-food-today")}
   ${REWARDS_NAV}
 </div>
 <footer>DailyBite is updated daily.${AFF_NOTE} <a href="/about">About</a> &middot; <a href="/app">iPhone app</a> &middot; <a href="/press">Press</a> &middot; <a href="/privacy">Privacy &amp; Disclosures</a> &middot; <a href="https://www.instagram.com/dailybitedeals" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.pinterest.com/dailybitedeals/" target="_blank" rel="noopener">Pinterest</a> &middot; <a href="https://www.tiktok.com/@dailybitedeals" target="_blank" rel="noopener">TikTok</a> &middot; <a href="https://apps.apple.com/us/app/dailybite-healthy-food-deals/id6802622518" target="_blank" rel="noopener">Get the iOS app</a></footer>
+${ENDS_SCRIPT}
 </body>
 </html>`;
 }
@@ -747,6 +754,7 @@ ${rows}
   <nav class="chains"><strong>More:</strong> <a href="/">Today&#39;s deals</a> &middot; <a href="/sushi-deals">Sushi Deals</a> &middot; <a href="/free-food-today">Free Food Today</a> &middot; <a href="/about">About</a></nav>
 </div>
 <footer>DailyBite is updated daily and is not affiliated with any restaurant.${AFF_NOTE} <a href="/about">About</a> &middot; <a href="/app">iPhone app</a> &middot; <a href="/press">Press</a> &middot; <a href="/privacy">Privacy &amp; Disclosures</a> &middot; <a href="https://apps.apple.com/us/app/dailybite-healthy-food-deals/id6802622518" target="_blank" rel="noopener">Get the iOS app</a></footer>
+${ENDS_SCRIPT}
 </body>
 </html>`;
 }
@@ -833,6 +841,7 @@ ${matchedBlock}
 <nav class="chains"><strong>More:</strong> <a href="/">All of today&#39;s deals</a> &middot; <a href="/free-food-today">Free Food Today</a></nav>
 </div>
 <footer>DailyBite is updated daily.${AFF_NOTE} <a href="/about">About</a> &middot; <a href="/app">iPhone app</a> &middot; <a href="/press">Press</a> &middot; <a href="/privacy">Privacy &amp; Disclosures</a> &middot; <a href="https://www.instagram.com/dailybitedeals" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.pinterest.com/dailybitedeals/" target="_blank" rel="noopener">Pinterest</a> &middot; <a href="https://www.tiktok.com/@dailybitedeals" target="_blank" rel="noopener">TikTok</a> &middot; <a href="https://apps.apple.com/us/app/dailybite-healthy-food-deals/id6802622518" target="_blank" rel="noopener">Get the iOS app</a></footer>
+${ENDS_SCRIPT}
 </body>
 </html>`;
 }
@@ -912,6 +921,7 @@ ${crumbScript(String(title).split(":")[0].trim(), path)}
 }
 const PAGE_FOOT = `</div>
 <footer>DailyBite is updated daily and is not affiliated with any store or restaurant.${AFF_NOTE} <a href="/about">About</a> &middot; <a href="/app">iPhone app</a> &middot; <a href="/press">Press</a> &middot; <a href="/privacy">Privacy &amp; Disclosures</a> &middot; <a href="https://www.instagram.com/dailybitedeals" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.pinterest.com/dailybitedeals/" target="_blank" rel="noopener">Pinterest</a> &middot; <a href="https://apps.apple.com/us/app/dailybite-healthy-food-deals/id6802622518" target="_blank" rel="noopener">Get the iOS app</a></footer>
+${ENDS_SCRIPT}
 </body>
 </html>`;
 
@@ -2014,6 +2024,23 @@ function main() {
   for (const d of deals) { d.deal = tidyTitle(d.deal); d.desc = tidyDesc(d.desc); }
   const assigned = assignDealIds(deals);
   for (const d of deals) applyAffiliate(d); // platform links become tracking links once a template exists (affiliates.json)
+  // LUNCH-HOUR DEALS (owner, 2026-12-10: "remove the deals that are only applicable during lunch hours after lunch time
+  // ends. I like the deals, but it shouldn't show up passed lunch hours"). A card whose "expires" text ends with a clock
+  // time ("Weekdays, 11 AM to 3 PM", "Weekdays until 3 PM") gets ends_at_local = today's date plus that time, as the
+  // restaurant's wall clock. The website hides the card once the visitor's own clock passes it (index.html and the
+  // script in PAGE_FOOT). A rebuild later in the day (the noon and 3 PM passes) also drops it from deals.json, which is
+  // what the iOS app reads: Eastern time for the local Virginia, Maryland and DC cards, Pacific time for every other
+  // region so that a western store's lunch is never cut short. The next morning's build injects the cards again.
+  {
+    const endClock = d => { const m = /\b(?:to|until|till|through)\s+(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*$/i.exec(String(d.expires || "")); if (!m) return null; let h = +m[1] % 12; if (/pm/i.test(m[3])) h += 12; return String(h).padStart(2, "0") + ":" + (m[2] || "00"); };
+    const stampIn = tz => nowDate.toLocaleDateString("en-CA", { timeZone: tz }) + "T" + nowDate.toLocaleTimeString("en-GB", { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+    const EASTERN_ONLY = /^(?:[^,]*, )?(?:VA|MD|DC)$|Northern Virginia/;
+    for (const d of deals) { delete d.ends_at_local; const c = endClock(d); if (c) d.ends_at_local = iso + "T" + c; }
+    for (const d of deals) if (!d.ends_at_local && /\blunch\b/i.test(String(d.deal || ""))) console.log("WARNING: lunch card with no closing time at the end of its expires text, so it will not be hidden after lunch: " + d.brand + ": " + d.deal);
+    const beforeEnded = deals.length;
+    deals = deals.filter(d => !d.ends_at_local || stampIn(EASTERN_ONLY.test(String(d.region || "")) ? "America/New_York" : "America/Los_Angeles") < d.ends_at_local);
+    if (deals.length < beforeEnded) console.log("Dropped " + (beforeEnded - deals.length) + " deal(s) whose hours have ended for today.");
+  }
   const feedOut = { ...data, deals };
   delete feedOut.everyday; // field from the removed 2026-10-03 homepage section; keep the feed as it was
   writeFileSync(join(root, "deals.json"), JSON.stringify(feedOut, null, 2) + "\n");

@@ -33,7 +33,7 @@
   <h1>The Verification Log</h1>
   <p class="tag">Every morning, an automated check re-verifies every deal on DailyBite against official sources: expired offers are dropped, prices are confirmed, and anything that can't be verified never publishes. Most deal sites ask you to trust that. We'd rather show the receipts: below is the dated record of every daily check.</p>
   <div class="tblwrap"><table class="tbl"><tr><th>Date</th><th>Checked at</th><th>Result</th></tr>
-<tr><td>2026-12-10</td><td>6:05 AM ET</td><td>28 deals verified</td></tr>
+<tr><td>2026-12-10</td><td>6:05 AM ET</td><td>21 deals verified</td></tr>
 <tr><td>2026-12-09</td><td>6:06 AM ET</td><td>37 deals verified</td></tr>
 <tr><td>2026-12-08</td><td>9:27 PM ET</td><td>38 deals verified</td></tr>
 <tr><td>2026-12-07</td><td>6:05 AM ET</td><td>29 deals verified</td></tr>
@@ -128,5 +128,6 @@
   <nav class="chains"><strong>More:</strong> <a href="/">Today&#39;s deals</a> &middot; <a href="/sushi-deals">Sushi Deals</a> &middot; <a href="/free-food-today">Free Food Today</a> &middot; <a href="/about">About</a></nav>
 </div>
 <footer>DailyBite is updated daily and is not affiliated with any restaurant. <a href="/about">About</a> &middot; <a href="/app">iPhone app</a> &middot; <a href="/press">Press</a> &middot; <a href="/privacy">Privacy &amp; Disclosures</a> &middot; <a href="https://apps.apple.com/us/app/dailybite-healthy-food-deals/id6802622518" target="_blank" rel="noopener">Get the iOS app</a></footer>
+<script>(function(){function p(x){return String(x).padStart(2,'0')}function run(){var n=new Date(),now=n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())+'T'+p(n.getHours())+':'+p(n.getMinutes());document.querySelectorAll('.offer[data-ends]').forEach(function(o){if(now<o.getAttribute('data-ends'))return;var c=o.closest('.card');o.remove();if(c&&!c.querySelector('.offer')){var g=c.parentElement;c.remove();if(g&&g.classList.contains('grid')&&!g.children.length){var h=g.previousElementSibling;if(h&&(h.tagName==='H2'||h.tagName==='H3'))h.remove();g.remove();}}});}run();setInterval(run,60000);})();</script>
 </body>
 </html>
