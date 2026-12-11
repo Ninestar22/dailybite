@@ -232,7 +232,7 @@ const BRAND_DOMAIN_OVERRIDES = {
   "the big greek cafe": "biggreekcafe.com",
   "big greek cafe": "biggreekcafe.com",
   "bandit taco": "bandittacodc.com",
-  // 2026-12-07: Reston-area restaurants added for lunch specials and oyster nights.
+  // 2026-12-07: Reston-area restaurants added for lunch specials.
   "sa-ao thai & sushi": "saaothaisushi.com",
   "kusshi": "kusshisushi.com",
   "kumo sushi": "herndonkumosushi.com",
@@ -851,9 +851,9 @@ ${ENDS_SCRIPT}
 const DAY_LINKS = {
   sunday: [["The Fresh Market $7 sushi", "fresh-market-7-dollar-meals"], ["Kids eat free", "kids-eat-free-healthy-restaurants"]],
   monday: [["Kids eat free", "kids-eat-free-healthy-restaurants"], ["Reston lunch specials", "reston-lunch-specials"]],
-  tuesday: [["Taco Tuesday deals", "taco-tuesday-deals"], ["Dierbergs $6 Sushi Tuesday", "dierbergs-sushi-tuesday"], ["Tijuana Flats Taco Tuesdaze", "tijuana-flats-deals"], ["Uncle Julio's Taco Bar", "uncle-julios-taco-bar-tuesday"]],
+  tuesday: [["Taco Tuesday deals", "taco-tuesday-deals"], ["Dierbergs $6 Sushi Tuesday", "dierbergs-sushi-tuesday"], ["Tijuana Flats Taco Tuesdaze", "tijuana-flats-deals"]],
   wednesday: [["The Fresh Market $7 meals", "fresh-market-7-dollar-meals"], ["Publix", "publix-5-sushi-wednesday"], ["Sprouts", "sprouts-sushi-wednesday"], ["Kroger family", "kroger-sushi-wednesday"], ["Hannaford", "hannaford-sushi-wednesday"], ["Hy-Vee", "hy-vee-sushi-wednesday"], ["H-E-B", "heb-sushi-wednesday"], ["Meijer", "meijer-sushi-wednesday"], ["ShopRite", "shoprite-sushi-wednesday"]],
-  thursday: [["The Fresh Market $7 roasted chicken", "fresh-market-7-dollar-meals"], ["Half-price oysters in Reston", "reston-lunch-specials"]],
+  thursday: [["The Fresh Market $7 roasted chicken", "fresh-market-7-dollar-meals"]],
   friday: [["Safeway $5 Friday", "safeway-5-friday-sushi"], ["Harris Teeter $6 sushi", "harris-teeter-5-sushi-friday"], ["Smoothie King Free Upsize Friday", "smoothie-king-free-upsize-friday"], ["Whole Foods Sushi Friday (needs Prime)", "whole-foods-sushi-friday"]],
   saturday: [["H-E-B $7 Saturday sushi", "heb-sushi-wednesday"]],
 };
@@ -1675,10 +1675,23 @@ function main() {
       // lunch deals). Catering offers, family packs and group kits are rejected from every brand.
       { brand: /silver diner/i, title: /./ },
       { brand: /./, title: /catering|family packs?\b|meal kit/i },
+      // 2026-12-11 (owner: "Remove the half off oyster deals on the site and the $59 taco meal for four").
+      { brand: /./, title: /oyster|\bfor (?:four|4)\b/i },
     ];
     const beforeRejected = deals.length;
     deals = deals.filter(d => !REJECTED.some(r => r.brand.test(String(d.brand || "")) && r.title.test(String(d.deal || ""))));
     if (deals.length < beforeRejected) console.log(`Removed ${beforeRejected - deals.length} owner-rejected deal(s).`);
+    // CHEAP AT A GLANCE, TAKEOUT NOT DINE-IN (owner, 2026-12-11: "I want the deals to seem relatively cheap at a quick glance
+    // that qualify for take out not dine in"). Two checks on every card, injected or found by the refresh:
+    //   1. a card that says dine-in and names no way to take the food away is dropped;
+    //   2. a headline that shows a price above $20 is dropped (a meal for four, a $24 lunch, "$5 off $30").
+    {
+      const DINE_IN = /\bdine[- ]?in\b/i, TO_GO = /take[- ]?out|to[- ]go|carry[- ]?out|pick[- ]?up|online|delivery|in the app/i;
+      const headlineMax = d => Math.max(0, ...[...String(d.deal || "").matchAll(/\$(\d+(?:\.\d+)?)/g)].map(m => +m[1]));
+      const beforeGlance = deals.length;
+      deals = deals.filter(d => { const t = [d.deal, d.desc, d.expires].join(" "); return !(DINE_IN.test(t) && !TO_GO.test(t)) && headlineMax(d) <= 20; });
+      if (deals.length < beforeGlance) console.log("Removed " + (beforeGlance - deals.length) + " dine-in-only or over-$20-headline deal(s).");
+    }
   }
 
   // FUTURE-DATED EVENTS (owner, 2026-10-23: Chipotle's Oct 31 Boorito was on the site on Oct 23, "no one can use
@@ -1787,7 +1800,7 @@ function main() {
   // Subway stays off; its old chain page stays up for search visitors but no Subway deal is listed. Panera's everyday
   // value menu is still not a deal (STANDING_MENU_BLOCK above): only dated promos and published codes are listed.
   // 2026-11-30 (owner: "Include more healthy deals on the app and website including Panda Express"): Panda Express added.
-  const APPROVED = new Set(["Sweetgreen","CAVA","Chipotle","Chick-fil-A","Panera","Panera Bread","Potbelly","Nando's PERi-PERi","Nando's","District Taco","Moe's Southwest Grill","Moe's","Pollo Campero","Jersey Mike's","Noodles & Company","Just Salad","Qdoba","Naf Naf Grill","Smoothie King","Tropical Smoothie","Tropical Smoothie Cafe","Jamba","El Pollo Loco","The Halal Guys","Naz's Halal Food","Naz's Halal","Nazs Halal","Shah's Halal Food","Shah's Halal","Shahs Halal","Kura Sushi","Sarku Japan","Marugame Udon","Yoshinoya","Rock N Roll Sushi","Sushi Maki","Pokeworks","Island Fin Poke","Starbucks","Tijuana Flats","Publix","DoorDash","Uber Eats","Grubhub","Pollo Tropical","Rubio's","Rubio's Coastal Grill","Rubios","Waba Grill","Panda Express","Pei Wei","Pei Wei Asian Kitchen","Teriyaki Madness","Honeygrow","Playa Bowls","Nekter Juice Bar","Nekter","Jason's Deli","Jasons Deli","McAlister's Deli","McAlisters Deli","Chicken Salad Chick","Taziki's","Taziki's Mediterranean Cafe","Tazikis","Chopt","Chopt Creative Salad","Chopt Creative Salad Co.","Saladworks","Salata","Salata Salad Kitchen","Crisp & Green","Crisp and Green","Bibibop","Bibibop Asian Grill","Cafe Zupas","Zupas","Clean Juice","Robeks","Luna Grill","Schlotzsky's","Schlotzsky's Deli","Capriotti's","Capriotti's Sandwich Shop","Jimmy John's","Modern Market","Modern Market Eatery","Mezeh","Mezeh Mediterranean Grill","Corner Bakery Cafe","Corner Bakery","Freebirds World Burrito","Freebirds","Blowfish Poke","Blowfish Poke Hawaiian Grill","Bento Asian Kitchen + Sushi","Bento Asian Kitchen","Blue Sushi Sake Grill","Pancheros Mexican Grill","Pancheros","Cowboy Chicken","Protein Bar & Kitchen","Roots Natural Kitchen","Pita Way","Surfside","Bandit Taco","Taco Rock","Uncle Julio's","Crisp & Green","The Big Greek Cafe","Big Greek Cafe","SoBoL","Inca Social","Señor Ramon Taqueria","California Tortilla","Hot Head Burritos","Westover Taco","Sa-ao Thai & Sushi","Kusshi","Kumo Sushi","Nan Thai","Joon","Sushi Prince","PassionFish","Kalypso's Sports Tavern","Dig","Dig Inn","Bolay","Bolay Fresh Bold Kitchen","Fresh Kitchen","Little Greek Fresh Grill","Little Greek","The Great Greek Mediterranean Grill","Great Greek Mediterranean Grill","The Great Greek","Clean Eatz","Vitality Bowls","Everbowl","Rush Bowls","Pressed Juicery","Pressed","Flame Broiler","The Flame Broiler","Roti","Roti Modern Mediterranean","Garbanzo","Garbanzo Mediterranean Fresh","Pita Pit","Newk's Eatery","Newk's","Newks"].map(canonBrand)); // roster widened 2026-08-27 (healthy fast-casual), 2026-08-29 (salad/bowl expansion) and 2026-09-07 (healthy-only: Five Guys, Shake Shack, Wingstop, Chili's removed; bowl/Mediterranean/acai chains added)
+  const APPROVED = new Set(["Sweetgreen","CAVA","Chipotle","Chick-fil-A","Panera","Panera Bread","Potbelly","Nando's PERi-PERi","Nando's","District Taco","Moe's Southwest Grill","Moe's","Pollo Campero","Jersey Mike's","Noodles & Company","Just Salad","Qdoba","Naf Naf Grill","Smoothie King","Tropical Smoothie","Tropical Smoothie Cafe","Jamba","El Pollo Loco","The Halal Guys","Naz's Halal Food","Naz's Halal","Nazs Halal","Shah's Halal Food","Shah's Halal","Shahs Halal","Kura Sushi","Sarku Japan","Marugame Udon","Yoshinoya","Rock N Roll Sushi","Sushi Maki","Pokeworks","Island Fin Poke","Starbucks","Tijuana Flats","Publix","DoorDash","Uber Eats","Grubhub","Pollo Tropical","Rubio's","Rubio's Coastal Grill","Rubios","Waba Grill","Panda Express","Pei Wei","Pei Wei Asian Kitchen","Teriyaki Madness","Honeygrow","Playa Bowls","Nekter Juice Bar","Nekter","Jason's Deli","Jasons Deli","McAlister's Deli","McAlisters Deli","Chicken Salad Chick","Taziki's","Taziki's Mediterranean Cafe","Tazikis","Chopt","Chopt Creative Salad","Chopt Creative Salad Co.","Saladworks","Salata","Salata Salad Kitchen","Crisp & Green","Crisp and Green","Bibibop","Bibibop Asian Grill","Cafe Zupas","Zupas","Clean Juice","Robeks","Luna Grill","Schlotzsky's","Schlotzsky's Deli","Capriotti's","Capriotti's Sandwich Shop","Jimmy John's","Modern Market","Modern Market Eatery","Mezeh","Mezeh Mediterranean Grill","Corner Bakery Cafe","Corner Bakery","Freebirds World Burrito","Freebirds","Blowfish Poke","Blowfish Poke Hawaiian Grill","Bento Asian Kitchen + Sushi","Bento Asian Kitchen","Blue Sushi Sake Grill","Pancheros Mexican Grill","Pancheros","Cowboy Chicken","Protein Bar & Kitchen","Roots Natural Kitchen","Pita Way","Surfside","Bandit Taco","Taco Rock","Uncle Julio's","Crisp & Green","The Big Greek Cafe","Big Greek Cafe","SoBoL","Inca Social","Señor Ramon Taqueria","California Tortilla","Hot Head Burritos","Westover Taco","Kusshi","Kumo Sushi","Nan Thai","Dig","Dig Inn","Bolay","Bolay Fresh Bold Kitchen","Fresh Kitchen","Little Greek Fresh Grill","Little Greek","The Great Greek Mediterranean Grill","Great Greek Mediterranean Grill","The Great Greek","Clean Eatz","Vitality Bowls","Everbowl","Rush Bowls","Pressed Juicery","Pressed","Flame Broiler","The Flame Broiler","Roti","Roti Modern Mediterranean","Garbanzo","Garbanzo Mediterranean Fresh","Pita Pit","Newk's Eatery","Newk's","Newks"].map(canonBrand)); // roster widened 2026-08-27 (healthy fast-casual), 2026-08-29 (salad/bowl expansion) and 2026-09-07 (healthy-only: Five Guys, Shake Shack, Wingstop, Chili's removed; bowl/Mediterranean/acai chains added)
   for (const g of GROCERY) APPROVED.add(g);
   deals = deals.filter(d => APPROVED.has(canonBrand(d.brand))); // owner: approved quality/healthy brands + grocery roster only
   // ONE-CITY OFFERS (owner, 2026-12-02: a Chick-fil-A giveaway "exclusive to the Dallas TX area ... remove that"): an offer a
@@ -1952,7 +1965,7 @@ function main() {
     const byBrand = new Set();
     // Regional-footprint chains never badge (most visitors cannot claim them); the three
     // regional sushi/poke chains from the prompt's REGIONAL HONESTY rule are listed too.
-    const REGIONAL_ONLY = new Set(["Whataburger","Del Taco","El Pollo Loco","Marugame Udon","Yoshinoya","Nando's PERi-PERi","Nando's","District Taco","Moe's Southwest Grill","Moe's","Pollo Campero","Aldi","Jack in the Box","In-N-Out","The Halal Guys","Naz's Halal Food","Shah's Halal Food","TCBY","Tijuana Flats","Rock N Roll Sushi","Sushi Maki","Island Fin Poke","Pollo Tropical","Rubio's","Rubio's Coastal Grill","Waba Grill","Honeygrow","Chicken Salad Chick","Taziki's","Taziki's Mediterranean Cafe","Bolay","Fresh Kitchen","Little Greek Fresh Grill","The Great Greek Mediterranean Grill","Clean Eatz","Vitality Bowls","Everbowl","Rush Bowls","Pressed Juicery","Flame Broiler","Roti","Garbanzo","Pita Pit","Newk's Eatery","Schlotzsky's","Schlotzsky's Deli","Capriotti's","Capriotti's Sandwich Shop","Mezeh","Mezeh Mediterranean Grill","Corner Bakery Cafe","Corner Bakery","Freebirds World Burrito","Freebirds","Blowfish Poke","Blowfish Poke Hawaiian Grill","Bento Asian Kitchen + Sushi","Bento Asian Kitchen","Blue Sushi Sake Grill","Pancheros Mexican Grill","Pancheros","Cowboy Chicken","Protein Bar & Kitchen","Roots Natural Kitchen","Pita Way","Surfside","Bandit Taco","Taco Rock","Uncle Julio's","Crisp & Green","The Big Greek Cafe","Big Greek Cafe","SoBoL","Inca Social","Señor Ramon Taqueria","California Tortilla","Hot Head Burritos","Westover Taco","Sa-ao Thai & Sushi","Kusshi","Kumo Sushi","Nan Thai","Joon","Sushi Prince","PassionFish","Kalypso's Sports Tavern"].map(canonBrand));
+    const REGIONAL_ONLY = new Set(["Whataburger","Del Taco","El Pollo Loco","Marugame Udon","Yoshinoya","Nando's PERi-PERi","Nando's","District Taco","Moe's Southwest Grill","Moe's","Pollo Campero","Aldi","Jack in the Box","In-N-Out","The Halal Guys","Naz's Halal Food","Shah's Halal Food","TCBY","Tijuana Flats","Rock N Roll Sushi","Sushi Maki","Island Fin Poke","Pollo Tropical","Rubio's","Rubio's Coastal Grill","Waba Grill","Honeygrow","Chicken Salad Chick","Taziki's","Taziki's Mediterranean Cafe","Bolay","Fresh Kitchen","Little Greek Fresh Grill","The Great Greek Mediterranean Grill","Clean Eatz","Vitality Bowls","Everbowl","Rush Bowls","Pressed Juicery","Flame Broiler","Roti","Garbanzo","Pita Pit","Newk's Eatery","Schlotzsky's","Schlotzsky's Deli","Capriotti's","Capriotti's Sandwich Shop","Mezeh","Mezeh Mediterranean Grill","Corner Bakery Cafe","Corner Bakery","Freebirds World Burrito","Freebirds","Blowfish Poke","Blowfish Poke Hawaiian Grill","Bento Asian Kitchen + Sushi","Bento Asian Kitchen","Blue Sushi Sake Grill","Pancheros Mexican Grill","Pancheros","Cowboy Chicken","Protein Bar & Kitchen","Roots Natural Kitchen","Pita Way","Surfside","Bandit Taco","Taco Rock","Uncle Julio's","Crisp & Green","The Big Greek Cafe","Big Greek Cafe","SoBoL","Inca Social","Señor Ramon Taqueria","California Tortilla","Hot Head Burritos","Westover Taco","Kusshi","Kumo Sushi","Nan Thai"].map(canonBrand));
     for (const g of GROCERY) if (!NATIONAL_GROCERY.has(g)) REGIONAL_ONLY.add(g);
     const isTreatDeal = (d) => (d.cat || "") === "Treats" || /custard|doughnut|donut|cookie|froyo|frozen yogurt|ice cream|milkshake|dessert|cinnamon roll|brownie/i.test((d.deal || "") + " " + (d.desc || ""));
     // A Top Pick's TITLE must state the money (owner rule, 2026-08-24): a price, a percent,
@@ -2157,7 +2170,7 @@ function main() {
   // Pages deleted outright in July 2026, before the redirect rule above existed. Google still had the
   // URLs and reported "Not found (404)" for the first one on 2026-11-19 (Search Console email). They get
   // the same noindex redirect to the homepage so the old URLs resolve instead of failing.
-  const REMOVED_PAGES = ["national-french-fry-day-deals", "national-ice-cream-day-deals", "silver-diner-blue-plate-specials"];
+  const REMOVED_PAGES = ["national-french-fry-day-deals", "national-ice-cream-day-deals", "silver-diner-blue-plate-specials", "uncle-julios-taco-bar-tuesday"];
   for (const slug of REMOVED_PAGES) {
     const file = join(root, `${slug}.html`);
     if (!existsSync(file)) writeFileSync(file, redirectPage(null, SITE + "/"));
