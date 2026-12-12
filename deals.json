@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-12",
-  "updatedAt": "2026-12-12T11:05:27.429Z",
+  "updatedAt": "2026-12-12T17:07:05.995Z",
   "deals": [
     {
       "brand": "Tropical Smoothie Cafe",
@@ -84,7 +84,7 @@
       "region": "West & Southwest",
       "est_savings": 5,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-12",
       "verified_on": "2026-12-12",
       "id": "98359781"
@@ -280,6 +280,28 @@
       "expires_on": "2026-12-15",
       "verified_on": "2026-12-12",
       "id": "7ce0b354"
+    },
+    {
+      "brand": "Tropical Smoothie Cafe",
+      "cat": "Smoothies",
+      "color": "#f6921e",
+      "ic": "TS",
+      "deal": "$2.99 Smoothie",
+      "desc": "Get a smoothie for $2.99 in the app or in cafe.",
+      "tags": [
+        "app"
+      ],
+      "value": 4,
+      "expires": "Through December 13, 2026",
+      "url": "https://www.tropicalsmoothiecafe.com/rewards",
+      "region": "National",
+      "est_savings": 4,
+      "id": "4f97a42c",
+      "isNew": true,
+      "endingSoon": true,
+      "expires_on": "2026-12-13",
+      "verified_on": "2026-12-12",
+      "best": false
     }
   ]
 }
