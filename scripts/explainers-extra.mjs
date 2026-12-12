@@ -948,6 +948,10 @@ export const EXTRA_EXPLAINERS = [
         "Nan Thai, Herndon: stir-fry lunch from $16, including weekends"
       ],
       [
+        "A short drive away",
+        "Thai lunches from $12.55 in Chantilly and Centreville; $13.95 hibachi lunch in Vienna; $15 teriyaki box at Tysons"
+      ],
+      [
         "Tuesday",
         "Senor Ramon Taqueria: two traditional tacos for $6"
       ],
@@ -957,7 +961,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Checked",
-        "December 4 to 7, 2026, on each restaurant's own site; Harris Teeter confirmed in the Reston store"
+        "December 4 to 12, 2026, on each restaurant's own site or ordering page; Harris Teeter confirmed in the Reston store"
       ]
     ],
     "table": {
@@ -985,6 +989,30 @@ export const EXTRA_EXPLAINERS = [
           "Stir-fry with jasmine rice from $16",
           "Lunch daily: Monday to Thursday until 2:45 PM, Friday until 12:45 PM, weekends 11:45 AM to 2:45 PM",
           "From $20 to $22"
+        ],
+        [
+          "Kizuna Sushi & Ramen, Tysons",
+          "Teriyaki chicken lunch box $15, with soup, rice, salad and 3 pieces of California roll",
+          "Monday to Friday, pickup until 2:15 PM",
+          "$19 at dinner"
+        ],
+        [
+          "Passion Fin, Gallows Road, Vienna",
+          "Chicken hibachi lunch $13.95; teriyaki lunch $11.50",
+          "Lunch until 2:45 PM (checked Monday, Wednesday to Friday)",
+          "$19.50 at dinner"
+        ],
+        [
+          "Supreme Thai Bistro, Chantilly",
+          "Thai lunch specials $12.55: stir-fries, curries, pad thai",
+          "Monday to Friday, 11 AM to 3 PM",
+          "$15.95 to $16.95"
+        ],
+        [
+          "OCha Thai Kitchen, Centreville",
+          "Thai lunch with a starter $12.95; curries $13.95",
+          "Monday to Friday, 11 AM to 3 PM",
+          "$14.95 to $15.95 for the entree alone"
         ],
         [
           "Senor Ramon Taqueria, Reston",
@@ -1019,7 +1047,7 @@ export const EXTRA_EXPLAINERS = [
         "No. These are menu prices at set times. Order from the lunch menu or name the special."
       ]
     ],
-    "more": "<p>This page covers Reston and Herndon because DailyBite's owner lives in Reston and tests these deals in person. Every row is a posted special with a time window or a set day, not an everyday price, and only healthy dishes are listed: sushi, stir-fries and tacos. For every Tuesday taco price see <a href=\"/taco-tuesday-deals\" style=\"color:var(--accent2)\">Taco Tuesday deals</a>; for the Friday rolls see <a href=\"/harris-teeter-5-sushi-friday\" style=\"color:var(--accent2)\">Harris Teeter sushi Friday</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (December 4 to 7, 2026): <a href=\"https://www.kusshisushi.com/menu-reston-town-center/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">kusshisushi.com</a> &middot; <a href=\"https://www.herndonkumosushi.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">herndonkumosushi.com</a> &middot; <a href=\"https://nanthairestaurant.com/menu\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">nanthairestaurant.com</a> &middot; <a href=\"https://www.senorramon.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">senorramon.com</a></p>"
+    "more": "<p>This page covers Reston and Herndon, plus a few lunch specials a short drive away in Tysons, Vienna, Chantilly and Centreville, because DailyBite's owner lives in Reston and tests these deals in person. Every row is a posted special with a time window or a set day, not an everyday price, and only healthy dishes are listed: sushi, stir-fries and tacos. For every Tuesday taco price see <a href=\"/taco-tuesday-deals\" style=\"color:var(--accent2)\">Taco Tuesday deals</a>; for the Friday rolls see <a href=\"/harris-teeter-5-sushi-friday\" style=\"color:var(--accent2)\">Harris Teeter sushi Friday</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (December 4 to 7, 2026): <a href=\"https://www.kusshisushi.com/menu-reston-town-center/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">kusshisushi.com</a> &middot; <a href=\"https://www.herndonkumosushi.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">herndonkumosushi.com</a> &middot; <a href=\"https://nanthairestaurant.com/menu\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">nanthairestaurant.com</a> &middot; <a href=\"https://www.senorramon.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">senorramon.com</a></p>"
   },
   {
     "slug": "taco-tuesday-deals",

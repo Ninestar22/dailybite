@@ -25,26 +25,6 @@
       "best": true
     },
     {
-      "brand": "Giant Food",
-      "cat": "Deli",
-      "color": "#e31837",
-      "ic": "G",
-      "deal": "$2 Off Rotisserie Chicken",
-      "desc": "This week's ad: Giant Rotisserie Chicken for $5.99, up to $2 off regular price. Free loyalty card may apply.",
-      "tags": [],
-      "value": 3,
-      "expires": "This week",
-      "url": "https://giantfood.com/savings/weekly-ad/grid-view",
-      "est_savings": 2,
-      "region": "DC, MD, VA, DE",
-      "id": "ac1387a7",
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": null,
-      "verified_on": "2026-12-12",
-      "best": false
-    },
-    {
       "brand": "Just Salad",
       "cat": "Salads",
       "color": "#f15a29",
@@ -260,6 +240,46 @@
       "expires_on": null,
       "verified_on": "2026-12-12",
       "id": "29b7c84b"
+    },
+    {
+      "brand": "Hy-Vee",
+      "cat": "Deli",
+      "color": "#e31837",
+      "ic": "HV",
+      "deal": "$5.99 Smoked Whole Chicken",
+      "desc": "The Saturday Daily Deal: $5.99 with a free Hy-Vee PERKS card instead of $8.99. Each store posts its own ad, so check yours.",
+      "tags": [],
+      "value": 4,
+      "expires": "Saturdays only",
+      "url": "https://www.hy-vee.com/corporate/news-events/promotions/2027-daily-deals/",
+      "best": false,
+      "region": "Midwest",
+      "est_savings": 3,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-12",
+      "id": "de7d8eac"
+    },
+    {
+      "brand": "Safeway",
+      "cat": "Salads",
+      "color": "#e31837",
+      "ic": "SF",
+      "deal": "$1.99 Ready-to-Eat Salad Bowls",
+      "desc": "Northern California stores through Dec. 15: Signature Select chicken caesar, chef or cobb bowls, usually $4.49. Free Safeway for U price.",
+      "tags": [],
+      "value": 4,
+      "expires": "Through Dec. 15",
+      "url": "https://www.safeway.com/weeklyad/",
+      "best": false,
+      "region": "Northern California",
+      "est_savings": 2.5,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": "2026-12-15",
+      "verified_on": "2026-12-12",
+      "id": "7ce0b354"
     }
   ]
 }
