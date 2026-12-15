@@ -439,26 +439,6 @@
       "id": "e8405f00"
     },
     {
-      "brand": "Nando's PERi-PERi",
-      "cat": "Chicken",
-      "color": "#d32a2a",
-      "ic": "N",
-      "deal": "Sandwich or Wings Meal for $11.99",
-      "desc": "A PERi Buffalo sandwich or six wings with chips and a drink. The sandwich alone is $10.",
-      "tags": [],
-      "value": 4,
-      "expires": "Limited time",
-      "url": "https://www.nandosperiperi.com/promotions/peri-buffalo",
-      "best": false,
-      "region": "DC, MD, VA, IL, TX & GA",
-      "est_savings": 5,
-      "isNew": false,
-      "endingSoon": false,
-      "expires_on": null,
-      "verified_on": "2026-12-15",
-      "id": "f70ab7f0"
-    },
-    {
       "brand": "Freebirds World Burrito",
       "cat": "Mexican",
       "color": "#f47b20",
