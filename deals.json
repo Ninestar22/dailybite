@@ -566,6 +566,27 @@
       "expires_on": null,
       "verified_on": "2026-12-15",
       "id": "703b3045"
+    },
+    {
+      "brand": "Kabobi by the Helmand",
+      "cat": "Mediterranean",
+      "color": "#7a3b1d",
+      "ic": "KH",
+      "deal": "$11.95 Chicken Kabob Wrap at Lunch",
+      "desc": "Lunch in Herndon, Monday to Saturday. The same wrap is $17.95 at dinner. Kofta with rice is $15.95 instead of $19.95. Order pickup online.",
+      "tags": [],
+      "value": 5,
+      "expires": "Lunch until 2:45 PM",
+      "url": "https://order.toasttab.com/online/kabobi-by-the-helmand",
+      "best": false,
+      "region": "Herndon, VA",
+      "est_savings": 6,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-15",
+      "id": "59d350d7",
+      "ends_at_local": "2026-12-15T14:45"
     }
   ]
 }

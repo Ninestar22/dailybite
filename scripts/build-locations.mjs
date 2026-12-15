@@ -43,7 +43,7 @@ const BANNER_KEY = { acme: "acmemarkets", frysfood: "frys", smithsfooddrug: "smi
 const MANUAL = {
   kusshi: [[38.9578, -77.3575]], kumosushi: [[38.9492, -77.3958]], nanthai: [[38.9572, -77.4005]],
   ochathaikitchen: [[38.8692, -77.4470]], supremethaibistro: [[38.8956, -77.4285]],
-  kizunasushiramen: [[38.9156, -77.2270]], passionfin: [[38.8786, -77.2281]],
+  kizunasushiramen: [[38.9156, -77.2270]], passionfin: [[38.8786, -77.2281]], kabobibythehelmand: [[38.9581, -77.4164]],
 };
 
 const get = async (url, tries = 3) => {

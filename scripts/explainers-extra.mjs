@@ -961,7 +961,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Checked",
-        "December 4 to 12, 2026, on each restaurant's own site or ordering page; Harris Teeter confirmed in the Reston store"
+        "December 4 to 15, 2026, on each restaurant's own site or ordering page; Harris Teeter confirmed in the Reston store"
       ]
     ],
     "table": {
@@ -989,6 +989,12 @@ export const EXTRA_EXPLAINERS = [
           "Stir-fry with jasmine rice from $16",
           "Lunch daily: Monday to Thursday until 2:45 PM, Friday until 12:45 PM, weekends 11:45 AM to 2:45 PM",
           "From $20 to $22"
+        ],
+        [
+          "Kabobi by the Helmand, Dulles Station, Herndon",
+          "Chicken kabob wrap $11.95; kofta with rice $15.95",
+          "Lunch, Monday to Saturday, until about 2:45 PM",
+          "$17.95 and $19.95"
         ],
         [
           "Kizuna Sushi & Ramen, Tysons",
