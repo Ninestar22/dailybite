@@ -1155,7 +1155,7 @@ const EXPLAINERS = [
       ["What is the cheapest rotisserie chicken without a membership?", "Walmart at $5.97 for 2.25 pounds is the cheapest that is available nationwide. In Texas, H-E-B's Hill Country Fare chicken is $4.97. Target sells a fully cooked chicken for $5.99, but it is refrigerated, not hot."],
       ["Is Costco's rotisserie chicken still $4.99?", "Yes, by the most recent reporting: Consumer Reports listed it at $4.99 for about 3 pounds in June 2026. Costco does not show the price on its website, so this is the one number here that was not read from the retailer's own page."],
       ["Which store gives the most chicken for the money?", "The warehouse clubs, at about $1.66 a pound. Among regular supermarkets with a listed weight, Walmart is $2.65 a pound, Food Lion about $4, Kroger $4, Giant Food $4.26 and Wegmans $4.70. Sprouts is the most expensive per pound at about $6.39."],
-      ["Are there discount days for rotisserie chicken?", "Whole Foods takes $2 off on Tuesdays, but only for Amazon Prime members, in store, in an offer window listed through October 6, 2026. Safeway's $5 Friday lineup rotates and did not include rotisserie chicken in the ads checked this week. Reports of a Kroger chicken Thursday could not be confirmed on an official page."],
+      ["Are there discount days for rotisserie chicken?", "Whole Foods takes $2 off on Tuesdays, but only for Amazon Prime members, in store, in dated offer windows that it has renewed before. Safeway's $5 Friday lineup rotates and did not include rotisserie chicken in the ads checked this week. Reports of a Kroger chicken Thursday could not be confirmed on an official page."],
       ["Why is the same chicken a different price at another store?", "Supermarkets price by store and division. Safeway was $9.99 in Oakland while Albertsons, the same company, was $8.99 in Boise. Set your own store on the retailer's site to see the price near you."]],
     more: `<p>Rotisserie chicken is one of the cheapest sources of cooked protein in a grocery store, and the sticker price hides most of the difference: a $9.99 chicken at one store can weigh half as much as a $4.99 one at a warehouse club. For other ready-to-eat value, see the <a href="/cheap-healthy-meals" style="color:var(--accent2)">cheapest healthy meals index</a>, ranked by protein per dollar, and the <a href="/sushi-deals" style="color:var(--accent2)">grocery sushi guide</a>.</p>` },
   // Cheap Japanese food hub (owner request, 2026-10-03: Japanese-style food is the benchmark for a
@@ -1589,6 +1589,22 @@ function main() {
       else if (moreSpecific) kept[dupIdx] = d; // keep the more specific title of the pair
     }
     deals = kept;
+    // Third pass (2026-12-15): one brand, one end date, one kind of offer is one deal. "BOGO Sandwich: Buy One, Get One
+    // Free" and "BOGO Free Original Sandwich or Wrap" (Potbelly, both through Dec 18) shipped as two cards. The first
+    // listing wins, and it takes the other card's region if it has none of its own.
+    {
+      const kind = d => { const t = String(d.deal || "") + " " + String(d.desc || "");
+        return /\bbogo\b|buy (?:one|1|a|an|any)\b[^.]*\bget\b/i.test(t) ? "bogo" : /kids eat free/i.test(t) ? "kids" : ""; };
+      const firstOf = new Map(), out = [];
+      for (const d of deals) {
+        const k = kind(d), end = d.expires_on || "";
+        const key = k && end ? canonBrand(d.brand) + "|" + k + "|" + end : "";
+        if (key && firstOf.has(key)) { const f = firstOf.get(key); if (!f.region && d.region) f.region = d.region; continue; }
+        if (key) firstOf.set(key, d);
+        out.push(d);
+      }
+      deals = out;
+    }
     if (deals.length < beforeDedupe) console.log(`Removed ${beforeDedupe - deals.length} duplicate deal(s).`);
   }
 
@@ -1634,7 +1650,7 @@ function main() {
       { brand: /harris teeter/i, title: /turkey dinner/i },
       // Naf Naf "$9.99 Pita Meal Deal" (2026-11-15): a January 2026 limited-time launch that is no longer on the chain's
       // order menu. Delete this line if nafnafgrill.com or its order site shows the meal deal again.
-      { brand: /naf naf/i, title: /\$9\.99 pita meal/i },
+      { brand: /naf naf/i, title: /pita meal/i }, // widened 2026-12-15: came back worded "Pita Meal Deal for $9.99"
       // Pollo Campero "Classic or Spicy Chicken Sandwich for $5.99" (2026-11-13): not stated on us.campero.com, /news or the
       // order site; a fried sandwich at about $2 off. Not listed.
       { brand: /campero/i, title: /chicken sandwich for \$5\.99/i },
@@ -1862,6 +1878,7 @@ function main() {
     }
     if (d.best) { console.log(`Regional backstop: stripped best from ${d.brand}`); d.best = false; }
   }
+  for (const d of deals) if (!d.region || !String(d.region).trim()) { console.log(`Region missing on ${d.brand}: set to National`); d.region = "National"; }
   deals = deals.filter(d => !/boneless/i.test((d.deal||"") + " " + (d.desc||""))); // owner: no boneless items ever
   // Owner: no dessert deals at all. A cookie or brownie offered as one SIDE OPTION of a meal combo
   // ("chips or a cookie", Subway Sub of the Day, 2026-08-22) is not a dessert deal and is blanked first.
