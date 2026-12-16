@@ -26,7 +26,7 @@ const SPIDERS = {
   nekter_juice_bar_us: "nekter", jasons_deli: "jasonsdeli", mcalisters_deli: "mcalisters", tazikis_us: "tazikis",
   saladworks_us: "saladworks", cafe_zupas_us: "cafezupas", clean_juice_us: "cleanjuice", schlotzskys: "schlotzskys",
   jimmy_johns_us: "jimmyjohns", modern_market_us: "modernmarket", corner_bakery_cafe_us: "cornerbakery", freebirds_us: "freebirds",
-  pancheros_us: "pancheros", hot_head_burritos_us: "hotheadburritos", clean_eatz_us: "cleaneatz", vitality_bowls_us: "vitalitybowls",
+  pancheros_us: "pancheros", hot_head_burritos_us: "hotheadburritos", fuzzys_taco_shop_us: "fuzzystacoshop", clean_eatz_us: "cleaneatz", vitality_bowls_us: "vitalitybowls",
   pressed_us: "pressed", garbanzo_us: "garbanzo",
   // grocery
   sprouts_farmers_market: "sprouts", safeway: "*", albertsons: "*", kroger_us: "*", food_lion_us: "foodlion", lowes_foods: "lowesfoods",

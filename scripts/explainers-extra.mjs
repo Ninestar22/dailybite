@@ -712,16 +712,12 @@ export const EXTRA_EXPLAINERS = [
     "day": null,
     "title": "Kids Eat Free at Healthy Restaurants: Days and Rules (2026)",
     "h1": "Kids Eat Free at Healthy Restaurants",
-    "desc": "Seven healthy restaurants where kids eat free with an adult meal: which days, what ages, and how to order. Bowls, rotisserie chicken, burritos and tacos, each read on the restaurant's own site.",
-    "answer": "Kids eat free <strong>every day</strong> at Roots Natural Kitchen, and on weekday evenings and all weekend at WaBa Grill. Other healthy places do it on set days: <strong>Monday</strong> at Cowboy Chicken (after 4 PM) and Inca Social, <strong>Tuesday</strong> at SoBoL, <strong>Saturday and Sunday</strong> at Freebirds World Burrito, and <strong>Sunday</strong> at Westover Taco. Each free kids meal needs one paying adult meal.",
+    "desc": "Six healthy restaurants where kids eat free with an adult meal: which days, what ages, and how to order. Bowls, rotisserie chicken, burritos and tacos, each read on the restaurant's own site.",
+    "answer": "Kids eat free <strong>every day</strong> at Roots Natural Kitchen. Other healthy places do it on set days: <strong>Monday</strong> at Cowboy Chicken (after 4 PM) and Inca Social, <strong>Tuesday</strong> at SoBoL, <strong>Saturday and Sunday</strong> at Freebirds World Burrito, and <strong>Sunday</strong> at Westover Taco. Each free kids meal needs one paying adult meal.",
     "facts": [
       [
         "Every day",
         "Roots Natural Kitchen"
-      ],
-      [
-        "Weekday evenings and weekends",
-        "WaBa Grill: weekdays after 4 PM, all day Saturday and Sunday"
       ],
       [
         "Monday",
@@ -741,7 +737,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Checked",
-        "Each offer was read on the restaurant's own site between November 1 and December 3, 2026"
+        "Each offer was read on the restaurant's own site between November 15 and December 16, 2026"
       ]
     ],
     "table": {
@@ -757,12 +753,6 @@ export const EXTRA_EXPLAINERS = [
           "Every day",
           "One child under 12 eats free with each adult bowl; the child must be with you",
           "VA, PA, OH, NC, DE and WV"
-        ],
-        [
-          "WaBa Grill",
-          "Weekdays after 4 PM, all day Saturday and Sunday",
-          "A free kids mini bowl with each full-price entree",
-          "CA, AZ, NV and TX"
         ],
         [
           "Cowboy Chicken",
@@ -800,7 +790,7 @@ export const EXTRA_EXPLAINERS = [
     "faq": [
       [
         "Where do kids eat free every day?",
-        "Roots Natural Kitchen runs kids eat free every day, not just on one weekday. WaBa Grill runs it every weekday after 4 PM and all day on weekends."
+        "Roots Natural Kitchen runs kids eat free every day, not just on one weekday."
       ],
       [
         "Do I need a coupon or an app?",
@@ -1060,14 +1050,14 @@ export const EXTRA_EXPLAINERS = [
     "brand": "Rubio's Coastal Grill",
     "chainSlug": null,
     "day": 2,
-    "title": "Taco Tuesday Deals: 8 Verified Prices, from $2.50 (2026)",
+    "title": "Taco Tuesday Deals: 9 Verified Prices, from $2.50 (2026)",
     "h1": "Taco Tuesday Deals",
-    "desc": "Eight Taco Tuesday deals read on the restaurants' own sites: $2.50 tacos at Rubio's and Hot Head Burritos, two tacos with chips and a drink for $7.99 at Tijuana Flats, and four Washington, DC area specials from $2.75 a taco.",
-    "answer": "The lowest Taco Tuesday prices at chains are <strong>$2.50 a taco</strong>: Rubio's for the Original Fish Taco or Classic Chicken Taco, and Hot Head Burritos for any taco, all day. <strong>Tijuana Flats</strong> sells two tacos, chips and a drink for $7.99. None of them needs a coupon. Around Washington, DC, four local taquerias run their own Tuesday prices, from $2.75 a taco.",
+    "desc": "Nine Taco Tuesday deals read on the restaurants' own sites: $2.50 tacos at Rubio's, Fuzzy's and Hot Head Burritos, two tacos with chips and a drink for $7.99 at Tijuana Flats, and four Washington, DC area specials from $2.75 a taco.",
+    "answer": "The lowest Taco Tuesday prices at chains are <strong>$2.50 a taco</strong>: Rubio's for the Original Fish Taco or Classic Chicken Taco, Hot Head Burritos for any taco, and Fuzzy's Taco Shop for shredded chicken or ground beef tacos, all day. <strong>Tijuana Flats</strong> sells two tacos, chips and a drink for $7.99. None of them needs a coupon. Around Washington, DC, four local taquerias run their own Tuesday prices, from $2.75 a taco.",
     "facts": [
       [
         "Cheapest",
-        "$2.50 a taco at Rubio's (fish or chicken) and Hot Head Burritos"
+        "$2.50 a taco at Rubio's (fish or chicken), Hot Head Burritos and Fuzzy's (chicken or ground beef)"
       ],
       [
         "Meal deals",
@@ -1083,7 +1073,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Checked",
-        "December 8, 2026, on each restaurant's own site; Freebirds was read on November 11, 2026"
+        "December 8 to 16, 2026, on each restaurant's own site"
       ]
     ],
     "table": {
@@ -1105,6 +1095,12 @@ export const EXTRA_EXPLAINERS = [
           "$2.50 tacos",
           "All day, in store or online; about $4 on other days. The discount does not cover upcharges",
           "OH, IN, KY, FL and four more states"
+        ],
+        [
+          "Fuzzy's Taco Shop",
+          "Tacos from $2.50",
+          "All day: shredded chicken or ground beef from $2.50, grilled steak or shrimp from $3.50; about $3.29 and $4.19 on other days. Prices vary by store",
+          "TX, CO, OK, KS and ten more states"
         ],
         [
           "Tijuana Flats",
