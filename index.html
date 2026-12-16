@@ -1569,6 +1569,7 @@ function pruneEnded(){
 }
 pruneEnded();
 setInterval(function(){ if(pruneEnded()) render(); },60000);
+document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='visible'&&pruneEnded()) render(); });
 const today = new Date();
 const fmt = today.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
 document.getElementById('today').textContent = fmt;

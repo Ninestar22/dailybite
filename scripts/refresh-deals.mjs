@@ -549,4 +549,4 @@ async function main() {
   console.log(`Wrote deals.json with ${deals.length} deals (updated ${out.updated}).`);
 }
 
-main().catch(err => { console.error(err.message || err); process.exit(1); });
+main().then(() => process.exit(0)).catch(err => { console.error(err.message || err); process.exit(1); });

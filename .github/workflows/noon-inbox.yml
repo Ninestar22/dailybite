@@ -84,10 +84,14 @@ jobs:
           DEALS_INBOX_FOLDER: ${{ secrets.DEALS_INBOX_FOLDER }}
         run: npm run refresh
 
-      - name: Rebuild the site if the list changed
+      - name: Rebuild the site and keep it if the list changed
+        # Always build (2026-12-16): the build is what takes a lunch deal off deals.json once its hours
+        # end, and deals.json is what the iPhone app reads. Building only when an email added a deal left
+        # ended lunch deals in the app all day. A build that leaves the list as it was is thrown away.
         if: steps.guard.outputs.run == 'true'
         run: |
-          if git diff --quiet -- deals.json; then echo "deals.json unchanged: no rebuild."; else npm run build; fi
+          npm run build
+          if git diff --quiet -- deals.json; then echo "deals.json unchanged: build discarded."; git checkout -- . ; git clean -fdq -e node_modules; fi
 
       - name: Commit and push if changed
         if: steps.guard.outputs.run == 'true'

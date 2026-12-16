@@ -82,7 +82,10 @@ export function describeImapError(e) {
 export async function fetchInboxPack(env = process.env) {
   const user = env.DEALS_INBOX_USER, pass = env.DEALS_INBOX_PASS;
   if (!user || !pass) return { text: "", read: 0, kept: 0, headers: [], skipped: "no DEALS_INBOX_USER / DEALS_INBOX_PASS" };
-  const client = new ImapFlow({ host: env.DEALS_INBOX_HOST || "imap.gmail.com", port: 993, secure: true, auth: { user, pass }, logger: false });
+  const client = new ImapFlow({ host: env.DEALS_INBOX_HOST || "imap.gmail.com", port: 993, secure: true, auth: { user, pass }, logger: false, socketTimeout: 60000 });
+  // 2026-12-16: both automatic runs died exactly 5 minutes after the mailbox was opened (the library's default socket
+  // timeout, raised as an unhandled "error" event that kills Node). Handle the event, and always close the socket.
+  client.on("error", e => console.error(`Mailbox connection: ${e.message || e}`));
   const since = new Date(Date.now() - MAX_AGE_HOURS * 3600 * 1000);
   const entries = [];
   let read = 0;
@@ -106,7 +109,10 @@ export async function fetchInboxPack(env = process.env) {
         entries.push({ chain, when, subject: msg.envelope?.subject || "(no subject)", text });
       }
     } finally { lock.release(); }
-  } finally { await client.logout().catch(() => {}); }
+  } finally {
+    await Promise.race([client.logout().catch(() => {}), new Promise(r => setTimeout(r, 5000))]);
+    try { client.close(); } catch {}
+  }
   let total = 0;
   const kept = [], headers = [];
   for (const e of entries.sort((a, b) => b.when.localeCompare(a.when))) {
