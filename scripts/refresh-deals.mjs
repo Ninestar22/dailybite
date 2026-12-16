@@ -443,13 +443,18 @@ async function main() {
   // dedicated mailbox. Empty (and silent) until the DEALS_INBOX_* secrets exist. A failure
   // never fails the run.
   let inbox = "";
+  // The result also goes on the run page as an annotation (2026-12-16): a mailbox that cannot be read used to look like a
+  // quiet mailbox. Counts or the error only, with any address removed.
+  const annotate = (level, msg) => { if (process.env.GITHUB_ACTIONS) console.log(`::${level}::${String(msg).replace(/\S+@\S+/g, "[address]").replace(/\s+/g, " ").slice(0, 240)}`); };
   try {
     const ip = await fetchInboxPack();
     inbox = ip.text;
+    annotate("notice", ip.skipped ? "Mailbox skipped: no mailbox settings" : `Mailbox read: ${ip.kept} chain email(s) kept of ${ip.read}`);
     console.error(ip.skipped ? `Inbox pack: skipped (${ip.skipped}).` : `Inbox pack: ${ip.kept} chain email(s) kept of ${ip.read} read, ${inbox.length} chars.`);
     for (const h of ip.headers || []) console.error(`  email: ${h}`);
   } catch (e) {
     console.error(`Inbox pack failed (continuing without it): ${e.message || e}`);
+    annotate("warning", `Mailbox could not be read: ${e.code || ""} ${e.responseText || e.message || e}`);
   }
   if (inbox) pack = (pack ? pack + "\n\n" : "") + inbox;
   if (INBOX_ONLY && !inbox) { console.log("Inbox-only pass: no chain email in the window; nothing to do."); return; }
