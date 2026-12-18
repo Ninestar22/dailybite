@@ -1772,6 +1772,15 @@ function main() {
       if (diff >= -0.5 && diff <= 2) d.endingSoon = true;
     }
   }
+  // Same-offer check again, now that every card has its end date (2026-12-18): the pass further up reads expires_on,
+  // which a card fresh from the refresh does not have yet, so two Potbelly BOGO cards were live from 6 AM to 10:53 AM.
+  {
+    const kind = d => { const t = String(d.deal || "") + " " + String(d.desc || "");
+      return /\bbogo\b|buy (?:one|1|a|an|any)\b[^.]*\bget\b/i.test(t) ? "bogo" : /kids eat free/i.test(t) ? "kids" : ""; };
+    const seen = new Set(), before = deals.length;
+    deals = deals.filter(d => { const k = kind(d); if (!k || !d.expires_on) return true; const key = canonBrand(d.brand) + "|" + k + "|" + d.expires_on; if (seen.has(key)) return false; seen.add(key); return true; });
+    if (deals.length < before) console.log(`Removed ${before - deals.length} duplicate deal(s) with the same offer and end date.`);
+  }
 
   // Exclude deals whose end date has fully passed (holiday specials, LTOs).
   // Recurring deals never expire; unparseable dates are kept (the daily AI

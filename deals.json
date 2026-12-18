@@ -20,7 +20,7 @@
       "region": "National",
       "id": "a417ba62",
       "isNew": true,
-      "endingSoon": false,
+      "endingSoon": true,
       "expires_on": "2026-12-18",
       "verified_on": "2026-12-18",
       "best": true
@@ -353,7 +353,7 @@
       "region": "Southern California only",
       "est_savings": 4,
       "isNew": true,
-      "endingSoon": false,
+      "endingSoon": true,
       "expires_on": "2026-12-18",
       "verified_on": "2026-12-18",
       "id": "66f9b6e4"
