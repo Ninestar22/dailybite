@@ -297,27 +297,6 @@
       "expires_on": "2026-12-26",
       "verified_on": "2026-12-18",
       "id": "1b2aad4f"
-    },
-    {
-      "brand": "Yido Ramen",
-      "cat": "Sushi",
-      "color": "#222222",
-      "ic": "YR",
-      "deal": "2 Sushi Rolls for $13.95 at Lunch",
-      "desc": "Weekday lunch near Tysons with miso soup or salad. Rolls are $6.95 to $9.50 each on the regular menu, soup $3.25. Order pickup online.",
-      "tags": [],
-      "value": 4,
-      "expires": "Weekdays, 11 AM to 3:30 PM",
-      "url": "https://www.yidoramen.com/1xv1mj85/yido-ramen-vienna-22182/order-online?menu=Lunch+Menu",
-      "best": false,
-      "region": "Vienna, VA",
-      "est_savings": 3,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": null,
-      "verified_on": "2026-12-18",
-      "id": "25caedfd",
-      "ends_at_local": "2026-12-18T15:30"
     }
   ]
 }
