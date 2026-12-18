@@ -1652,6 +1652,8 @@ function main() {
       // Naf Naf "$9.99 Pita Meal Deal" (2026-11-15): a January 2026 limited-time launch that is no longer on the chain's
       // order menu. Delete this line if nafnafgrill.com or its order site shows the meal deal again.
       { brand: /naf naf/i, title: /pita meal/i }, // widened 2026-12-15: came back worded "Pita Meal Deal for $9.99"
+      // 2026-12-18: an everyday value menu item ("Ongoing", $9.95 junior burrito meal), not an offer.
+      { brand: /moe/i, title: /value meal/i },
       // Pollo Campero "Classic or Spicy Chicken Sandwich for $5.99" (2026-11-13): not stated on us.campero.com, /news or the
       // order site; a fried sandwich at about $2 off. Not listed.
       { brand: /campero/i, title: /chicken sandwich for \$5\.99/i },
