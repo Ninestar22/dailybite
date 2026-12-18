@@ -938,8 +938,12 @@ export const EXTRA_EXPLAINERS = [
         "Nan Thai, Herndon: stir-fry lunch from $16, including weekends"
       ],
       [
+        "In Reston",
+        "My Home Thai Bistro: Thai lunch $14; Masti: curry bowls $15. Both weekdays"
+      ],
+      [
         "A short drive away",
-        "Thai lunches from $12.55 in Chantilly and Centreville; $13.95 hibachi lunch in Vienna; $15 teriyaki box at Tysons"
+        "Thai lunches from $12.55 in Chantilly and Centreville; $13.95 hibachi or teriyaki lunch in Vienna; $15 teriyaki box at Tysons"
       ],
       [
         "Tuesday",
@@ -951,7 +955,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Checked",
-        "December 4 to 15, 2026, on each restaurant's own site or ordering page; Harris Teeter confirmed in the Reston store"
+        "December 4 to 18, 2026, on each restaurant's own site or ordering page; Harris Teeter confirmed in the Reston store"
       ]
     ],
     "table": {
@@ -997,6 +1001,42 @@ export const EXTRA_EXPLAINERS = [
           "Chicken hibachi lunch $13.95; teriyaki lunch $11.50",
           "Lunch until 2:45 PM (checked Monday, Wednesday to Friday)",
           "$19.50 at dinner"
+        ],
+        [
+          "My Home Thai Bistro, Sunrise Valley Drive, Reston",
+          "Thai lunch specials $14: pad thai, curries, basil stir-fry",
+          "Monday to Friday, 11 AM to 3 PM",
+          "$17 at dinner"
+        ],
+        [
+          "Masti, Reston Town Center",
+          "Curry bowls $15: chicken tikka masala, butter chicken, chana masala",
+          "Monday to Friday, pickup until 2:30 PM",
+          "$21 as dinner entrees"
+        ],
+        [
+          "Chao Phra Ya, Centreville Road, Herndon",
+          "Thai lunch specials $15: pad thai, green curry, panang, basil stir-fry",
+          "Monday to Friday, 11:30 AM to 3 PM",
+          "$18 at dinner"
+        ],
+        [
+          "Thai Basil, Chantilly",
+          "Thai lunch specials $12.95: pad thai, drunken noodles, green or red curry",
+          "Monday to Friday, until 2:30 PM",
+          "$15.95 at dinner"
+        ],
+        [
+          "Sweet Ginger, Branch Road, Vienna",
+          "Teriyaki lunch $13.95 with miso soup and salad; teriyaki and sushi lunch box $14.95",
+          "Lunch, 11 AM to 3 PM",
+          "$18.95 at dinner"
+        ],
+        [
+          "Yido Ramen, Leesburg Pike, Vienna",
+          "Two sushi rolls $13.95, with miso soup or salad",
+          "Monday to Friday, 11 AM to 3:30 PM",
+          "$6.95 to $9.50 each"
         ],
         [
           "Supreme Thai Bistro, Chantilly",

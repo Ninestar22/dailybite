@@ -44,6 +44,8 @@ const MANUAL = {
   kusshi: [[38.9578, -77.3575]], kumosushi: [[38.9492, -77.3958]], nanthai: [[38.9572, -77.4005]],
   ochathaikitchen: [[38.8692, -77.4470]], supremethaibistro: [[38.8956, -77.4285]],
   kizunasushiramen: [[38.9156, -77.2270]], passionfin: [[38.8786, -77.2281]], kabobibythehelmand: [[38.9581, -77.4164]],
+  myhomethaibistro: [[38.9487, -77.3559]], masti: [[38.9579, -77.3567]], chaophraya: [[38.9499, -77.4092]],
+  thaibasil: [[38.9004, -77.4493]], sweetginger: [[38.9067, -77.2578]], yidoramen: [[38.9277, -77.2415]],
 };
 
 const get = async (url, tries = 3) => {
