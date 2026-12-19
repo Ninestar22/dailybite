@@ -1655,6 +1655,8 @@ function main() {
       { brand: /naf naf/i, title: /pita meal/i }, // widened 2026-12-15: came back worded "Pita Meal Deal for $9.99"
       // 2026-12-18: an everyday value menu item ("Ongoing", $9.95 junior burrito meal), not an offer.
       { brand: /moe/i, title: /value meal/i },
+      // 2026-12-19: noodles.com/app-termsandconditions lists this under "Welcome: For You Two", valid 14 days after sign-up. A welcome offer.
+      { brand: /noodles/i, title: /bogo 50% off regular entr/i },
       // Pollo Campero "Classic or Spicy Chicken Sandwich for $5.99" (2026-11-13): not stated on us.campero.com, /news or the
       // order site; a fried sandwich at about $2 off. Not listed.
       { brand: /campero/i, title: /chicken sandwich for \$5\.99/i },

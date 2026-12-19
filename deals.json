@@ -45,29 +45,6 @@
       "best": false
     },
     {
-      "brand": "Noodles & Company",
-      "cat": "Pasta",
-      "ic": "N&C",
-      "color": "#8dc63f",
-      "deal": "BOGO 50% Off Regular Entrees",
-      "desc": "Buy a regular entree, get a second of equal or lesser value 50% off. Free Rewards account required.",
-      "tags": [
-        "free",
-        "app"
-      ],
-      "value": 4,
-      "expires": "Through Dec 20, 2026",
-      "url": "https://www.noodles.com/app-termsandconditions",
-      "region": "National",
-      "est_savings": 5.5,
-      "id": "4febd2ea",
-      "isNew": true,
-      "endingSoon": true,
-      "expires_on": "2026-12-20",
-      "verified_on": "2026-12-19",
-      "best": true
-    },
-    {
       "brand": "Just Salad",
       "cat": "Salads",
       "color": "#f15a29",
