@@ -125,7 +125,7 @@ const canonBrand = b => { const k = String(b || "").toLowerCase().trim().replace
 // GROCERY (owner request, 2026-08-20): good-value prepared-food deals from grocery stores (sushi days,
 // deli and hot-bar meal deals, rotisserie specials) are welcome, from these major chains only. Most are
 // regional: they never badge as Top Picks unless listed in NATIONAL_GROCERY.
-const GROCERY = new Set(["publix","sprouts","kroger","fred meyer","ralphs","fry's","king soopers","smith's","qfc","harris teeter","safeway","albertsons","vons","jewel-osco","acme markets","shaw's","tom thumb","randalls","food lion","lowe's foods","wegmans","h-e-b","hy-vee","meijer","giant eagle","whole foods market","winn-dixie","shoprite","stop & shop","giant food","giant eagle","market district","walmart","weis markets","lowes foods","hannaford","dierbergs","target","aldi","raley's","lunds & byerlys","heinen's","earth fare","rouses markets","the fresh market","fresh thyme"]); // target/aldi added 2026-10-16 (owner) // weis/lowes/hannaford/dierbergs added 2026-09-22 (verified sushi days)
+const GROCERY = new Set(["publix","sprouts","kroger","fred meyer","ralphs","fry's","king soopers","smith's","qfc","harris teeter","safeway","albertsons","vons","jewel-osco","acme markets","shaw's","tom thumb","randalls","food lion","lowe's foods","wegmans","h-e-b","hy-vee","meijer","giant eagle","whole foods market","winn-dixie","shoprite","stop & shop","giant food","giant eagle","market district","walmart","weis markets","lowes foods","hannaford","dierbergs","target","aldi","raley's","lunds & byerlys","heinen's","earth fare","rouses markets","the fresh market","fresh thyme","kj's market"]); // target/aldi added 2026-10-16 (owner) // weis/lowes/hannaford/dierbergs added 2026-09-22 (verified sushi days)
 const NATIONAL_GROCERY = new Set(["walmart", "whole foods market", "target"]);
 const dealsFor = (name, deals) => deals.filter(d => {
   const b = norm(d.brand), n = norm(name);
@@ -237,6 +237,7 @@ const BRAND_DOMAIN_OVERRIDES = {
   "sa-ao thai & sushi": "saaothaisushi.com",
   "kusshi": "kusshisushi.com",
   "kumo sushi": "herndonkumosushi.com",
+  "kj's market": "kjsmarket.com",
   "urban plates": "urbanplates.com", "del taco": "deltaco.com",
   "my home thai bistro": "myhomethaibistro.com", "masti": "mastiusa.com", "yido ramen": "yidoramen.com", "sweet ginger": "sweetgingervienna.com",
   "nan thai": "nanthairestaurant.com",
@@ -1554,7 +1555,8 @@ function main() {
   // First occurrence wins; Top Picks are recomputed below so nothing is lost.
   {
     const beforeDedupe = deals.length;
-    const seen = new Set();
+    // 2026-12-19: the same price at one chain in two different "<place> only" regions is two offers, not one.
+    const seen = new Map(), only = r => /\bonly\b/i.test(r || "");
     deals = deals.filter(d => {
       const brand = canonBrand(d.brand);
       const keys = [brand + "|" + norm(d.deal)];
@@ -1564,8 +1566,8 @@ function main() {
       if (prices) keys.push(brand + "|$" + prices);
       const code = ((d.deal || "") + " " + (d.desc || "")).match(/\bcode[:\s]+(?!NEEDED\b|REQUIRED\b|NECESSARY\b|ONLY\b)([A-Z0-9]{3,14})\b/);
       if (code) keys.push(brand + "|code:" + code[1].toUpperCase());
-      if (keys.some(k => seen.has(k))) return false;
-      for (const k of keys) seen.add(k);
+      if (keys.some(k => (seen.get(k) || []).some(reg => !(only(reg) && only(d.region) && reg !== d.region)))) return false;
+      for (const k of keys) seen.set(k, [...(seen.get(k) || []), d.region || ""]);
       return true;
     });
     // Second pass: same-brand titles sharing most of their words are the same offer
@@ -1579,6 +1581,9 @@ function main() {
       for (let i = 0; i < kept.length && dupIdx === -1; i++) {
         const k = kept[i];
         if (canonBrand(k.brand) !== b) continue;
+        // 2026-12-19: one chain can run the same kind of offer in two regions (Safeway deli chicken in Virginia and in
+        // Washington). Cards whose regions are both "<place> only" and differ are separate offers.
+        if (/\bonly\b/i.test(k.region || "") && /\bonly\b/i.test(d.region || "") && k.region !== d.region) continue;
         const kw = words(k.deal);
         let inter = 0; for (const x of w) if (kw.has(x)) inter++;
         const union = new Set([...w, ...kw]).size;
