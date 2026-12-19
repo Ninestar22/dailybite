@@ -362,6 +362,50 @@
       "expires_on": null,
       "verified_on": "2026-12-19",
       "id": "dc1705e8"
+    },
+    {
+      "brand": "Jason's Deli",
+      "cat": "Sandwiches",
+      "color": "#00703c",
+      "ic": "JD",
+      "deal": "Free Kids Meal with an Adult Entree",
+      "desc": "Today only for Deli Dollars members (free account). Buy an adult entree and a kids meal is free. The offer is loaded into your account.",
+      "tags": [
+        "app"
+      ],
+      "value": 6,
+      "expires": "December 19, 2026 only",
+      "url": "https://www.facebook.com/JasonsDeli/",
+      "best": true,
+      "region": "27 states (South & Central)",
+      "est_savings": 6,
+      "isNew": true,
+      "endingSoon": true,
+      "expires_on": "2026-12-19",
+      "verified_on": "2026-12-19",
+      "id": "ab9d38bf"
+    },
+    {
+      "brand": "District Taco",
+      "cat": "Mexican",
+      "color": "#f5a800",
+      "ic": "DT",
+      "deal": "$2 Off Any Entree",
+      "desc": "Today only for District Taco Rewards members (free account). Order in the District Taco app to get $2 off any entree.",
+      "tags": [
+        "app"
+      ],
+      "value": 2,
+      "expires": "December 19, 2026 only",
+      "url": "https://www.facebook.com/districttaco/",
+      "best": false,
+      "region": "DC, MD, VA, PA, NJ, NY & FL",
+      "est_savings": 2,
+      "isNew": true,
+      "endingSoon": true,
+      "expires_on": "2026-12-19",
+      "verified_on": "2026-12-19",
+      "id": "4570d2ac"
     }
   ]
 }
