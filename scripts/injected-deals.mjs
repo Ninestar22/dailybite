@@ -247,11 +247,11 @@ export const EVERGREEN = [
     //   (one store) lists CHEF SPOTLIGHT Aleppo Chili Glazed Salmon $17.65 and Chopped Turkey Salad $14.70; other salmon plates $22.50, other
     //   salads $17 to $19.50. "usually 25% to 30% off ... dine-in or takeout only". The Spotlight changes every two weeks: re-read on Dec 30.
     // Del Taco: deltaco.com/specials.html "Taco Nights ... Every Thursday 3 Grilled Chicken Tacos $3.59", "Price, participation and hours may vary."
-    //   The regular taco price was not read on Del Taco's own menu (a third-party menu says about $2.49 each).
+    //   Regular price read 2026-12-20 on order.deltaco.com (store 1000, California): Grilled Chicken Taco $2.29.
     // Capriotti's: web.capriottis.com/deals "KIDS EAT FREE Rewards Members get a FREE Grilled Cheese for the kids with the purchase of each adult
     //   entree, every day! Redeem your reward in-shop or online."
     { from: "2026-12-19", until: "2026-12-29", alongside: true, deal: {"brand":"Urban Plates","cat":"Salads","color":"#2f5d3a","ic":"UP","deal":"$14.70 Turkey Salad or $17.65 Salmon","desc":"Chef Spotlight through Dec 29: chopped turkey salad and Aleppo salmon plate. Other salmon plates are $22.50. Takeout or dine-in. Prices vary by store.","tags":[],"value":5,"expires":"Through Dec 29, 2026","url":"https://urbanplates.com/chef-spotlight/","best":false,"region":"California only","est_savings":5} },
-    { until: "2027-02-28", dow: 4, alongside: true, deal: {"brand":"Del Taco","cat":"Mexican","color":"#00833e","ic":"DL","deal":"3 Grilled Chicken Tacos for $3.59","desc":"Taco Night, every Thursday: three grilled chicken tacos from $3.59. Hours, price and participation vary by store.","tags":[],"value":4,"expires":"Thursdays only","url":"https://deltaco.com/specials.html","best":false,"region":"West & Southwest","est_savings":3} },
+    { until: "2027-02-28", dow: 4, alongside: true, deal: {"brand":"Del Taco","cat":"Mexican","color":"#00833e","ic":"DL","deal":"3 Grilled Chicken Tacos for $3.59","desc":"Taco Night, every Thursday: three grilled chicken tacos from $3.59, usually $2.29 each. Price and participation vary by store.","tags":[],"value":4,"expires":"Thursdays only","url":"https://deltaco.com/specials.html","best":false,"region":"West & Southwest","est_savings":3} },
     { until: "2027-02-28", alongside: true, deal: {"brand":"Capriotti's","cat":"Sandwiches","color":"#a3202d","ic":"CP","deal":"Kids Eat Free","desc":"Rewards members (free account) get a free kids grilled cheese with each adult entree, every day. Redeem in the shop or online.","tags":["app"],"value":5,"expires":"Ongoing","url":"https://web.capriottis.com/deals","best":false,"region":"33 states (NV, AZ, CA, Mid-Atlantic & Midwest)","est_savings":5} },
     // Added 2026-12-19, read on each chain's official Facebook page that morning (not on their websites):
     // Jason's Deli, post of Dec 19 10:00 AM: "Receive a FREE Kids Meal with the purchase of an Adult Entree today only (12/19) & only for
@@ -585,6 +585,13 @@ export const EVERGREEN = [
     // code 806; CO/OR/UT/WA show a Tuesday-only $10.99. No end date: re-check the page monthly.
     // Retired 2026-11-23/24: Corner Bakery "Pick Two Plus a Side for $8.99" (code 1551). A bakery-cafe like Panera, which the owner
     // does not count as healthy, and the saving is about $3, under the value bar.
+    // Restored 2026-12-20: both reasons have lapsed (the owner asked for Panera back on 2026-11-28 and lowered the value bar to
+    // about $2 on 2026-12-04). cornerbakerycafe.com/offers still shows "Choose Two for $8.99 ... Any Choose Two Combo all day. Use Code
+    // 1551 at online checkout or mention in-store to redeem. Offer not valid on third-party delivery sites. Valid at selected location
+    // only." The regular Choose Two is $13.79 on order.cornerbakerycafe.com (Fair Oaks, VA; To-Go offered). A research pass counted
+    // the all-day $8.99 offer at 35 cafes (IL, TX, DC, MD, VA, GA, PA, TN and three in CA); other cafes show $9.99 (code 806), a
+    // Tuesday-only $10.99, an after-4-PM version, or no offer. The code was not tested at checkout. Re-read the page monthly.
+    { until: "2027-01-31", alongside: true, deal: {"brand":"Corner Bakery Cafe","cat":"Sandwiches","color":"#6b3e26","ic":"CB","deal":"Choose Two Plus a Side for $8.99","desc":"Any two of a half sandwich, half salad, half pasta or soup, plus a side. Enter code 1551 online or say it in the cafe. Usually about $13.79.","tags":["code"],"value":5,"expires":"Limited time","url":"https://cornerbakerycafe.com/offers/","best":false,"region":"IL, TX, DC, MD, VA, GA, PA & TN","est_savings":5} },
     // Moe's Birria Dipper, read from moes.com homepage on 2026-11-09: "Moe Rewards members can try a Grilled Burrito Dipper
     // with Birria on us with any purchase thru Nov. 22nd." Fine print (moes.com/media/birria): "From 11/4 - 11/22/2026 select
     // Moe Rewards members can get one (1) Grilled Burrito Dipper (1 ct.) on us with any purchase ... single use ... participating

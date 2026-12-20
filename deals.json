@@ -557,6 +557,28 @@
       "expires_on": "2026-12-25",
       "verified_on": "2026-12-20",
       "id": "f5a094ac"
+    },
+    {
+      "brand": "Corner Bakery Cafe",
+      "cat": "Sandwiches",
+      "color": "#6b3e26",
+      "ic": "CB",
+      "deal": "Choose Two Plus a Side for $8.99",
+      "desc": "Any two of a half sandwich, half salad, half pasta or soup, plus a side. Enter code 1551 online or say it in the cafe. Usually about $13.79.",
+      "tags": [
+        "code"
+      ],
+      "value": 5,
+      "expires": "Limited time",
+      "url": "https://cornerbakerycafe.com/offers/",
+      "best": false,
+      "region": "IL, TX, DC, MD, VA, GA, PA & TN",
+      "est_savings": 5,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-20",
+      "id": "29044945"
     }
   ]
 }
