@@ -86,7 +86,7 @@
       "verified_on": "2026-12-20",
       "id": "98359781",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "brand": "Jewel-Osco",
@@ -531,7 +531,7 @@
       "region": "32 states (mall food courts)",
       "est_savings": 3,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-20",
       "verified_on": "2026-12-20",
       "id": "9eb824f1"
