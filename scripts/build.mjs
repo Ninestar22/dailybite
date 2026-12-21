@@ -14,9 +14,10 @@ import { EVERGREEN as INJECTED_DEALS } from "./injected-deals.mjs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
-// Hides a card once its hours have ended (owner, 2026-12-10: lunch deals must not show after lunch). Cards carry
-// data-ends (see ends_at_local below); this runs on every page that shows cards. The homepage does the same in index.html.
-const ENDS_SCRIPT = String.raw`<script>(function(){function p(x){return String(x).padStart(2,'0')}function run(){var n=new Date(),now=n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())+'T'+p(n.getHours())+':'+p(n.getMinutes());document.querySelectorAll('.offer[data-ends]').forEach(function(o){if(now<o.getAttribute('data-ends'))return;var c=o.closest('.card');o.remove();if(c&&!c.querySelector('.offer')){var g=c.parentElement;c.remove();if(g&&g.classList.contains('grid')&&!g.children.length){var h=g.previousElementSibling;if(h&&(h.tagName==='H2'||h.tagName==='H3'))h.remove();g.remove();}}});}run();setInterval(run,60000);})();</script>`;
+// Shows a timed card only during its hours (owner, 2026-12-10: lunch deals must not show after lunch; 2026-12-21: nor before
+// lunch starts, "it is breakfast time and there is a bunch of lunch deals"). Cards carry data-starts and data-ends (see
+// starts_at_local and ends_at_local below); this runs on every page that shows cards. The homepage does the same in index.html.
+const ENDS_SCRIPT = String.raw`<script>(function(){function p(x){return String(x).padStart(2,'0')}function mark(el,wait){el.style.display=wait?'none':'';if(wait)el.setAttribute('data-wait','1');else el.removeAttribute('data-wait');}function run(){var n=new Date(),now=n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate())+'T'+p(n.getHours())+':'+p(n.getMinutes());document.querySelectorAll('.offer[data-ends],.offer[data-starts]').forEach(function(o){var e=o.getAttribute('data-ends'),s=o.getAttribute('data-starts');if(e&&now>=e){var c=o.closest('.card');o.remove();if(c&&!c.querySelector('.offer')){var g=c.parentElement;c.remove();if(g&&g.classList.contains('grid')&&!g.children.length){var h=g.previousElementSibling;if(h&&(h.tagName==='H2'||h.tagName==='H3'))h.remove();g.remove();}}return;}if(s)mark(o,now<s);});document.querySelectorAll('.card').forEach(function(c){if(c.querySelector('.offer[data-starts]'))mark(c,!c.querySelector('.offer:not([data-wait])'));});document.querySelectorAll('.grid').forEach(function(g){if(!g.querySelector('.offer[data-starts]'))return;var w=!g.querySelector('.card:not([data-wait])'),h=g.previousElementSibling;mark(g,w);if(h&&(h.tagName==='H2'||h.tagName==='H3'))mark(h,w);});}run();setInterval(run,60000);})();</script>`;
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://dailybitedeals.com";
@@ -316,7 +317,7 @@ function shortExpires(x){
 function offerHTML(d) {
   const tags = (d.tags || []).map(t =>
     `<span class="pill ${t === "free" ? "free" : "app"}">${t === "free" ? "FREE" : "APP ONLY"}</span>`).join("");
-  return `<div class="offer"${d.ends_at_local ? ` data-ends="${esc(d.ends_at_local)}"` : ""}>
+  return `<div class="offer"${d.starts_at_local ? ` data-starts="${esc(d.starts_at_local)}"` : ""}${d.ends_at_local ? ` data-ends="${esc(d.ends_at_local)}"` : ""}>
     <h3 class="deal">${esc(d.deal)}</h3>
     <div class="desc">${esc(d.desc)}</div>
     <div class="metarow">${d.region && d.region !== "National" ? `<span class="pill region">${esc(d.region.toUpperCase())}</span>` : ""}${codeChip(d)}${tags}${d.via ? `<span class="pill via">VIA ${esc(String(d.via).toUpperCase())}</span>` : ""}${d.fulfillment ? `<span class="pill ful">${esc(String(d.fulfillment).toUpperCase())}</span>` : ""}${Number.isFinite(d.est_savings) && d.est_savings > 0 ? `<span class="pill save" title="Estimated savings vs regular price">SAVE ~$${d.est_savings % 1 ? d.est_savings.toFixed(2) : d.est_savings}</span>` : ""}</div>
@@ -2081,6 +2082,7 @@ function main() {
   for (const d of deals) { d.deal = tidyTitle(d.deal); d.desc = tidyDesc(d.desc); }
   const assigned = assignDealIds(deals);
   for (const d of deals) applyAffiliate(d); // platform links become tracking links once a template exists (affiliates.json)
+  let feedDeals = deals;
   // LUNCH-HOUR DEALS (owner, 2026-12-10: "remove the deals that are only applicable during lunch hours after lunch time
   // ends. I like the deals, but it shouldn't show up passed lunch hours"). A card whose "expires" text ends with a clock
   // time ("Weekdays, 11 AM to 3 PM", "Weekdays until 3 PM") gets ends_at_local = today's date plus that time, as the
@@ -2089,19 +2091,38 @@ function main() {
   // what the iOS app reads: Eastern time for the local Virginia, Maryland and DC cards, Pacific time for every other
   // region so that a western store's lunch is never cut short. The next morning's build injects the cards again.
   {
-    const endClock = d => { const m = /\b(?:to|until|till|through)\s+(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*$/i.exec(String(d.expires || "")); if (!m) return null; let h = +m[1] % 12; if (/pm/i.test(m[3])) h += 12; return String(h).padStart(2, "0") + ":" + (m[2] || "00"); };
+    const clock = (hh, mm, ap) => { let h = +hh % 12; if (/pm/i.test(ap)) h += 12; return String(h).padStart(2, "0") + ":" + (mm || "00"); };
+    const endClock = d => { const m = /\b(?:to|until|till|through)\s+(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*$/i.exec(String(d.expires || "")); return m ? clock(m[1], m[2], m[3]) : null; };
+    // STARTING TIME (owner, 2026-12-21: "I need the deals on the lunch deals on the site to only show up on the lunch hours that
+    // it applies too. For example, it is breakfast time and there is a bunch of lunch deals right now"). "11:30 AM to 3 PM" and
+    // "after 4 PM" at the end of "expires" give starts_at_local. A lunch card with a closing time and no opening time is
+    // assumed to start at 11 AM and the build warns, so write the real opening time into "expires".
+    const startClock = d => { const s = String(d.expires || ""); const m = /\b(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s+to\s+\d{1,2}(?::\d{2})?\s*(?:AM|PM)\s*$/i.exec(s) || /\bafter\s+(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*$/i.exec(s); return m ? clock(m[1], m[2], m[3]) : null; };
     const stampIn = tz => nowDate.toLocaleDateString("en-CA", { timeZone: tz }) + "T" + nowDate.toLocaleTimeString("en-GB", { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
     const EASTERN_ONLY = /^(?:[^,]*, )?(?:VA|MD|DC)$|Northern Virginia/;
-    for (const d of deals) { delete d.ends_at_local; const c = endClock(d); if (c) d.ends_at_local = iso + "T" + c; }
+    for (const d of deals) {
+      delete d.ends_at_local; delete d.starts_at_local;
+      const c = endClock(d); if (c) d.ends_at_local = iso + "T" + c;
+      let s = startClock(d);
+      if (!s && c && /\blunch\b/i.test(String(d.deal || "") + " " + String(d.expires || ""))) { s = "11:00"; console.log("WARNING: lunch card with no opening time in its expires text, 11 AM assumed: " + d.brand + ": " + d.deal + " (" + d.expires + ")"); }
+      if (s && (!c || s < c)) d.starts_at_local = iso + "T" + s;
+    }
     for (const d of deals) if (!d.ends_at_local && /\blunch\b/i.test(String(d.deal || ""))) console.log("WARNING: lunch card with no closing time at the end of its expires text, so it will not be hidden after lunch: " + d.brand + ": " + d.deal);
     const beforeEnded = deals.length;
     deals = deals.filter(d => !d.ends_at_local || stampIn(EASTERN_ONLY.test(String(d.region || "")) ? "America/New_York" : "America/Los_Angeles") < d.ends_at_local);
     if (deals.length < beforeEnded) console.log("Dropped " + (beforeEnded - deals.length) + " deal(s) whose hours have ended for today.");
+    // The iOS app reads deals.json and does not know starts_at_local, so a card whose hours start in the morning is left
+    // out of the feed until an Eastern-time build runs after its start (the 12:05 PM pass adds the lunch cards). The
+    // website keeps the card in its own list and shows it at the minute its hours start. A card that starts in the
+    // afternoon ("after 4 PM") stays in the feed all day, because no pass runs late enough to add it.
+    const nowET = stampIn("America/New_York");
+    feedDeals = deals.filter(d => !(d.starts_at_local && d.starts_at_local.slice(11) <= "12:00" && nowET < d.starts_at_local));
+    if (feedDeals.length < deals.length) console.log("Held " + (deals.length - feedDeals.length) + " deal(s) out of deals.json until their hours start (the website shows them on time).");
   }
-  const feedOut = { ...data, deals };
+  const feedOut = { ...data, deals: feedDeals };
   delete feedOut.everyday; // field from the removed 2026-10-03 homepage section; keep the feed as it was
   writeFileSync(join(root, "deals.json"), JSON.stringify(feedOut, null, 2) + "\n");
-  console.log(`Wrote deals.json: ${deals.length} deals, ${assigned} id(s) assigned (rest already had one).`);
+  console.log(`Wrote deals.json: ${feedDeals.length} deals, ${assigned} id(s) assigned (rest already had one).`);
 
   const htmlPath = join(root, "index.html");
   const html = readFileSync(htmlPath, "utf8");
