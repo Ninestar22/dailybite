@@ -457,7 +457,7 @@
       "region": "32 states (mall food courts)",
       "est_savings": 4,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-22",
       "verified_on": "2026-12-22",
       "id": "ca454d2b"
@@ -907,7 +907,7 @@
       "region": "DC, MD, VA, PA, NJ, NY & FL",
       "est_savings": 12,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-22",
       "verified_on": "2026-12-22",
       "id": "4b68e68d"
@@ -1043,6 +1043,46 @@
       "id": "25caedfd",
       "ends_at_local": "2026-12-22T15:30",
       "starts_at_local": "2026-12-22T11:00"
+    },
+    {
+      "brand": "Smoothie King",
+      "cat": "Smoothies",
+      "color": "#c8102e",
+      "ic": "SK",
+      "deal": "$9.99 Chicken Flatbread and Smoothie",
+      "desc": "A chicken flatbread plus any 20 oz Fruit Classic smoothie, about $12.50 bought separately. Under Bundle Deals when you order. Price varies by store.",
+      "tags": [],
+      "value": 4,
+      "expires": "Limited time",
+      "url": "https://www.smoothieking.com/landing-pages/chicken-flatbread-smoothie-bundle/",
+      "best": true,
+      "region": "National",
+      "est_savings": 2.5,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-22",
+      "id": "f3d4d96a"
+    },
+    {
+      "brand": "California Fish Grill",
+      "cat": "Seafood",
+      "color": "#0077b6",
+      "ic": "CF",
+      "deal": "$3 Grilled Fish or Chicken Tacos",
+      "desc": "Every Tuesday: Cajun swai or grilled chicken tacos from $3 each, so three for $9. The two-taco combo is about $2.25 less than on other days.",
+      "tags": [],
+      "value": 4,
+      "expires": "Tuesdays only",
+      "url": "https://www.cafishgrill.com/pages/taco-tuesday",
+      "best": false,
+      "region": "CA, NV, AZ, VA & MD",
+      "est_savings": 2.25,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-22",
+      "id": "b9e200b9"
     }
   ]
 }

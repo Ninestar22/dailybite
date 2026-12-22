@@ -278,6 +278,34 @@ export const EVERGREEN = [
     //   drums, in the deli, 6.99 ea member price". safeway.com with the 1234 S Beretania St store selected lists the 8-piece roasted
     //   chicken at $12.99 (read 2026-12-20).
     { from: "2026-12-20", until: "2026-12-25", alongside: true, deal: {"tags":["app"],"best":false,"cat":"Deli","brand":"Safeway","color":"#e31837","ic":"SF","deal":"$6.99 8-Piece Roasted Chicken","desc":"Four thighs and four drumsticks from the deli, through Dec. 25, with a free Safeway for U account. Usually $12.99. Ask for roasted, not fried.","value":6,"expires":"Through Dec 25, 2026","url":"https://www.safeway.com/weeklyad","region":"Hawaii only","est_savings":6} },
+    // Added 2026-12-22 (owner: "I want there to be more value deals on the website. I'm talking meals under $10, that get someone
+    // excited if they're saving money usually. I want the meals to be healthy too.").
+    // Smoothie King, smoothieking.com/landing-pages/chicken-flatbread-smoothie-bundle/: "NEW Chicken Flatbread & Smoothie Bundle. Pick
+    //   any protein-packed Chicken Flatbread & a 20oz Fruit Classic Smoothie starting at $9.99* ... Prices vary by location ... Valid
+    //   only at participating locations, while supplies last." Its ordering site (3903 Lemmon Ave, Dallas) lists the bundle under
+    //   "Bundle Deals" ("save for a limited time"; smoothie $5.35 + flatbread $4.64) against $5.99 for the flatbread alone and $6.49
+    //   for a 20 oz Angel Food (the smoothie price was read by a research pass, not by me). No end date: re-read monthly.
+    { until: "2027-01-31", alongside: true, deal: {"brand":"Smoothie King","cat":"Smoothies","color":"#c8102e","ic":"SK","deal":"$9.99 Chicken Flatbread and Smoothie","desc":"A chicken flatbread plus any 20 oz Fruit Classic smoothie, about $12.50 bought separately. Under Bundle Deals when you order. Price varies by store.","tags":[],"value":4,"expires":"Limited time","url":"https://www.smoothieking.com/landing-pages/chicken-flatbread-smoothie-bundle/","best":false,"region":"National","est_savings":2.5} },
+    // California Fish Grill, cafishgrill.com/pages/taco-tuesday: "Taco Tuesday is at every California Fish Grill. Every Tuesday, all of
+    //   our locations in California, Nevada, Arizona, Virginia, and Maryland ... Dine in, take out, delivery or order online." Prices
+    //   appear only on a Tuesday: order.cafishgrill.com/menu/?restaurantId=577 (Fairfax, VA) on Tue 2026-12-22 showed "TACO TUESDAY
+    //   TACOS": Cajun swai taco $3.00, grilled chicken taco $3.00, Cajun shrimp $3.99, Cajun salmon $5.00, and the Cajun swai taco
+    //   combo at $11.75 against $13.99 under Most Popular. Irvine, CA: $3.25 tacos, combo $11.75 against $14.49. The single-taco price
+    //   on other days was not read (read it on a non-Tuesday). The battered fish taco is fried and is not named on the card.
+    { until: "2027-02-28", dow: 2, deal: {"brand":"California Fish Grill","cat":"Seafood","color":"#0077b6","ic":"CF","deal":"$3 Grilled Fish or Chicken Tacos","desc":"Every Tuesday: Cajun swai or grilled chicken tacos from $3 each, so three for $9. The two-taco combo is about $2.25 less than on other days.","tags":[],"value":4,"expires":"Tuesdays only","url":"https://www.cafishgrill.com/pages/taco-tuesday","best":false,"region":"CA, NV, AZ, VA & MD","est_savings":2.25} },
+    // Hy-Vee HyChi (its Chinese kitchen), added 2026-12-22. hy-vee.com/corporate/news-events/promotions/12-deals-of-christmas-2026/:
+    //   "Day 11, Wednesday, Dec. 23 only: HyChi 2-Entree Meal: two entrees, rice, appetizer and fortune cookie, $6.99".
+    //   hy-vee.com/corporate/news-events/promotions/2027-hychi-daily-deals/ (flyer image): "FRIDAY RICE BOWL $4.99 ... Valid on
+    //   in-store and online orders during kitchen hours through Jan. 3, 2027." Regular prices on hy-vee.order.online (Bloomington, IL):
+    //   Hy-Chi 2 Entree Meal $10.99, Hy-Chi Rice Bowl $7.99. Not listed: Tuesday 1-entree meal $7.99 and Thursday 2 entrees with 2
+    //   appetizers $9.99 (both come with fried appetizers; my call). The Friday card starts after Dec 25, when stores are closed.
+    //   Re-read the flyer page on Jan 4: its file name says Q1, so the deals may be extended.
+    { from: "2026-12-23", until: "2026-12-23", alongside: true, deal: {"brand":"Hy-Vee","cat":"Asian","color":"#e31837","ic":"HV","deal":"$6.99 Two-Entree Chinese Meal","desc":"Wednesday, Dec. 23 only: two HyChi entrees, rice and an appetizer, usually $10.99. In store or online with a free Hy-Vee PERKS card.","tags":[],"value":4,"expires":"Dec. 23 only","url":"https://www.hy-vee.com/corporate/news-events/promotions/12-deals-of-christmas-2026/","best":false,"region":"Midwest","est_savings":4} },
+    { from: "2026-12-26", until: "2027-01-03", dow: 5, alongside: true, deal: {"brand":"Hy-Vee","cat":"Asian","color":"#e31837","ic":"HV","deal":"$4.99 HyChi Rice Bowl","desc":"The Friday Daily Deal: a stir-fry entree over rice for $4.99, usually about $7.99. In store or online during kitchen hours.","tags":[],"value":4,"expires":"Fridays only","url":"https://www.hy-vee.com/corporate/news-events/promotions/2027-hychi-daily-deals/","best":false,"region":"Midwest","est_savings":3} },
+    // Lunds & Byerlys, lundsandbyerlys.com/daily-deal-lb-shakeable-salads (read 2026-12-22): "$3 OFF THURSDAYS!" and the daily-deals
+    //   page lists "THURSDAY: L&B Shakeable Salads". Burrata Veggie, Farmers Market, Greek Chicken and Grilled Chicken Caesar are
+    //   $11.99; Chef, Chicken Pad Thai and Pear Gorgonzola are $14.99.
+    { until: "2027-02-28", dow: 4, alongside: true, deal: {"brand":"Lunds & Byerlys","cat":"Salads","color":"#00573d","ic":"LB","deal":"$3 Off Deli Salads, From $8.99","desc":"Shakeable Salads such as Greek chicken or grilled chicken Caesar drop from $11.99 to $8.99, in store or online.","tags":[],"value":4,"expires":"Thursdays only","url":"https://www.lundsandbyerlys.com/daily-deals","best":false,"region":"Minnesota (Twin Cities)","est_savings":3} },
     // Added 2026-12-18. Six local lunch specials, each read in a browser on the restaurant's own ordering page that day:
     // My Home Thai Bistro (11830 Sunrise Valley Dr, Reston): LUNCH "Weekdays 11 AM - 3 PM", SP1-SP15 $14.00; dinner pad thai, green curry, ka-pow $17.00.
     // Masti (1825 Discovery St, Reston; "Pickup Only"): Lunch Specials bowls $15.00; all-day tikka masala, butter chicken, korma $21.00. The tab is there
