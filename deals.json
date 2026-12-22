@@ -63,7 +63,7 @@
       "verified_on": "2026-12-21",
       "best": false,
       "isNew": false,
-      "endingSoon": false
+      "endingSoon": true
     },
     {
       "brand": "Just Salad",
@@ -107,7 +107,7 @@
       "verified_on": "2026-12-21",
       "id": "cbf05fbb",
       "isNew": false,
-      "endingSoon": false
+      "endingSoon": true
     },
     {
       "brand": "Fresh Thyme",
@@ -251,7 +251,7 @@
       "verified_on": "2026-12-21",
       "id": "3f9e419c",
       "isNew": false,
-      "endingSoon": false
+      "endingSoon": true
     },
     {
       "tags": [
@@ -276,26 +276,6 @@
       "endingSoon": false
     },
     {
-      "brand": "Hy-Vee",
-      "cat": "Deli",
-      "color": "#e31837",
-      "ic": "HV",
-      "deal": "$4.99 Rotisserie Chicken",
-      "desc": "Monday, Dec. 21 only with a free Hy-Vee PERKS card, in store or online. Usually $5.99 or more; the price varies by store.",
-      "tags": [],
-      "value": 3,
-      "expires": "Dec. 21 only",
-      "url": "https://www.hy-vee.com/corporate/news-events/promotions/12-deals-of-christmas-2026/",
-      "best": false,
-      "region": "Midwest",
-      "est_savings": 1,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-21",
-      "verified_on": "2026-12-21",
-      "id": "0acff550"
-    },
-    {
       "brand": "Inca Social",
       "cat": "Peruvian",
       "color": "#b5121b",
@@ -316,50 +296,6 @@
       "expires_on": null,
       "verified_on": "2026-12-21",
       "id": "c7ba98f2"
-    },
-    {
-      "tags": [
-        "app"
-      ],
-      "best": false,
-      "cat": "Deli",
-      "brand": "Safeway",
-      "color": "#e31837",
-      "ic": "SF",
-      "deal": "$5.99 Roasted Chicken, Monday Only",
-      "desc": "Monday, Dec. 21 only: 8 pieces, drumsticks and thighs, hot or cold, with a free Safeway for U account. Usually $10.99. Ask for roasted.",
-      "value": 5,
-      "expires": "Monday, Dec 21 only",
-      "url": "https://www.safeway.com/weeklyad",
-      "region": "Northern California only",
-      "est_savings": 5,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-21",
-      "verified_on": "2026-12-21",
-      "id": "03bfacd3"
-    },
-    {
-      "tags": [
-        "app"
-      ],
-      "best": false,
-      "cat": "Deli",
-      "brand": "Vons",
-      "color": "#d71920",
-      "ic": "V",
-      "deal": "$5.99 8-Piece Baked Chicken, Monday Only",
-      "desc": "Monday, Dec. 21 only at Vons and Albertsons: 8 mixed pieces, baked or mango habanero, with a free for U account. Usually $10.99.",
-      "value": 5,
-      "expires": "Monday, Dec 21 only",
-      "url": "https://www.vons.com/weeklyad",
-      "region": "Southern California only",
-      "est_savings": 5,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-21",
-      "verified_on": "2026-12-21",
-      "id": "2ac22a08"
     },
     {
       "brand": "Capriotti's",
