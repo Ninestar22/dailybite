@@ -827,6 +827,46 @@
       "expires_on": "2026-12-23",
       "verified_on": "2026-12-23",
       "id": "8e469d43"
+    },
+    {
+      "brand": "Hannaford",
+      "cat": "Sandwiches",
+      "color": "#7a1f1f",
+      "ic": "H",
+      "deal": "2 Deli Sandwiches or Salads for $10",
+      "desc": "The made-in-store fig and brie sandwich or salad, usually $6.99 each, so $3.98 off two. In the deli case, no coupon needed.",
+      "tags": [],
+      "value": 4,
+      "expires": "Through Dec. 26",
+      "url": "https://www.hannaford.com/flyer",
+      "best": false,
+      "region": "ME, NH, VT, MA & NY",
+      "est_savings": 3.98,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": "2026-12-26",
+      "verified_on": "2026-12-23",
+      "id": "a01f1d42"
+    },
+    {
+      "brand": "Publix",
+      "cat": "Sandwiches",
+      "color": "#3d8a3a",
+      "ic": "PX",
+      "deal": "$8.99 Whole Turkey Cranberry Sub",
+      "desc": "Last day: a whole Boar's Head turkey sub with cranberry relish, usually $10.99. Enough for two meals. At the deli or order ahead.",
+      "tags": [],
+      "value": 3,
+      "expires": "Dec. 23 only",
+      "url": "https://www.publix.com/savings/weekly-ad/deli",
+      "best": false,
+      "region": "Florida only",
+      "est_savings": 2,
+      "isNew": true,
+      "endingSoon": true,
+      "expires_on": "2026-12-23",
+      "verified_on": "2026-12-23",
+      "id": "89aba030"
     }
   ]
 }

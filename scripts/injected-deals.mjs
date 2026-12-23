@@ -306,6 +306,18 @@ export const EVERGREEN = [
     //   page lists "THURSDAY: L&B Shakeable Salads". Burrata Veggie, Farmers Market, Greek Chicken and Grilled Chicken Caesar are
     //   $11.99; Chef, Chicken Pad Thai and Pear Gorgonzola are $14.99.
     { until: "2027-02-28", dow: 4, alongside: true, deal: {"brand":"Lunds & Byerlys","cat":"Salads","color":"#00573d","ic":"LB","deal":"$3 Off Deli Salads, From $8.99","desc":"Shakeable Salads such as Greek chicken or grilled chicken Caesar drop from $11.99 to $8.99, in store or online.","tags":[],"value":4,"expires":"Thursdays only","url":"https://www.lundsandbyerlys.com/daily-deals","best":false,"region":"Minnesota (Twin Cities)","est_savings":3} },
+    // Added 2026-12-23 (owner: more meal deals under $10, sales only). Hannaford's own circular, Dec 20 to 26, read in the
+    // official circular feed for Maine, New Hampshire, Massachusetts and New York ZIP codes: "Hannaford Dalmatia Fig and
+    // Brie Sandwich or Salad, 9.6 oz, 2/$10, SAVE $3.98 ON 2, Made In-Store Limited Time Only!", so $6.99 each usually.
+    { from: "2026-12-23", until: "2026-12-26", alongside: true, deal: {"brand":"Hannaford","cat":"Sandwiches","color":"#7a1f1f","ic":"H","deal":"2 Deli Sandwiches or Salads for $10","desc":"The made-in-store fig and brie sandwich or salad, usually $6.99 each, so $3.98 off two. In the deli case, no coupon needed.","tags":[],"value":4,"expires":"Through Dec. 26","url":"https://www.hannaford.com/flyer","best":false,"region":"ME, NH, VT, MA & NY","est_savings":3.98} },
+    // Hy-Vee's circular for Dec 14 to 25 (official circular feed, eight Midwest ZIP codes): "HyChi 2 entree meal, 2 entrees,
+    // rice, appetizer & fortune cookie, $7.99". Regular price $10.99 read 2026-12-22 on the Bloomington IL store's ordering
+    // page. Dec 23 has its own $6.99 card above; stores are closed on Dec 25, so this card is for Dec 24 only.
+    { from: "2026-12-24", until: "2026-12-24", alongside: true, deal: {"brand":"Hy-Vee","cat":"Asian","color":"#e31837","ic":"HV","deal":"$7.99 Two-Entree Chinese Meal","desc":"Two HyChi entrees with rice and an appetizer, usually $10.99. This week's ad price at the Chinese counter. Stores close early on Dec. 24.","tags":[],"value":3,"expires":"Dec. 24 only","url":"https://www.hy-vee.com/deals/ads","best":false,"region":"Midwest","est_savings":3} },
+    // Publix's Florida circular for Dec 17 to 23 (official circular feed, Jacksonville, Orlando, Tampa and Miami ZIP codes):
+    // "Publix Turkey Cranberry Holiday Whole Sub ... $8.99, SAVE UP TO $2.00". Not in the feed for ZIP codes outside Florida.
+    // The sub of the week was retired 2026-11-20 under the old $4 bar; the owner lowered the bar to about $2 on 2026-12-06.
+    { from: "2026-12-23", until: "2026-12-23", alongside: true, deal: {"brand":"Publix","cat":"Sandwiches","color":"#3d8a3a","ic":"PX","deal":"$8.99 Whole Turkey Cranberry Sub","desc":"Last day: a whole Boar's Head turkey sub with cranberry relish, usually $10.99. Enough for two meals. At the deli or order ahead.","tags":[],"value":3,"expires":"Dec. 23 only","url":"https://www.publix.com/savings/weekly-ad/deli","best":false,"region":"Florida only","est_savings":2} },
     // Added 2026-12-18. Six local lunch specials, each read in a browser on the restaurant's own ordering page that day:
     // My Home Thai Bistro (11830 Sunrise Valley Dr, Reston): LUNCH "Weekdays 11 AM - 3 PM", SP1-SP15 $14.00; dinner pad thai, green curry, ka-pow $17.00.
     // Masti (1825 Discovery St, Reston; "Pickup Only"): Lunch Specials bowls $15.00; all-day tikka masala, butter chicken, korma $21.00. The tab is there
