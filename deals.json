@@ -867,6 +867,28 @@
       "expires_on": "2026-12-23",
       "verified_on": "2026-12-23",
       "id": "89aba030"
+    },
+    {
+      "brand": "Rush Bowls",
+      "cat": "Bowls",
+      "color": "#f58220",
+      "ic": "RB",
+      "deal": "Buy One Bowl or Smoothie, Get One Free",
+      "desc": "Wednesdays in December, online orders only, with code TWICEASREAL. Two acai bowls for about $12.79, so $6.40 each. Pickup is fine.",
+      "tags": [
+        "code"
+      ],
+      "value": 6,
+      "expires": "Wednesdays in December",
+      "url": "https://rushbowls.com/locations",
+      "best": false,
+      "region": "24 states (CO, TX, CA, AZ, IL, VA & more)",
+      "est_savings": 12,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-23",
+      "id": "1cbad125"
     }
   ]
 }

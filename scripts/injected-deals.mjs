@@ -318,6 +318,16 @@ export const EVERGREEN = [
     // "Publix Turkey Cranberry Holiday Whole Sub ... $8.99, SAVE UP TO $2.00". Not in the feed for ZIP codes outside Florida.
     // The sub of the week was retired 2026-11-20 under the old $4 bar; the owner lowered the bar to about $2 on 2026-12-06.
     { from: "2026-12-23", until: "2026-12-23", alongside: true, deal: {"brand":"Publix","cat":"Sandwiches","color":"#3d8a3a","ic":"PX","deal":"$8.99 Whole Turkey Cranberry Sub","desc":"Last day: a whole Boar's Head turkey sub with cranberry relish, usually $10.99. Enough for two meals. At the deli or order ahead.","tags":[],"value":3,"expires":"Dec. 23 only","url":"https://www.publix.com/savings/weekly-ad/deli","best":false,"region":"Florida only","est_savings":2} },
+    // Added 2026-12-23. Rush Bowls' official Instagram, post of Dec 2, 2026 (instagram.com/rushbowls/p/DgcgSIXv8a0/), read in a
+    // browser: "BOGO Wednesdays are here. Buy one, get one free every Wednesday in December." The image reads "Online only with
+    // code TWICEASREAL" (its lower edge is hidden behind a sign-in panel, so any fine print is unread). Bowls are $12.79 on
+    // order.rushbowls.com/menu/ashburn. States counted on rushbowls.com/locations.
+    { from: "2026-12-23", until: "2026-12-30", dow: 3, alongside: true, deal: {"brand":"Rush Bowls","cat":"Bowls","color":"#f58220","ic":"RB","deal":"Buy One Bowl or Smoothie, Get One Free","desc":"Wednesdays in December, online orders only, with code TWICEASREAL. Two acai bowls for about $12.79, so $6.40 each. Pickup is fine.","tags":["code"],"value":6,"expires":"Wednesdays in December","url":"https://rushbowls.com/locations","best":false,"region":"24 states (CO, TX, CA, AZ, IL, VA & more)","est_savings":12} },
+    // Frutta Bowls' official Instagram, post of Dec 21, 2026 (instagram.com/fruttabowls/p/DhNeC0YDfq_/): "Kick off your week with a
+    // $6.99 Create Your Own Acai Bowl ... signature granola, bananas, 1 fresh fruit, and 1 topping ... Valid Mondays only at
+    // participating locations". Build Your Own Bowl at Fairfax VA on order.fruttabowls.com: Mini $9.99, Regular $11.99, Large
+    // $14.99 (the post does not name the size). This replaces the Saladworks card for the same bowl.
+    { until: "2027-02-28", dow: 1, alongside: true, deal: {"brand":"Frutta Bowls","cat":"Bowls","color":"#c2187a","ic":"FB","deal":"$6.99 Build Your Own Acai Bowl","desc":"Mondays at participating shops: your base, granola, banana, one fruit and one topping. A build-your-own bowl is usually $9.99 and up.","tags":[],"value":4,"expires":"Mondays only","url":"https://order.fruttabowls.com/locations","best":false,"region":"14 states & DC (VA, NJ, PA, NC, FL & more)","est_savings":3} },
     // Added 2026-12-18. Six local lunch specials, each read in a browser on the restaurant's own ordering page that day:
     // My Home Thai Bistro (11830 Sunrise Valley Dr, Reston): LUNCH "Weekdays 11 AM - 3 PM", SP1-SP15 $14.00; dinner pad thai, green curry, ka-pow $17.00.
     // Masti (1825 Discovery St, Reston; "Pickup Only"): Lunch Specials bowls $15.00; all-day tikka masala, butter chicken, korma $21.00. The tab is there
@@ -553,7 +563,8 @@ export const EVERGREEN = [
     // sweep on 2026-11-13 found it at 14 of 81 stores: VA Fairfax, Virginia Beach, Chesterfield, Newport News; NJ Menlo Park
     // Mall, Newark; PA West Chester; DE Middletown; FL Riverview, Stuart; NC Winterville; TN Spring Hill; TX Los Patios,
     // League City. Only Fairfax was verified first-hand. Shows Mondays only.
-    { until: "2026-12-31", dow: 1, deal: { "brand":"Saladworks","cat":"Bowls","color":"#6ba539","ic":"SW","deal":"$6.99 Build Your Own Acai Bowl","desc":"At 14 stores that serve Frutta Bowls, including Fairfax. Usually $9.99 to $11.99.","tags":[],"value":4,"expires":"Mondays only","url":"https://order.saladworks.com/menu/saladworks-fairfax","best":false,"region":"Some stores only: VA, NJ, PA, DE, FL, NC, TN, TX","est_savings":4 } },
+    // Retired 2026-12-23: replaced by the Frutta Bowls card (same Monday bowl, the chain's own post).
+    // { until: "2026-12-31", dow: 1, deal: { "brand":"Saladworks","cat":"Bowls","color":"#6ba539","ic":"SW","deal":"$6.99 Build Your Own Acai Bowl","desc":"At 14 stores that serve Frutta Bowls, including Fairfax. Usually $9.99 to $11.99.","tags":[],"value":4,"expires":"Mondays only","url":"https://order.saladworks.com/menu/saladworks-fairfax","best":false,"region":"Some stores only: VA, NJ, PA, DE, FL, NC, TN, TX","est_savings":4 } },
     // Roots Natural Kitchen kids eat free, read from rootsnaturalkitchen.com/locations/fairfax on 2026-11-15: a "Kids Eat Free"
     // badge with the HTML terms "With purchase of adult bowl. Child must be under 12 and present." in the footer of every page.
     // 23 locations (VA 9 incl. Fairfax, 9444 Fairfax Blvd; PA 7; OH 3; NC 2; DE 1; WV 1). Standing, no days stated: re-check monthly.
