@@ -2111,13 +2111,14 @@ function main() {
     const beforeEnded = deals.length;
     deals = deals.filter(d => !d.ends_at_local || stampIn(EASTERN_ONLY.test(String(d.region || "")) ? "America/New_York" : "America/Los_Angeles") < d.ends_at_local);
     if (deals.length < beforeEnded) console.log("Dropped " + (beforeEnded - deals.length) + " deal(s) whose hours have ended for today.");
-    // The iOS app reads deals.json and does not know starts_at_local, so a card whose hours start in the morning is left
-    // out of the feed until an Eastern-time build runs after its start (the 12:05 PM pass adds the lunch cards). The
-    // website keeps the card in its own list and shows it at the minute its hours start. A card that starts in the
-    // afternoon ("after 4 PM") stays in the feed all day, because no pass runs late enough to add it.
-    const nowET = stampIn("America/New_York");
-    feedDeals = deals.filter(d => !(d.starts_at_local && d.starts_at_local.slice(11) <= "12:00" && nowET < d.starts_at_local));
-    if (feedDeals.length < deals.length) console.log("Held " + (deals.length - feedDeals.length) + " deal(s) out of deals.json until their hours start (the website shows them on time).");
+    // APP FEED (owner, 2026-12-23: "I still notice some deals that are specifically for lunch shown past lunch hours on
+    // the dailybitedeals mobile app. Fix it or remove those deals if you cant"). The iOS app reads deals.json, knows
+    // neither starts_at_local nor ends_at_local, and keeps what it loaded, so no build schedule can hide a card in the
+    // app at the minute its hours end. Every card with set hours is therefore left out of deals.json. The website keeps
+    // these cards in its own embedded list and shows them only during their hours. To put them back in the app, the app
+    // itself must first hide cards outside starts_at_local and ends_at_local.
+    feedDeals = deals.filter(d => !d.starts_at_local && !d.ends_at_local);
+    if (feedDeals.length < deals.length) console.log("Left " + (deals.length - feedDeals.length) + " deal(s) with set hours out of deals.json (the website shows them during their hours).");
   }
   const feedOut = { ...data, deals: feedDeals };
   delete feedOut.everyday; // field from the removed 2026-10-03 homepage section; keep the feed as it was
