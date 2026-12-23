@@ -22,7 +22,7 @@
       "verified_on": "2026-12-23",
       "best": false,
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "brand": "Sushi Maki",
@@ -470,7 +470,7 @@
       "region": "DC, MD, VA, PA, NJ & SC",
       "est_savings": 5,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-23",
       "verified_on": "2026-12-23",
       "id": "703be612"
@@ -552,7 +552,7 @@
       "region": "Midwest",
       "est_savings": 4,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-23",
       "verified_on": "2026-12-23",
       "id": "4b3341c3"
@@ -713,7 +713,7 @@
       "region": "Florida only",
       "est_savings": 4,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-23",
       "verified_on": "2026-12-23",
       "id": "53d14f93"
@@ -823,7 +823,7 @@
       "region": "National",
       "est_savings": 4.5,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-23",
       "verified_on": "2026-12-23",
       "id": "8e469d43"
@@ -863,7 +863,7 @@
       "region": "Florida only",
       "est_savings": 2,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-23",
       "verified_on": "2026-12-23",
       "id": "89aba030"
