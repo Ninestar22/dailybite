@@ -3,28 +3,6 @@
   "updatedAt": "2026-12-23T11:06:03.848Z",
   "deals": [
     {
-      "brand": "Pei Wei",
-      "cat": "Asian",
-      "color": "#da291c",
-      "ic": "PW",
-      "deal": "15% Off Orders of $15 or More",
-      "desc": "Pei Wei Rewards members get 15% off $15+ online or in-app through Dec 23. Free account required.",
-      "tags": [
-        "app"
-      ],
-      "value": 3,
-      "expires": "Through December 23, 2026",
-      "url": "https://www.peiwei.com/",
-      "est_savings": 3,
-      "region": "Select states",
-      "id": "2f01b429",
-      "expires_on": "2026-12-23",
-      "verified_on": "2026-12-23",
-      "best": false,
-      "isNew": false,
-      "endingSoon": false
-    },
-    {
       "brand": "Sushi Maki",
       "cat": "Sushi",
       "color": "#c8102e",
@@ -454,28 +432,6 @@
       "id": "d8305b99"
     },
     {
-      "brand": "California Tortilla",
-      "cat": "Mexican",
-      "color": "#7ab800",
-      "ic": "CT",
-      "deal": "$5 Off for Rewards Members",
-      "desc": "Wednesday, Dec 23 only. Burrito Elito members (free account) get $5 in Burrito Bucks to spend that day; join before the day.",
-      "tags": [
-        "app"
-      ],
-      "value": 4,
-      "expires": "December 23, 2026 only",
-      "url": "https://californiatortilla.com/december2026/",
-      "best": false,
-      "region": "DC, MD, VA, PA, NJ & SC",
-      "est_savings": 5,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-23",
-      "verified_on": "2026-12-23",
-      "id": "703be612"
-    },
-    {
       "brand": "Inca Social",
       "cat": "Peruvian",
       "color": "#b5121b",
@@ -536,26 +492,6 @@
       "expires_on": null,
       "verified_on": "2026-12-23",
       "id": "f3d4d96a"
-    },
-    {
-      "brand": "Hy-Vee",
-      "cat": "Asian",
-      "color": "#e31837",
-      "ic": "HV",
-      "deal": "$6.99 Two-Entree Chinese Meal",
-      "desc": "Wednesday, Dec. 23 only: two HyChi entrees, rice and an appetizer, usually $10.99. In store or online with a free Hy-Vee PERKS card.",
-      "tags": [],
-      "value": 4,
-      "expires": "Dec. 23 only",
-      "url": "https://www.hy-vee.com/corporate/news-events/promotions/12-deals-of-christmas-2026/",
-      "best": false,
-      "region": "Midwest",
-      "est_savings": 4,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-23",
-      "verified_on": "2026-12-23",
-      "id": "4b3341c3"
     },
     {
       "brand": "The Fresh Market",
@@ -699,26 +635,6 @@
       "id": "e8405f00"
     },
     {
-      "brand": "Bento Asian Kitchen + Sushi",
-      "cat": "Sushi",
-      "color": "#e03a3e",
-      "ic": "BE",
-      "deal": "$11 Signature Sushi Bowl",
-      "desc": "Any signature sushi bowl, usually $15.50. In store only, dine-in or take-out. One per check, while supplies last.",
-      "tags": [],
-      "value": 5,
-      "expires": "December 23, 2026 only",
-      "url": "https://www.eatatbento.com/specials",
-      "best": false,
-      "region": "Florida only",
-      "est_savings": 4,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-23",
-      "verified_on": "2026-12-23",
-      "id": "53d14f93"
-    },
-    {
       "brand": "The Great Greek Mediterranean Grill",
       "cat": "Mediterranean",
       "color": "#1f5fa8",
@@ -806,29 +722,6 @@
       "id": "dc1705e8"
     },
     {
-      "brand": "Qdoba",
-      "cat": "Mexican",
-      "color": "#8c1d40",
-      "ic": "Q",
-      "deal": "Free Queso and Chips",
-      "desc": "With any full-size entree for Qdoba Rewards members (free account), on the full moon.",
-      "tags": [
-        "app",
-        "free"
-      ],
-      "value": 3,
-      "expires": "Wednesday, December 23 only",
-      "url": "https://www.qdoba.com/full-moon-queso",
-      "best": false,
-      "region": "National",
-      "est_savings": 4.5,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-23",
-      "verified_on": "2026-12-23",
-      "id": "8e469d43"
-    },
-    {
       "brand": "Hannaford",
       "cat": "Sandwiches",
       "color": "#7a1f1f",
@@ -843,30 +736,10 @@
       "region": "ME, NH, VT, MA & NY",
       "est_savings": 3.98,
       "isNew": true,
-      "endingSoon": false,
+      "endingSoon": true,
       "expires_on": "2026-12-26",
       "verified_on": "2026-12-23",
       "id": "a01f1d42"
-    },
-    {
-      "brand": "Publix",
-      "cat": "Sandwiches",
-      "color": "#3d8a3a",
-      "ic": "PX",
-      "deal": "$8.99 Whole Turkey Cranberry Sub",
-      "desc": "Last day: a whole Boar's Head turkey sub with cranberry relish, usually $10.99. Enough for two meals. At the deli or order ahead.",
-      "tags": [],
-      "value": 3,
-      "expires": "Dec. 23 only",
-      "url": "https://www.publix.com/savings/weekly-ad/deli",
-      "best": false,
-      "region": "Florida only",
-      "est_savings": 2,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-23",
-      "verified_on": "2026-12-23",
-      "id": "89aba030"
     },
     {
       "brand": "Rush Bowls",
