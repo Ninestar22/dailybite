@@ -86,7 +86,7 @@
       "verified_on": "2026-12-24",
       "id": "cbf05fbb",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "brand": "Fresh Thyme",
@@ -230,7 +230,7 @@
       "verified_on": "2026-12-24",
       "id": "3f9e419c",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "tags": [
@@ -412,7 +412,7 @@
       "region": "Midwest",
       "est_savings": 3,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-24",
       "verified_on": "2026-12-24",
       "id": "64a9e326"
@@ -498,7 +498,7 @@
       "region": "Florida only",
       "est_savings": 4,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-24",
       "verified_on": "2026-12-24",
       "id": "8edc3337"
