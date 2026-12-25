@@ -84,7 +84,7 @@
       "id": "1b2aad4f",
       "expires_on": "2026-12-25",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "brand": "Urban Plates",
@@ -124,7 +124,7 @@
       "verified_on": "2026-12-25",
       "id": "a5abf2b8",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "tags": [
@@ -146,7 +146,7 @@
       "verified_on": "2026-12-25",
       "id": "c8669828",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "tags": [],
@@ -188,7 +188,7 @@
       "verified_on": "2026-12-25",
       "id": "f5a094ac",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "brand": "Playa Bowls",
