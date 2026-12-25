@@ -333,6 +333,12 @@ export const EVERGREEN = [
     //   (official ad feed, Portland ME, Manchester NH, Cambridge MA, Albany NY and Burlington VT editions): "5-8.95 Oz. - Mix & Match,
     //   Made In-Store - BBQ Chicken Onion Roll Sandwich, Hannaford Chef or Caesar Salad 2/$10, SAVE $3.98 ON 2". hannaford.com blocks this PC.
     { from: "2026-12-27", until: "2027-01-02", alongside: true, deal: {"brand":"Hannaford","cat":"Salads","color":"#7a1f1f","ic":"H","deal":"2 Chef Salads or Sandwiches for $10","desc":"Made in store: chef salad, Caesar salad or BBQ chicken onion roll sandwich. Usually $6.99 each, so $3.98 off two. No coupon needed.","tags":[],"value":4,"expires":"Through Jan. 2, 2027","url":"https://www.hannaford.com/flyer","best":false,"region":"ME, NH, VT, MA & NY","est_savings":3.98} },
+    // Added 2026-12-25. Vons and Albertsons circulars (official ad feed; Los Angeles, San Diego and Riverside editions), valid Dec 26-29:
+    //   "Grab 'N Go Footlong Sandwich, 27-30 oz., Selected varieties, 9.99 ea Member Price". vons.com lists the ReadyMeals All American,
+    //   Italian and Everything Super Sub Sandwich at $11.99 each (read 2026-12-25 at its default store).
+    //   Not listed: Safeway Oregon "Super Sub Sandwich 8.99" (Dec 26 to Jan 1) and Safeway Washington "Sub Sandwich 7.99" (through Jan 3),
+    //   because the regular price at those stores was not read (the store picker would not open).
+    { from: "2026-12-26", until: "2026-12-29", alongside: true, deal: {"brand":"Vons","cat":"Sandwiches","color":"#d71920","ic":"V","deal":"$9.99 Footlong Deli Sub","desc":"Dec. 26 to 29 at Vons and Albertsons: a ready-made footlong sub, usually $11.99, with a free for U account. Enough for two meals.","tags":["app"],"value":3,"expires":"Through Dec 29, 2026","url":"https://www.vons.com/weeklyad","best":false,"region":"Southern California only","est_savings":2} },
     // Added 2026-12-18. Six local lunch specials, each read in a browser on the restaurant's own ordering page that day:
     // My Home Thai Bistro (11830 Sunrise Valley Dr, Reston): LUNCH "Weekdays 11 AM - 3 PM", SP1-SP15 $14.00; dinner pad thai, green curry, ka-pow $17.00.
     // Masti (1825 Discovery St, Reston; "Pickup Only"): Lunch Specials bowls $15.00; all-day tikka masala, butter chicken, korma $21.00. The tab is there
@@ -791,7 +797,8 @@ export const EVERGREEN = [
     // original family meal for only $15 every Monday"; the homepage lists the family meal at $20.99. MyPollo Rewards
     // is the chain's free app program. Mondays only under the WEEKLY LOYALTY SPECIAL EXCEPTION (owner, 2026-09-30),
     // the same footing as Moe Monday. Florida chain: never National, never best.
-    { until: "2026-12-31", dow: 1, deal: { brand: "Pollo Tropical", cat: "Chicken", color: "#f58220", ic: "PT", deal: "$15 Family Meal", desc: "The Original Family Meal, usually $20.99, for MyPollo Rewards members (free app). Most stores are open until midnight.", tags: ["app"], value: 4, expires: "Mondays only", url: "https://www.pollotropical.com/mypollo-rewards-lp", best: false, region: "Florida", est_savings: 6 } },
+    // Retired 2026-12-25: a family pack (owner, 2026-12-09: no family packs; 2026-12-11: no meals for four).
+    // { until: "2026-12-31", dow: 1, deal: { brand: "Pollo Tropical", cat: "Chicken", color: "#f58220", ic: "PT", deal: "$15 Family Meal", desc: "The Original Family Meal, usually $20.99, for MyPollo Rewards members (free app). Most stores are open until midnight.", tags: ["app"], value: 4, expires: "Mondays only", url: "https://www.pollotropical.com/mypollo-rewards-lp", best: false, region: "Florida", est_savings: 6 } },
     // Noodles & Company code RAMEN7, read from noodles.com/offers-terms-conditions on 2026-10-29: "Offer valid from
     // 10/14/2026-11/15/2026", any regular-sized ramen for $7 with the code online or given to a team member in the
     // restaurant, one per order, first 243,000 redemptions, no third-party delivery. No account needed. The code is
