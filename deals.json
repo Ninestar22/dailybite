@@ -233,26 +233,6 @@
       "endingSoon": true
     },
     {
-      "brand": "Harris Teeter",
-      "cat": "Sushi",
-      "color": "#00529b",
-      "ic": "HT",
-      "deal": "$6 Sushi Rolls",
-      "desc": "California, Vegetable, Spicy Tuna and Spicy Salmon rolls, usually about $10. A free VIC card may be needed.",
-      "tags": [],
-      "value": 4,
-      "est_savings": 3.5,
-      "expires": "Fridays only",
-      "url": "https://www.harristeeter.com/",
-      "best": false,
-      "region": "Southeast & Mid-Atlantic",
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": null,
-      "verified_on": "2026-12-25",
-      "id": "1705f8d3"
-    },
-    {
       "brand": "Capriotti's",
       "cat": "Sandwiches",
       "color": "#a3202d",

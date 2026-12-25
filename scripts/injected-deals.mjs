@@ -40,7 +40,8 @@ export const EVERGREEN = [
     // weekly ad and varies by division. Harris Teeter: $6 Sushi Friday, four Zenshi rolls, seen in
     // store by the owner in Reston, VA on 2026-10-02 (was $5 at the 2024 launch). Fridays only (dow 5).
     { until: "2027-01-31", dow: 5, deal: { brand: "Safeway", cat: "Sushi", color: "#e31837", ic: "SF", deal: "$5 Sushi Rolls", desc: "Part of $5 Friday at California stores. Needs a free Safeway for U account.", tags: [], value: 4, expires: "Fridays only", url: "https://www.safeway.com/weeklyad/", best: false, region: "California only" } },
-    { until: "2027-02-28", dow: 5, deal: { brand: "Harris Teeter", cat: "Sushi", color: "#00529b", ic: "HT", deal: "$6 Sushi Rolls", desc: "California, Vegetable, Spicy Tuna and Spicy Salmon rolls, usually about $10. A free VIC card may be needed.", tags: [], value: 4, est_savings: 3.5, expires: "Fridays only", url: "https://www.harristeeter.com/", best: false, region: "Southeast & Mid-Atlantic" } },
+    // from 2026-12-26: Harris Teeter stores are closed on Christmas Day (Friday, Dec. 25, 2026).
+    { from: "2026-12-26", until: "2027-02-28", dow: 5, deal: { brand: "Harris Teeter", cat: "Sushi", color: "#00529b", ic: "HT", deal: "$6 Sushi Rolls", desc: "California, Vegetable, Spicy Tuna and Spicy Salmon rolls, usually about $10. A free VIC card may be needed.", tags: [], value: 4, est_savings: 3.5, expires: "Fridays only", url: "https://www.harristeeter.com/", best: false, region: "Southeast & Mid-Atlantic" } },
     // Added 2026-09-08 (owner request: more weekly grocery deals), each source-checked that day:
     // Hy-Vee store news pages list "Nori Sushi Roll, select varieties - $6" on Wednesdays and
     // BOGO 50% on Fridays; H-E-B's own coupon copy names "Sushi Wednesdays" and "$7 Saturdays";
@@ -328,6 +329,10 @@ export const EVERGREEN = [
     // participating locations". Build Your Own Bowl at Fairfax VA on order.fruttabowls.com: Mini $9.99, Regular $11.99, Large
     // $14.99 (the post does not name the size). This replaces the Saladworks card for the same bowl.
     { until: "2027-02-28", dow: 1, alongside: true, deal: {"brand":"Frutta Bowls","cat":"Bowls","color":"#c2187a","ic":"FB","deal":"$6.99 Build Your Own Acai Bowl","desc":"Mondays at participating shops: your base, granola, banana, one fruit and one topping. A build-your-own bowl is usually $9.99 and up.","tags":[],"value":4,"expires":"Mondays only","url":"https://order.fruttabowls.com/locations","best":false,"region":"14 states & DC (VA, NJ, PA, NC, FL & more)","est_savings":3} },
+    // Added 2026-12-25 (owner: "Include more good quality meal deals under $10 on the site"). Hannaford circular for Dec 27 to Jan 2
+    //   (official ad feed, Portland ME, Manchester NH, Cambridge MA, Albany NY and Burlington VT editions): "5-8.95 Oz. - Mix & Match,
+    //   Made In-Store - BBQ Chicken Onion Roll Sandwich, Hannaford Chef or Caesar Salad 2/$10, SAVE $3.98 ON 2". hannaford.com blocks this PC.
+    { from: "2026-12-27", until: "2027-01-02", alongside: true, deal: {"brand":"Hannaford","cat":"Salads","color":"#7a1f1f","ic":"H","deal":"2 Chef Salads or Sandwiches for $10","desc":"Made in store: chef salad, Caesar salad or BBQ chicken onion roll sandwich. Usually $6.99 each, so $3.98 off two. No coupon needed.","tags":[],"value":4,"expires":"Dec. 27 to Jan. 2","url":"https://www.hannaford.com/flyer","best":false,"region":"ME, NH, VT, MA & NY","est_savings":3.98} },
     // Added 2026-12-18. Six local lunch specials, each read in a browser on the restaurant's own ordering page that day:
     // My Home Thai Bistro (11830 Sunrise Valley Dr, Reston): LUNCH "Weekdays 11 AM - 3 PM", SP1-SP15 $14.00; dinner pad thai, green curry, ka-pow $17.00.
     // Masti (1825 Discovery St, Reston; "Pickup Only"): Lunch Specials bowls $15.00; all-day tikka masala, butter chicken, korma $21.00. The tab is there
