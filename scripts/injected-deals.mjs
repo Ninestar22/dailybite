@@ -359,6 +359,15 @@ export const EVERGREEN = [
     //   Not listed the same day: PrimoHoagies "$3 off all Primo size hoagies every Wednesday" (homepage banner, PrimoPerks members):
     //   a Primo turkey hoagie is $14.99 on its Philadelphia order page, so $11.99 after the discount, over the owner's $10 line.
     { from: "2026-12-26", until: "2026-12-29", deal: {"brand":"Nugget Markets","cat":"Sushi","color":"#00703c","ic":"N","deal":"$9.99 Chef-Prepared Sushi Rolls","desc":"Double Tuna Zesty or Smoky Salmon Volcano roll, $3 off each through Dec. 29. Limit 4. Not at every store.","tags":[],"value":4,"expires":"Through Dec 29, 2026","url":"https://www.nuggetmarket.com/specials/","best":false,"region":"Northern California only","est_savings":3} },
+    // Added 2026-12-26, both read in a browser that day.
+    //   Torchy's Tacos: torchystacos.com/anderson-mill/menu/taco-two-step, in the menu's "Limited Time Only" category: "Taco Two Step,
+    //   Pick 2 from a selection of our signature tacos, served with chips & salsa and a 22oz drink. $9.95". Same menu: Chicken Fajita taco
+    //   $5.15, so two tacos alone cost more than the deal. 120 locations in 14 states on torchystacos.com/locations. Launched July 2026
+    //   with no end date: re-read the menu before extending past Jan 17.
+    //   Rosa's Cafe: rosascafe.com homepage, "All Taco Plates are only $6.95 every Tuesday." (image file taco-tuesday-2026.png);
+    //   rosascafe.com/menu-dinner: "TACO PLATE, 3 Tacos (Crispy or Soft), Crispy Beef $10.65, Soft Beef $10.95", "Prices may vary by location".
+    { until: "2027-01-17", deal: {"brand":"Torchy's Tacos","cat":"Mexican","color":"#d0202e","ic":"T","deal":"2 Tacos, Chips and a Drink for $9.95","desc":"The Taco Two Step: pick two signature tacos, with chips, salsa and a 22 oz drink. About $5 less than buying them separately.","tags":[],"value":5,"expires":"Limited time","url":"https://torchystacos.com/","best":false,"region":"TX, CO, OK & 11 more states","est_savings":5} },
+    { until: "2027-02-28", dow: 2, deal: {"brand":"Rosa's Cafe","cat":"Mexican","color":"#e5007d","ic":"R","deal":"$6.95 Taco Plates","desc":"Three crispy or soft tacos with rice, refried or black beans and two flour tortillas. Usually $10.65 to $10.95.","tags":[],"value":4,"expires":"Tuesdays only","url":"https://www.rosascafe.com/","best":false,"region":"Texas only","est_savings":3.7} },
     // Added 2026-12-18. Six local lunch specials, each read in a browser on the restaurant's own ordering page that day:
     // My Home Thai Bistro (11830 Sunrise Valley Dr, Reston): LUNCH "Weekdays 11 AM - 3 PM", SP1-SP15 $14.00; dinner pad thai, green curry, ka-pow $17.00.
     // Masti (1825 Discovery St, Reston; "Pickup Only"): Lunch Specials bowls $15.00; all-day tikka masala, butter chicken, korma $21.00. The tab is there

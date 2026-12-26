@@ -403,6 +403,26 @@
       "expires_on": "2026-12-29",
       "verified_on": "2026-12-26",
       "id": "8fc76816"
+    },
+    {
+      "brand": "Torchy's Tacos",
+      "cat": "Mexican",
+      "color": "#d0202e",
+      "ic": "T",
+      "deal": "2 Tacos, Chips and a Drink for $9.95",
+      "desc": "The Taco Two Step: pick two signature tacos, with chips, salsa and a 22 oz drink. About $5 less than buying them separately.",
+      "tags": [],
+      "value": 5,
+      "expires": "Limited time",
+      "url": "https://torchystacos.com/",
+      "best": false,
+      "region": "TX, CO, OK & 11 more states",
+      "est_savings": 5,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-26",
+      "id": "05b6e346"
     }
   ]
 }
