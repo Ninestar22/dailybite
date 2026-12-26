@@ -383,6 +383,26 @@
       "expires_on": "2026-12-29",
       "verified_on": "2026-12-26",
       "id": "20de0dc5"
+    },
+    {
+      "brand": "Nugget Markets",
+      "cat": "Sushi",
+      "color": "#00703c",
+      "ic": "N",
+      "deal": "$9.99 Chef-Prepared Sushi Rolls",
+      "desc": "Double Tuna Zesty or Smoky Salmon Volcano roll, $3 off each through Dec. 29. Limit 4. Not at every store.",
+      "tags": [],
+      "value": 4,
+      "expires": "Through Dec 29, 2026",
+      "url": "https://www.nuggetmarket.com/specials/",
+      "best": false,
+      "region": "Northern California only",
+      "est_savings": 3,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": "2026-12-29",
+      "verified_on": "2026-12-26",
+      "id": "8fc76816"
     }
   ]
 }
