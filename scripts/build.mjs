@@ -126,7 +126,7 @@ const canonBrand = b => { const k = String(b || "").toLowerCase().trim().replace
 // GROCERY (owner request, 2026-08-20): good-value prepared-food deals from grocery stores (sushi days,
 // deli and hot-bar meal deals, rotisserie specials) are welcome, from these major chains only. Most are
 // regional: they never badge as Top Picks unless listed in NATIONAL_GROCERY.
-const GROCERY = new Set(["publix","sprouts","kroger","fred meyer","ralphs","fry's","king soopers","smith's","qfc","harris teeter","safeway","albertsons","vons","jewel-osco","acme markets","shaw's","tom thumb","randalls","food lion","lowe's foods","wegmans","h-e-b","hy-vee","meijer","giant eagle","whole foods market","winn-dixie","shoprite","stop & shop","giant food","giant eagle","market district","walmart","weis markets","lowes foods","hannaford","dierbergs","target","aldi","raley's","lunds & byerlys","heinen's","earth fare","rouses markets","the fresh market","fresh thyme","kj's market"]); // target/aldi added 2026-10-16 (owner) // weis/lowes/hannaford/dierbergs added 2026-09-22 (verified sushi days)
+const GROCERY = new Set(["publix","sprouts","kroger","fred meyer","ralphs","fry's","king soopers","smith's","qfc","harris teeter","safeway","albertsons","vons","jewel-osco","acme markets","shaw's","tom thumb","randalls","food lion","lowe's foods","wegmans","h-e-b","hy-vee","meijer","giant eagle","whole foods market","winn-dixie","shoprite","stop & shop","giant food","giant eagle","market district","walmart","weis markets","lowes foods","hannaford","dierbergs","target","aldi","raley's","lunds & byerlys","heinen's","earth fare","rouses markets","the fresh market","fresh thyme","kj's market","fresco y más"]); // target/aldi added 2026-10-16 (owner) // weis/lowes/hannaford/dierbergs added 2026-09-22 (verified sushi days)
 const NATIONAL_GROCERY = new Set(["walmart", "whole foods market", "target"]);
 const dealsFor = (name, deals) => deals.filter(d => {
   const b = norm(d.brand), n = norm(name);
@@ -226,6 +226,7 @@ const BRAND_DOMAIN_OVERRIDES = {
   "the flame broiler": "flamebroilerusa.com",
   "shahs halal": "shahshalalfood.com",
   "lunds & byerlys": "lundsandbyerlys.com",
+  "fresco y más": "frescoymas.com",
   "rouses": "rouses.com",
   "fresh thyme": "freshthyme.com",
   "señor ramon": "senorramon.com",
@@ -1530,6 +1531,13 @@ function main() {
       deals.push({ ...e.deal });
     }
   }
+  // One card per offer (2026-12-26): when a dated card names this week's Publix sub and its price,
+  // the general "$2 Off Sub of the Week" card is the same offer, so it steps aside.
+  {
+    const isPublix = (d) => canonBrand(d.brand) === "publix";
+    const general = (d) => isPublix(d) && /sub of the week/i.test(String(d.deal || ""));
+    if (deals.some((d) => isPublix(d) && /\bsub\b/i.test(String(d.deal || "")) && !general(d))) deals = deals.filter((d) => !general(d));
+  }
   // The refresh may now legitimately return zero NEW deals (2026-10-02); only a page that is
   // empty even after injection is refused.
   if (deals.length === 0) throw new Error("No deals after injection: refusing to build an empty page.");
@@ -1872,7 +1880,7 @@ function main() {
     "Moe's Southwest Grill": "35 states (Southeast, Northeast & Midwest)", "Moe's": "35 states (Southeast, Northeast & Midwest)", "Aldi": "39 states & DC (not CO, ID, MT, NM, OR, UT, WA, WY, AK, HI or ME)",
     "Rock N Roll Sushi": "South & Southeast", "Sushi Maki": "South Florida",
     "Island Fin Poke": "FL & Select states", "Pollo Tropical": "Florida",
-    "Weis Markets": "PA, MD, NY, NJ, DE, WV & VA", "Food Lion": "Mid-Atlantic & Southeast", "Lowes Foods": "NC & SC", "Hannaford": "ME, NH, VT, MA & NY", "Dierbergs": "St. Louis area", "Raley's": "CA & NV", "Lunds & Byerlys": "Minnesota (Twin Cities)", "Heinen's": "Ohio & Illinois", "Earth Fare": "NC, SC, VA, TN, FL & GA", "Rouses Markets": "LA, MS & AL",
+    "Weis Markets": "PA, MD, NY, NJ, DE, WV & VA", "Food Lion": "Mid-Atlantic & Southeast", "Lowes Foods": "NC & SC", "Hannaford": "ME, NH, VT, MA & NY", "Dierbergs": "St. Louis area", "Raley's": "CA & NV", "Lunds & Byerlys": "Minnesota (Twin Cities)", "Fresco y Más": "Florida only", "Heinen's": "Ohio & Illinois", "Earth Fare": "NC, SC, VA, TN, FL & GA", "Rouses Markets": "LA, MS & AL",
     "Rubio's": "CA, AZ & NV", "Waba Grill": "CA, AZ, NV & TX",
     "Honeygrow": "Mid-Atlantic & Northeast", "Playa Bowls": "East Coast",
     "Jason's Deli": "South & Central", "McAlister's Deli": "South & Central",
