@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-25",
-  "updatedAt": "2026-12-25T11:05:33.896Z",
+  "updated": "2026-12-26",
+  "updatedAt": "2026-12-26T11:05:07.701Z",
   "deals": [
+    {
+      "brand": "Publix",
+      "cat": "Deli",
+      "color": "#1e7a34",
+      "ic": "P",
+      "deal": "$2 Off Sub of the Week",
+      "desc": "Order ahead and get $2 off this week's featured whole deli sub, in store or online.",
+      "tags": [],
+      "value": 3,
+      "expires": "Ongoing",
+      "url": "https://www.publix.com/mc/order-ahead/weekly-specials",
+      "region": "FL & Southeast",
+      "est_savings": 2,
+      "id": "cb01916a",
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-26",
+      "best": false
+    },
     {
       "brand": "Sushi Maki",
       "cat": "Sushi",
@@ -19,7 +39,7 @@
       "est_savings": 14,
       "id": "3979b37b",
       "expires_on": "2026-12-31",
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "best": false,
       "isNew": false,
       "endingSoon": false
@@ -41,7 +61,7 @@
       "region": "Northeast & Select states",
       "est_savings": 5,
       "expires_on": "2026-12-31",
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "a052c11c",
       "isNew": false,
       "endingSoon": false
@@ -61,30 +81,10 @@
       "region": "Midwest",
       "est_savings": 4.5,
       "expires_on": "2026-12-27",
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "5fdff33c",
       "isNew": false,
       "endingSoon": true
-    },
-    {
-      "brand": "Safeway",
-      "cat": "Deli",
-      "color": "#e31837",
-      "ic": "SF",
-      "deal": "$5.99 8-Piece Roasted Chicken",
-      "desc": "Four drumsticks and four thighs, hot from the deli, through Dec. 25. Regular price $7.99. Ask for roasted, not fried.",
-      "tags": [],
-      "value": 3,
-      "expires": "Through Dec 25, 2026",
-      "url": "https://www.safeway.com/weeklyad/",
-      "best": false,
-      "region": "Virginia, Maryland, DC & Delaware only",
-      "est_savings": 2,
-      "verified_on": "2026-12-25",
-      "id": "1b2aad4f",
-      "expires_on": "2026-12-25",
-      "isNew": false,
-      "endingSoon": false
     },
     {
       "brand": "Urban Plates",
@@ -101,50 +101,8 @@
       "region": "California only",
       "est_savings": 5,
       "expires_on": "2026-12-29",
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "58a86b85",
-      "isNew": false,
-      "endingSoon": false
-    },
-    {
-      "tags": [],
-      "best": false,
-      "cat": "Deli",
-      "brand": "Acme Markets",
-      "color": "#d6001c",
-      "ic": "AC",
-      "deal": "$5.99 8-Piece Roasted Chicken",
-      "desc": "Four drumsticks and four thighs from the deli, through Dec. 25. Regular price $7.99. Ask for roasted, not fried.",
-      "value": 3,
-      "expires": "Through Dec 25, 2026",
-      "url": "https://www.acmemarkets.com/weeklyad",
-      "region": "PA, NJ, DE, MD, CT & NY",
-      "est_savings": 2,
-      "expires_on": "2026-12-25",
-      "verified_on": "2026-12-25",
-      "id": "a5abf2b8",
-      "isNew": false,
-      "endingSoon": false
-    },
-    {
-      "tags": [
-        "app"
-      ],
-      "best": false,
-      "cat": "Deli",
-      "brand": "Safeway",
-      "color": "#e31837",
-      "ic": "SF",
-      "deal": "$5.99 8-Piece Baked Chicken",
-      "desc": "Four legs and four thighs from the deli, through Dec. 25, with a free Safeway for U account. Usually $9.99. Ask for baked, not fried.",
-      "value": 4,
-      "expires": "Through Dec 25, 2026",
-      "url": "https://www.safeway.com/weeklyad",
-      "region": "Washington only",
-      "est_savings": 4,
-      "expires_on": "2026-12-25",
-      "verified_on": "2026-12-25",
-      "id": "c8669828",
       "isNew": false,
       "endingSoon": false
     },
@@ -163,30 +121,8 @@
       "region": "Southwest Ohio & Northern Kentucky only",
       "est_savings": 2,
       "expires_on": "2026-12-29",
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "7507fd77",
-      "isNew": false,
-      "endingSoon": false
-    },
-    {
-      "tags": [
-        "app"
-      ],
-      "best": false,
-      "cat": "Deli",
-      "brand": "Safeway",
-      "color": "#e31837",
-      "ic": "SF",
-      "deal": "$6.99 8-Piece Roasted Chicken",
-      "desc": "Four thighs and four drumsticks from the deli, through Dec. 25, with a free Safeway for U account. Usually $12.99. Ask for roasted, not fried.",
-      "value": 6,
-      "expires": "Through Dec 25, 2026",
-      "url": "https://www.safeway.com/weeklyad",
-      "region": "Hawaii only",
-      "est_savings": 6,
-      "expires_on": "2026-12-25",
-      "verified_on": "2026-12-25",
-      "id": "f5a094ac",
       "isNew": false,
       "endingSoon": false
     },
@@ -207,7 +143,7 @@
       "region": "East Coast",
       "est_savings": 2,
       "expires_on": "2026-12-27",
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "69110eac",
       "isNew": false,
       "endingSoon": true
@@ -227,10 +163,30 @@
       "region": "ME, NH, VT, MA & NY",
       "est_savings": 3.98,
       "expires_on": "2026-12-26",
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "a01f1d42",
       "isNew": false,
       "endingSoon": true
+    },
+    {
+      "brand": "Hy-Vee",
+      "cat": "Deli",
+      "color": "#e31837",
+      "ic": "HV",
+      "deal": "$5.99 Smoked Whole Chicken",
+      "desc": "The Saturday Daily Deal: $5.99 with a free Hy-Vee PERKS card instead of $8.99. Each store posts its own ad, so check yours.",
+      "tags": [],
+      "value": 4,
+      "expires": "Saturdays only",
+      "url": "https://www.hy-vee.com/corporate/news-events/promotions/2027-daily-deals/",
+      "best": false,
+      "region": "Midwest",
+      "est_savings": 3,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-26",
+      "id": "de7d8eac"
     },
     {
       "brand": "Capriotti's",
@@ -251,7 +207,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "1fb17850"
     },
     {
@@ -271,8 +227,30 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "f3d4d96a"
+    },
+    {
+      "brand": "Vons",
+      "cat": "Sandwiches",
+      "color": "#d71920",
+      "ic": "V",
+      "deal": "$9.99 Footlong Deli Sub",
+      "desc": "Dec. 26 to 29 at Vons and Albertsons: a ready-made footlong sub, usually $11.99, with a free for U account. Enough for two meals.",
+      "tags": [
+        "app"
+      ],
+      "value": 3,
+      "expires": "Through Dec 29, 2026",
+      "url": "https://www.vons.com/weeklyad",
+      "best": false,
+      "region": "Southern California only",
+      "est_savings": 2,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": "2026-12-29",
+      "verified_on": "2026-12-26",
+      "id": "83dd192c"
     },
     {
       "brand": "Roots Natural Kitchen",
@@ -293,8 +271,31 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "e8405f00"
+    },
+    {
+      "brand": "Freebirds World Burrito",
+      "cat": "Mexican",
+      "color": "#f47b20",
+      "ic": "FB",
+      "deal": "Kids Eat Free",
+      "desc": "Kids under 12 with an adult entree. Online, use code KIDSEATFREE.",
+      "tags": [
+        "code",
+        "free"
+      ],
+      "value": 4,
+      "expires": "Saturdays and Sundays only",
+      "url": "https://freebirds.com/",
+      "best": false,
+      "region": "Texas only",
+      "est_savings": 6,
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-26",
+      "id": "c62efff7"
     },
     {
       "brand": "The Great Greek Mediterranean Grill",
@@ -316,7 +317,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "8b327ebc"
     },
     {
@@ -338,7 +339,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "29044945"
     },
     {
@@ -360,7 +361,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "f954f784"
     },
     {
@@ -380,7 +381,7 @@
       "isNew": false,
       "endingSoon": false,
       "expires_on": null,
-      "verified_on": "2026-12-25",
+      "verified_on": "2026-12-26",
       "id": "dc1705e8"
     }
   ]
