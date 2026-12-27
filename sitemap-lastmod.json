@@ -1,10 +1,10 @@
 {
  "/": {
-  "hash": "3057066af85d",
+  "hash": "8e4d10f62175",
   "lastmod": "2026-12-27"
  },
  "/sushi-deals": {
-  "hash": "312f609c4428",
+  "hash": "8ae8b9294351",
   "lastmod": "2026-12-27"
  },
  "/trader-joes-healthy-meals": {
@@ -12,7 +12,7 @@
   "lastmod": "2026-10-19"
  },
  "/verification-log": {
-  "hash": "51b4ee225d96",
+  "hash": "d712b65f28f8",
   "lastmod": "2026-12-27"
  },
  "/about": {
@@ -132,7 +132,7 @@
   "lastmod": "2026-12-27"
  },
  "/qdoba-deals": {
-  "hash": "993740dd1c7c",
+  "hash": "7849f60dc215",
   "lastmod": "2026-12-27"
  },
  "/just-salad-deals": {
@@ -196,7 +196,7 @@
   "lastmod": "2026-12-21"
  },
  "/food-deals-by-day": {
-  "hash": "de75c14d30d6",
+  "hash": "3acf23004dff",
   "lastmod": "2026-12-27"
  },
  "/healthy-food-deals-report": {
@@ -276,7 +276,7 @@
   "lastmod": "2026-12-21"
  },
  "/free-food-today": {
-  "hash": "d1756159456c",
+  "hash": "f667bb16c7e3",
   "lastmod": "2026-12-27"
  },
  "/nandos-deals": {
@@ -304,7 +304,7 @@
   "lastmod": "2026-12-21"
  },
  "/press": {
-  "hash": "fe95d10a8a64",
+  "hash": "2b21c8116b33",
   "lastmod": "2026-12-27"
  },
  "/cava-rewards": {
@@ -356,8 +356,8 @@
   "lastmod": "2026-12-21"
  },
  "/qdoba-rewards": {
-  "hash": "5fba8d1aaa44",
-  "lastmod": "2026-12-23"
+  "hash": "a68be0aacda1",
+  "lastmod": "2026-12-27"
  },
  "/noodles-rewards": {
   "hash": "cad4dcf308e8",

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-27",
-  "updatedAt": "2026-12-27T11:05:43.359Z",
+  "updatedAt": "2026-12-27T17:06:43.824Z",
   "deals": [
     {
       "brand": "Tropical Smoothie Cafe",
@@ -20,7 +20,7 @@
       "region": "National",
       "id": "e724185a",
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2026-12-27",
       "verified_on": "2026-12-27"
     },
@@ -106,7 +106,7 @@
       "verified_on": "2026-12-27",
       "id": "5fdff33c",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "brand": "Urban Plates",
@@ -168,7 +168,7 @@
       "verified_on": "2026-12-27",
       "id": "69110eac",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "brand": "Vons",
@@ -531,6 +531,28 @@
       "expires_on": null,
       "verified_on": "2026-12-27",
       "id": "dc1705e8"
+    },
+    {
+      "brand": "Qdoba",
+      "cat": "Mexican",
+      "color": "#6e2a37",
+      "ic": "Q",
+      "deal": "Free Guac with Any Entree",
+      "desc": "Hand-smashed guac free on any entree, all day every day.",
+      "tags": [
+        "free"
+      ],
+      "value": 2,
+      "expires": "Ongoing",
+      "url": "https://www.qdoba.com/",
+      "est_savings": 2,
+      "id": "f781c577",
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": null,
+      "verified_on": "2026-12-27",
+      "region": "National",
+      "best": false
     }
   ]
 }
