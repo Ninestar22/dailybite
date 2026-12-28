@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-28",
-  "updatedAt": "2026-12-28T11:05:03.939Z",
+  "updatedAt": "2026-12-28T17:06:50.542Z",
   "deals": [
     {
       "brand": "Tropical Smoothie Cafe",
@@ -529,6 +529,28 @@
       "expires_on": null,
       "verified_on": "2026-12-28",
       "id": "fdda9c59"
+    },
+    {
+      "brand": "McAlister's Deli",
+      "cat": "Cafe",
+      "color": "#006341",
+      "ic": "M",
+      "deal": "$2 Off Your Order",
+      "desc": "McAlister's Rewards members get $2 off their next order, announced by email on 2026-12-28. Free account required.",
+      "tags": [
+        "app"
+      ],
+      "value": 2,
+      "expires": "Through January 3, 2027",
+      "url": "https://www.mcalistersdeli.com/rewards",
+      "est_savings": 2,
+      "id": "6676bc3c",
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": "2027-01-03",
+      "verified_on": "2026-12-28",
+      "region": "South & Central",
+      "best": false
     }
   ]
 }
