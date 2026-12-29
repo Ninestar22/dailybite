@@ -45,7 +45,7 @@
       "verified_on": "2026-12-28",
       "best": false,
       "isNew": false,
-      "endingSoon": false
+      "endingSoon": true
     },
     {
       "brand": "Just Salad",
@@ -67,7 +67,7 @@
       "verified_on": "2026-12-28",
       "id": "a052c11c",
       "isNew": false,
-      "endingSoon": false
+      "endingSoon": true
     },
     {
       "brand": "Urban Plates",
