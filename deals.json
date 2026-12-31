@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31",
-  "updatedAt": "2026-12-31T11:05:29.018Z",
+  "updatedAt": "2026-12-31T20:07:08.884Z",
   "deals": [
     {
       "brand": "Tropical Smoothie Cafe",
@@ -214,26 +214,6 @@
       "expires_on": "2027-01-05",
       "verified_on": "2026-12-31",
       "id": "6a71f9f8",
-      "isNew": false,
-      "endingSoon": false
-    },
-    {
-      "tags": [],
-      "best": false,
-      "cat": "Sandwiches",
-      "brand": "Safeway",
-      "color": "#e31837",
-      "ic": "SF",
-      "deal": "$9.99 Super Sub, Enough for Two",
-      "desc": "Safeway and Albertsons through Jan. 5: large ready-made subs, usually $13.49, with a free for U account.",
-      "value": 4,
-      "expires": "Through Jan. 5, 2027",
-      "url": "https://www.safeway.com/weeklyad",
-      "region": "Washington state only",
-      "est_savings": 3.5,
-      "expires_on": "2027-01-05",
-      "verified_on": "2026-12-31",
-      "id": "0d327430",
       "isNew": false,
       "endingSoon": false
     },
@@ -551,6 +531,48 @@
       "expires_on": null,
       "verified_on": "2026-12-31",
       "id": "dc1705e8"
+    },
+    {
+      "brand": "Rubio's Coastal Grill",
+      "cat": "Mexican",
+      "color": "#004b87",
+      "ic": "R",
+      "deal": "2 Entrees for $20 with Code NEWYR",
+      "desc": "Use code NEWYR at checkout, in app or online. Announced by email on 2026-12-31. Valid through Jan 1, 2027.",
+      "tags": [
+        "app"
+      ],
+      "value": 3,
+      "expires": "Through January 1, 2027",
+      "url": "https://www.rubios.com/menu",
+      "region": "CA, AZ & NV",
+      "est_savings": 4,
+      "id": "27e99b21",
+      "isNew": true,
+      "endingSoon": true,
+      "expires_on": "2027-01-01",
+      "verified_on": "2026-12-31",
+      "best": false
+    },
+    {
+      "tags": [],
+      "best": false,
+      "cat": "Sandwiches",
+      "brand": "Safeway",
+      "color": "#e31837",
+      "ic": "SF",
+      "deal": "$9.99 Super Sub, Enough for Two",
+      "desc": "Safeway and Albertsons through Jan. 5: large ready-made subs, usually $13.49, with a free for U account.",
+      "value": 4,
+      "expires": "Through Jan. 5, 2027",
+      "url": "https://www.safeway.com/weeklyad",
+      "region": "Washington state only",
+      "est_savings": 3.5,
+      "isNew": false,
+      "endingSoon": false,
+      "expires_on": "2027-01-05",
+      "verified_on": "2026-12-31",
+      "id": "0d327430"
     }
   ]
 }
