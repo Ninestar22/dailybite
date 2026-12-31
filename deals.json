@@ -109,7 +109,7 @@
       "verified_on": "2026-12-30",
       "id": "7363f12a",
       "isNew": false,
-      "endingSoon": false
+      "endingSoon": true
     },
     {
       "brand": "Sprouts",
@@ -389,26 +389,6 @@
       "expires_on": "2027-01-01",
       "verified_on": "2026-12-30",
       "id": "20de0dc5"
-    },
-    {
-      "brand": "Fresco y Más",
-      "cat": "Deli",
-      "color": "#c8102e",
-      "ic": "F",
-      "deal": "$9.98 Chicken Fricassee and Two Sides",
-      "desc": "Wednesday's hot counter special at Fresco y Más stores in South and Central Florida. Up to $3.01 off. No coupon needed.",
-      "tags": [],
-      "value": 4,
-      "expires": "Wednesday, Dec. 30 only",
-      "url": "https://www.frescoymas.com/weekly-ad",
-      "best": false,
-      "region": "Florida only",
-      "est_savings": 3.01,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2026-12-30",
-      "verified_on": "2026-12-30",
-      "id": "1c56f62d"
     },
     {
       "brand": "Torchy's Tacos",
