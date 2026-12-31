@@ -1,10 +1,10 @@
 {
  "/": {
-  "hash": "bd8b108050a2",
+  "hash": "d8ab086f1895",
   "lastmod": "2026-12-31"
  },
  "/sushi-deals": {
-  "hash": "95684018ed80",
+  "hash": "6d042a2f6253",
   "lastmod": "2026-12-31"
  },
  "/trader-joes-healthy-meals": {
@@ -16,16 +16,16 @@
   "lastmod": "2026-12-31"
  },
  "/about": {
-  "hash": "1c057cd59f00",
-  "lastmod": "2026-10-23"
+  "hash": "121e170ae9ff",
+  "lastmod": "2026-12-31"
  },
  "/privacy": {
   "hash": "7f7604f59d0b",
   "lastmod": "2026-10-19"
  },
  "/birthday-freebies": {
-  "hash": "9f79c9d1984d",
-  "lastmod": "2026-10-21"
+  "hash": "f615e32bb0b1",
+  "lastmod": "2026-12-31"
  },
  "/best-fast-food-apps": {
   "hash": "75674fe22c25",
@@ -36,11 +36,11 @@
   "lastmod": "2026-10-19"
  },
  "/student-food-deals": {
-  "hash": "6869d4677bb4",
-  "lastmod": "2026-10-19"
+  "hash": "86b479ca5bec",
+  "lastmod": "2026-12-31"
  },
  "/late-night-food-deals": {
-  "hash": "3d24a78adee8",
+  "hash": "30831efb4ce2",
   "lastmod": "2026-12-31"
  },
  "/fast-food-happy-hours": {
@@ -64,331 +64,335 @@
   "lastmod": "2026-10-19"
  },
  "/chipotle-deals": {
-  "hash": "b77a647162d7",
+  "hash": "4e4d15e517d9",
   "lastmod": "2026-12-31"
  },
  "/chick-fil-a-deals": {
-  "hash": "4dd121e82cb4",
+  "hash": "540226a75eed",
   "lastmod": "2026-12-31"
  },
  "/starbucks-deals": {
-  "hash": "00bf59963293",
+  "hash": "bc0c6816eb7f",
   "lastmod": "2026-12-31"
  },
  "/panera-deals": {
-  "hash": "46b4cafdac1f",
+  "hash": "76cb36d72ac0",
   "lastmod": "2026-12-31"
  },
  "/subway-deals": {
-  "hash": "98a0c4af0607",
+  "hash": "36aa06378d0b",
   "lastmod": "2026-12-31"
  },
  "/sweetgreen-deals": {
-  "hash": "232720728c56",
+  "hash": "614ea336f428",
   "lastmod": "2026-12-31"
  },
  "/potbelly-deals": {
-  "hash": "4c0ec7c5160c",
+  "hash": "6ad28d619bd8",
   "lastmod": "2026-12-31"
  },
  "/noodles-and-company-deals": {
-  "hash": "315b316c5cec",
+  "hash": "5156012d592b",
   "lastmod": "2026-12-31"
  },
  "/cava-deals": {
-  "hash": "8ce43c63e84c",
+  "hash": "c76b7cfedf39",
   "lastmod": "2026-12-31"
  },
  "/smoothie-king-deals": {
-  "hash": "9abc9b1aa6a5",
+  "hash": "813a52389404",
   "lastmod": "2026-12-31"
  },
  "/tropical-smoothie-deals": {
-  "hash": "a29227435f09",
+  "hash": "3b5324642684",
   "lastmod": "2026-12-31"
  },
  "/jamba-deals": {
-  "hash": "c396371e779d",
+  "hash": "e75501fd9f8e",
   "lastmod": "2026-12-31"
  },
  "/el-pollo-loco-deals": {
-  "hash": "492058e5dae6",
+  "hash": "18010f540538",
   "lastmod": "2026-12-31"
  },
  "/halal-guys-deals": {
-  "hash": "4761b52f1915",
+  "hash": "1e8f9e7fb2cc",
   "lastmod": "2026-12-31"
  },
  "/nazs-halal-deals": {
-  "hash": "c7f52c1d7dce",
+  "hash": "2dc5ec39c548",
   "lastmod": "2026-12-31"
  },
  "/shahs-halal-deals": {
-  "hash": "1c969b247e47",
+  "hash": "f2bfd53fbc83",
   "lastmod": "2026-12-31"
  },
  "/tijuana-flats-deals": {
-  "hash": "307cdb0dc2f5",
+  "hash": "52d3026878c7",
   "lastmod": "2026-12-31"
  },
  "/qdoba-deals": {
-  "hash": "9491f3cf1aad",
+  "hash": "4f0e8928a0e0",
   "lastmod": "2026-12-31"
  },
  "/just-salad-deals": {
-  "hash": "4aabbe99f101",
+  "hash": "808ab045df15",
   "lastmod": "2026-12-31"
  },
  "/naf-naf-grill-deals": {
-  "hash": "0ae9a2d98489",
+  "hash": "7d37db592e63",
   "lastmod": "2026-12-31"
  },
  "/kura-sushi-deals": {
-  "hash": "a90271da824a",
+  "hash": "9daf5cf50b06",
   "lastmod": "2026-12-31"
  },
  "/pokeworks-deals": {
-  "hash": "9ba67884fc94",
+  "hash": "77b9b4441224",
   "lastmod": "2026-12-31"
  },
  "/sarku-japan-deals": {
-  "hash": "511a39db4ac1",
+  "hash": "66c86d73eb57",
   "lastmod": "2026-12-31"
  },
  "/safeway-deals": {
-  "hash": "066cd369bbe7",
+  "hash": "3fce5782c210",
   "lastmod": "2026-12-31"
  },
  "/harris-teeter-deals": {
-  "hash": "62c9a469f737",
+  "hash": "1406330d9958",
   "lastmod": "2026-12-31"
  },
  "/kroger-deals": {
-  "hash": "6831c3ca6179",
+  "hash": "60199a2115c0",
   "lastmod": "2026-12-31"
  },
  "/sprouts-deals": {
-  "hash": "35296fca7c01",
+  "hash": "33bbcaa9fe2f",
   "lastmod": "2026-12-31"
  },
  "/publix-deals": {
-  "hash": "55022dda9c8c",
+  "hash": "b5dcdae3889a",
   "lastmod": "2026-12-31"
  },
  "/heb-deals": {
-  "hash": "5742836d1f47",
+  "hash": "7ffd9dd6f9c9",
   "lastmod": "2026-12-31"
  },
  "/hy-vee-deals": {
-  "hash": "b6004a8572fc",
+  "hash": "50032f787bf3",
   "lastmod": "2026-12-31"
  },
  "/shoprite-deals": {
-  "hash": "e13947486a19",
+  "hash": "f57643781396",
   "lastmod": "2026-12-31"
  },
  "/meijer-deals": {
-  "hash": "0a89250313bc",
+  "hash": "5a9c6f81dc5c",
   "lastmod": "2026-12-31"
  },
  "/cheap-healthy-meals": {
-  "hash": "c6d8925930f9",
+  "hash": "8eb1cfd42629",
   "lastmod": "2026-12-31"
  },
  "/food-deals-by-day": {
-  "hash": "85b9c031b60b",
+  "hash": "8a0083ae4e9d",
   "lastmod": "2026-12-31"
  },
  "/healthy-food-deals-report": {
-  "hash": "a2015323a2e9",
-  "lastmod": "2026-12-21"
+  "hash": "415278e68e9c",
+  "lastmod": "2026-12-31"
  },
  "/publix-5-sushi-wednesday": {
-  "hash": "6f729db2b70b",
+  "hash": "a024fcf2537b",
   "lastmod": "2026-12-31"
  },
  "/sprouts-sushi-wednesday": {
-  "hash": "30bd403b41f9",
+  "hash": "a4a05d1f51f6",
   "lastmod": "2026-12-31"
  },
  "/kroger-sushi-wednesday": {
-  "hash": "bcd843f12c7c",
+  "hash": "5521584a2b6c",
   "lastmod": "2026-12-31"
  },
  "/safeway-5-friday-sushi": {
-  "hash": "47c6d36ca2f5",
+  "hash": "58a0fb035d62",
   "lastmod": "2026-12-31"
  },
  "/harris-teeter-5-sushi-friday": {
-  "hash": "bb87cf231361",
+  "hash": "9314035e348c",
   "lastmod": "2026-12-31"
  },
  "/panera-4-99-mix-and-match": {
-  "hash": "00b52b8d86b6",
+  "hash": "d25c982b78fe",
   "lastmod": "2026-12-31"
  },
  "/heb-sushi-wednesday": {
-  "hash": "d21f9d4a8d17",
+  "hash": "73ba0defa41d",
   "lastmod": "2026-12-31"
  },
  "/hy-vee-sushi-wednesday": {
-  "hash": "aa96fc1592b3",
+  "hash": "2beca1eaf6dc",
   "lastmod": "2026-12-31"
  },
  "/shoprite-sushi-wednesday": {
-  "hash": "453e9e4a3c43",
+  "hash": "dd40a7769ca8",
   "lastmod": "2026-12-31"
  },
  "/meijer-sushi-wednesday": {
-  "hash": "0626f7b73795",
+  "hash": "497700da49de",
   "lastmod": "2026-12-31"
  },
  "/publix-sub-of-the-week": {
-  "hash": "341f71930136",
+  "hash": "48fc2b576b08",
   "lastmod": "2026-12-31"
  },
  "/hannaford-sushi-wednesday": {
-  "hash": "9225e4e77d7e",
+  "hash": "7dbc7070a2d8",
   "lastmod": "2026-12-31"
  },
  "/dierbergs-sushi-tuesday": {
-  "hash": "c484d8e54aca",
+  "hash": "74e1f9324815",
   "lastmod": "2026-12-31"
  },
  "/whole-foods-sushi-friday": {
-  "hash": "af6610a8c94d",
+  "hash": "c1361e24a5d8",
   "lastmod": "2026-12-31"
  },
  "/smoothie-king-free-upsize-friday": {
-  "hash": "09710223e995",
+  "hash": "1737664a9c1f",
   "lastmod": "2026-12-31"
  },
  "/wegmans-sushi-prices": {
-  "hash": "fce1481406ae",
+  "hash": "65c1b205d14f",
   "lastmod": "2026-12-31"
  },
  "/rotisserie-chicken-prices": {
-  "hash": "bcdccaa633c1",
+  "hash": "c6aaa3785e47",
   "lastmod": "2026-12-31"
  },
  "/cheap-japanese-food": {
-  "hash": "9098979a98a5",
+  "hash": "1c6dc1e32b91",
   "lastmod": "2026-12-31"
  },
  "/free-food-today": {
-  "hash": "9b4016f590ea",
+  "hash": "be1d05b54fcd",
   "lastmod": "2026-12-31"
  },
  "/nandos-deals": {
-  "hash": "2a62364d0a36",
+  "hash": "3051265cbc30",
   "lastmod": "2026-12-31"
  },
  "/district-taco-deals": {
-  "hash": "2da60f057dca",
+  "hash": "5fff1039b677",
   "lastmod": "2026-12-31"
  },
  "/target-deals": {
-  "hash": "dc5294d60927",
+  "hash": "28655e478bfd",
   "lastmod": "2026-12-31"
  },
  "/aldi-deals": {
-  "hash": "fac4a98ffb87",
+  "hash": "3030d6677688",
   "lastmod": "2026-12-31"
  },
  "/moes-deals": {
-  "hash": "7f85b270f00d",
+  "hash": "5cc4eb40722f",
   "lastmod": "2026-12-31"
  },
  "/app": {
-  "hash": "0cf1d57f0055",
-  "lastmod": "2026-12-21"
+  "hash": "75880f830e4a",
+  "lastmod": "2026-12-31"
  },
  "/press": {
   "hash": "bfc5020b9d2b",
   "lastmod": "2026-12-31"
  },
  "/cava-rewards": {
-  "hash": "f284c57a6658",
+  "hash": "72e2865b4808",
   "lastmod": "2026-12-31"
  },
  "/sweetgreen-rewards": {
-  "hash": "2468d8d48e14",
+  "hash": "5c32a44b79fe",
   "lastmod": "2026-12-31"
  },
  "/tropical-smoothie-rewards": {
-  "hash": "3a9fb95ea16f",
+  "hash": "abc48d09c043",
   "lastmod": "2026-12-31"
  },
  "/holiday-gift-card-bonuses": {
-  "hash": "01c6a099b52d",
+  "hash": "5130e8a962e3",
   "lastmod": "2026-12-31"
  },
  "/albertsons-5-friday": {
-  "hash": "1a2c1f204364",
+  "hash": "ec544e8baa89",
   "lastmod": "2026-12-31"
  },
  "/food-lion-sushi-wednesday": {
-  "hash": "fa9ba91281b7",
+  "hash": "f07d5c939a30",
   "lastmod": "2026-12-31"
  },
  "/starbucks-rewards": {
-  "hash": "1640ecbadbe1",
+  "hash": "421151562111",
   "lastmod": "2026-12-31"
  },
  "/chick-fil-a-one-rewards": {
-  "hash": "7e2c27c3e007",
+  "hash": "3586bb7a1b2e",
   "lastmod": "2026-12-31"
  },
  "/panera-mypanera-rewards": {
-  "hash": "ab51d3f8472b",
+  "hash": "d141ae30afe4",
   "lastmod": "2026-12-31"
  },
  "/chipotle-rewards": {
-  "hash": "86f73aa7b1f0",
+  "hash": "d9d6829d7b60",
   "lastmod": "2026-12-31"
  },
  "/subway-rewards": {
-  "hash": "34cf0a1d2556",
+  "hash": "fcbc47f253c6",
   "lastmod": "2026-12-31"
  },
  "/potbelly-perks": {
-  "hash": "2305714f4efa",
+  "hash": "2dd628b89dbb",
   "lastmod": "2026-12-31"
  },
  "/qdoba-rewards": {
-  "hash": "a2be96a9772a",
+  "hash": "b873edb42619",
   "lastmod": "2026-12-31"
  },
  "/noodles-rewards": {
-  "hash": "4dec94d2246b",
+  "hash": "4f770e9015d0",
   "lastmod": "2026-12-31"
  },
  "/pollo-campero-deals": {
-  "hash": "4b0b4ca21bba",
+  "hash": "246adfca22fc",
   "lastmod": "2026-12-31"
  },
  "/jersey-mikes-deals": {
-  "hash": "2838d0400f75",
+  "hash": "4898218b307f",
   "lastmod": "2026-12-31"
  },
  "/kids-eat-free-healthy-restaurants": {
-  "hash": "b9733275ee31",
+  "hash": "90e5dc598f1e",
   "lastmod": "2026-12-31"
  },
  "/fresh-market-7-dollar-meals": {
-  "hash": "16400568d150",
+  "hash": "e08057e754a3",
   "lastmod": "2026-12-31"
  },
  "/reston-lunch-specials": {
-  "hash": "ad2a4726fedf",
+  "hash": "f02e54ce5450",
   "lastmod": "2026-12-31"
  },
  "/taco-tuesday-deals": {
-  "hash": "39a9b9ad6e15",
+  "hash": "aa8f1996adb1",
   "lastmod": "2026-12-31"
  },
  "/yoshinoya-coupons": {
-  "hash": "856fea3184a5",
+  "hash": "54616634ca91",
+  "lastmod": "2026-12-31"
+ },
+ "/jamba-rewards": {
+  "hash": "a3b9213731a2",
   "lastmod": "2026-12-31"
  }
 }

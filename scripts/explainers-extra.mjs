@@ -75,7 +75,7 @@ export const EXTRA_EXPLAINERS = [
     h1: "Albertsons $5 Friday",
     desc: "Albertsons Companies banners (Vons, Pavilions, Safeway, Tom Thumb, Randalls, Albertsons) run $5 Friday: a Friday-only list of $5 items that regularly includes a $5 Zenshi sushi pack. Which banners show it, what the free for U account does, and where the list posts.",
     answer: "On Fridays, Albertsons Companies stores that run <strong>$5 Friday</strong> sell a short list of items at $5 for that day, and sushi is the prepared-food regular: the shopping sites for Vons, Pavilions, Safeway, Tom Thumb, Randalls and Albertsons all list a <strong>Zenshi 10-piece sushi pack at $5</strong>, in store only and available after 11 a.m., and Vons lists a <strong>\"Pada Sushi Chef 5 Dollar Friday\"</strong> item outright. The list appears in each banner's weekly ad and app. <strong>for U</strong> is one free loyalty account that works at every banner, and the ad's member prices need it.",
-    facts: [["Day", "Fridays, in store, while supplies last; the $5 sushi packs are available after 11 a.m."], ["Price", "$5 for the Zenshi 10-piece promo pack (Zenshi specialty rolls list at $8.99 to $9.99 on albertsons.com)"], ["What", "Select sushi (Zenshi 10-piece promo pack; at Vons also a Pada Sushi Chef $5 Friday item) plus whatever else is on that week's $5 Friday list"], ["Where", "Confirmed on the shopping sites of Vons, Pavilions, Safeway, Tom Thumb, Randalls and Albertsons; not confirmed for Jewel-Osco, ACME or Shaw's"], ["What you need", "A free for U account for the ad's member prices: no purchase is required to join, and the same account works at every Albertsons Companies banner"], ["Checked", "October 19, 2026, against the banners' own product listings, the for U FAQ and terms, and each banner's weekly ad page"]],
+    facts: [["Day", "Fridays, in store, while supplies last; the $5 sushi packs are available after 11 a.m."], ["Price", "$5 for the Zenshi 10-piece promo pack (Zenshi specialty rolls list at $8.99 to $9.99 on albertsons.com)"], ["What", "Select sushi (Zenshi 10-piece promo pack; at Vons also a Pada Sushi Chef $5 Friday item) plus whatever else is on that week's $5 Friday list"], ["Where", "In the ads for Friday, January 1, 2027: Vons and Albertsons in Southern California, select stores. The ads checked for Pavilions, Tom Thumb, Randalls, and Albertsons in Dallas, Boise and Phoenix had no $5 sushi that week"], ["What you need", "A free for U account for the ad's member prices: no purchase is required to join, and the same account works at every Albertsons Companies banner"], ["Checked", "Weekly ads read December 31, 2026; product listings and for U terms October 19, 2026"]],
     faq: [["Which stores run $5 Friday?", "DailyBite found the $5 sushi promo pack listed on the shopping sites of Vons, Pavilions, Safeway, Tom Thumb, Randalls and Albertsons, and Vons names a $5 Friday sushi item directly. Jewel-Osco, ACME and Shaw's belong to the same company and the same for U program, but their sites showed no $5 Friday item when checked, so treat those as unconfirmed."],
       ["Do I need a for U account?", "For the ad's member prices, yes. for U is free, no purchase is required to join, and one account covers Albertsons, Safeway, Vons, Pavilions, Tom Thumb, Randalls, Jewel-Osco, ACME, Shaw's, Star Market, Carrs, Andronico's, Kings and Balducci's. Sign up in the app or at the register with a phone number."],
       ["Is the sushi $5 every Friday?", "The $5 promo pack is a standing item on the shopping sites, but each week's $5 Friday list is set by the division and published in the weekly ad. Check the ad or the app's deals section before you go."],
@@ -102,7 +102,7 @@ export const EXTRA_EXPLAINERS = [
     "title": "Starbucks Rewards: Stars per Dollar and Redemptions (2026)",
     "h1": "Starbucks Rewards, Explained",
     "desc": "Since March 10, 2026, Starbucks Rewards pays Stars by status, not payment method: Green 1 Star per $1, Gold 1.2, Reserve 1.7. What 25, 60, 100, 200, 300 and 400 Stars buy, when Green Stars expire, how the birthday reward works, and how to earn at the counter.",
-    "answer": "Starbucks Rewards is Starbucks' free loyalty program, reworked on <strong>March 10, 2026</strong>. Earning now depends on your status level, not how you pay: <strong>Green</strong> members earn <strong>1 Star per $1</strong>, <strong>Gold</strong> (500 Stars in 12 months) earns 1.2 and <strong>Reserve</strong> (2,500 Stars) earns 1.7, whether you pay with a Starbucks Card, cash, credit or debit. Stars are spent in fixed tiers: 25 for a drink customization, 60 for $2 off, <strong>100 for brewed coffee, tea, a bakery item or a packaged snack</strong>, <strong>200 for a handcrafted drink or hot breakfast item</strong>, 300 for a packaged sandwich, salad or protein box, and 400 for select merchandise. Green Stars expire six months after the month they were earned; Gold and Reserve Stars do not expire while you keep status. Members get one free birthday treat a year if they joined at least 7 days before their birthday and made a Star-earning purchase that year.",
+    "answer": "Starbucks Rewards is Starbucks' free loyalty program, reworked on <strong>March 10, 2026</strong>. Earning now depends on your status level, not how you pay: <strong>Green</strong> members earn <strong>1 Star per $1</strong>, <strong>Gold</strong> (500 Stars in 12 months) earns 1.2 and <strong>Reserve</strong> (2,500 Stars) earns 1.7, whether you pay with a Starbucks Card, cash, credit or debit. Stars are spent in fixed tiers: 25 for $1 off a drink customization, 60 for $2 off, <strong>100 for brewed coffee, tea, a bakery item or a packaged snack</strong>, <strong>200 for a handcrafted drink or hot breakfast item</strong>, 300 for a packaged sandwich, salad or protein box, and 400 for select merchandise. Green Stars expire six months after the month they were earned; Gold and Reserve Stars do not expire while you keep status. Members get one free birthday treat a year if they joined at least 7 days before their birthday and made a Star-earning purchase that year.",
     "facts": [
       [
         "Earning rate",
@@ -114,7 +114,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Redemption tiers",
-        "25: a drink customization such as an espresso shot or syrup (not a standalone drink). 60: $2 off a qualifying item. 100: hot or iced brewed coffee or tea, bakery item or packaged snack, up to $6. 200: handcrafted beverage or hot breakfast item, up to $10. 300: packaged sandwich, salad, protein box or packaged coffee, up to $16. 400: select merchandise or packaged Starbucks Reserve coffee, up to $20 (all pre-tax)"
+        "25: $1 off a drink customization such as an espresso shot or syrup (not a standalone drink). 60: $2 off a qualifying item. 100: hot or iced brewed coffee or tea, bakery item or packaged snack, up to $6. 200: handcrafted beverage or hot breakfast item, up to $10. 300: packaged sandwich, salad, protein box or packaged coffee, up to $16. 400: select merchandise or packaged Starbucks Reserve coffee, up to $20 (all pre-tax)"
       ],
       [
         "Bonus Stars for reloads",
@@ -167,7 +167,7 @@ export const EXTRA_EXPLAINERS = [
         "A perk added in the March 2026 refresh: on one Monday a month that Starbucks designates, members get one free beverage customization worth up to $2 pre-tax, selected as a coupon at checkout or mentioned to the barista. It cannot be combined with other Rewards or offers."
       ]
     ],
-    "more": "<p>The March 2026 refresh dropped the old 50- and 150-Star tiers, added a 60-Star $2-off option and tied earning to status instead of payment method, so preloading a Starbucks Card no longer doubles your Stars. Starting levels in March 2026 were set from 2025 activity; after that, levels run on a rolling 12-month window. The 100-Star tier (brewed coffee, tea, a bakery item or a packaged snack) is the fastest way to turn Stars into something, and Double Star Days are the fastest way to earn them. For today's verified Starbucks offers and app promos, see the <a href=\"/starbucks-deals\" style=\"color:var(--accent2)\">Starbucks page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-10-20): <a href=\"https://www.starbucks.com/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">starbucks.com/rewards</a> &middot; <a href=\"https://www.starbucks.com/rewards/terms/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">starbucks.com/rewards/terms</a> &middot; <a href=\"https://about.starbucks.com/starbucks-rewards-faq/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">about.starbucks.com/starbucks-rewards-faq</a> &middot; <a href=\"https://about.starbucks.com/press/2026/starbucks-unveils-reimagined-loyalty-program-to-deliver-more-meaningful-value-personalization-and-engagement-to-members/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">about.starbucks.com/press/2026</a> &middot; <a href=\"https://about.starbucks.com/press/2026/reimagined-starbucks-rewards-loyalty-program-launches-with-new-member-benefits/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">about.starbucks.com/press/2026</a> &middot; <a href=\"https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Unveils-Reimagined-Loyalty-Program-to-Deliver-More-Meaningful-Value-Personalization-and-Engagement-for-Members/default.aspx\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">investor.starbucks.com/news</a>.</p>"
+    "more": "<p>The March 2026 refresh dropped the old 50- and 150-Star tiers, added a 60-Star $2-off option and tied earning to status instead of payment method, so preloading a Starbucks Card no longer doubles your Stars. Starting levels in March 2026 were set from 2025 activity; after that, levels run on a rolling 12-month window. The 100-Star tier (brewed coffee, tea, a bakery item or a packaged snack) is the fastest way to turn Stars into something, and Double Star Days are the fastest way to earn them. For today's verified Starbucks offers and app promos, see the <a href=\"/starbucks-deals\" style=\"color:var(--accent2)\">Starbucks page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-31): <a href=\"https://www.starbucks.com/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">starbucks.com/rewards</a> &middot; <a href=\"https://www.starbucks.com/rewards/terms/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">starbucks.com/rewards/terms</a> &middot; <a href=\"https://about.starbucks.com/starbucks-rewards-faq/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">about.starbucks.com/starbucks-rewards-faq</a> &middot; <a href=\"https://about.starbucks.com/press/2026/starbucks-unveils-reimagined-loyalty-program-to-deliver-more-meaningful-value-personalization-and-engagement-to-members/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">about.starbucks.com/press/2026</a> &middot; <a href=\"https://about.starbucks.com/press/2026/reimagined-starbucks-rewards-loyalty-program-launches-with-new-member-benefits/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">about.starbucks.com/press/2026</a> &middot; <a href=\"https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Unveils-Reimagined-Loyalty-Program-to-Deliver-More-Meaningful-Value-Personalization-and-Engagement-for-Members/default.aspx\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">investor.starbucks.com/news</a>.</p>"
   },
   {
     "slug": "chick-fil-a-one-rewards",
@@ -246,7 +246,7 @@ export const EXTRA_EXPLAINERS = [
         "Not if you order on their apps or sites. Chick-fil-A's FAQ says orders started on third-party platforms, DoorDash included, are not eligible for points or rewards. Delivery ordered inside the Chick-fil-A app does earn, even when the app hands the order to DoorDash."
       ]
     ],
-    "more": "<p>The rule that sets Chick-fil-A One apart is that points never expire, so an occasional customer can bank 200-point rewards with no deadline; the clock is on the tier side, where the count restarts every January 1. Signature members also get the perks Chick-fil-A lists on its program page, including gifting rewards to friends and family and a free Backstage Tour at the Home Office for up to five guests. One housekeeping change: the minimum age to join rose from 13 to 18 on March 23, 2026. For today's verified Chick-fil-A offers and app promos, see the <a href=\"/chick-fil-a-deals\" style=\"color:var(--accent2)\">Chick-fil-A page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-10-20): <a href=\"https://www.chick-fil-a.com/one\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/one</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/benefits-and-tiers/what-are-the-chick-fil-a-one-membership-tiers\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/benefits-and-tiers/once-i-receive-status-as-a-chick-fil-a-one-silver-red-or-signature-member-how-long-does-it-last\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/benefits-and-tiers/do-chick-fil-a-one-reward-points-expire-at-the-end-of-the-year\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/do-chick-fil-a-one-points-expire\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/how-do-i-receive-points-towards-rewards-of-my-choice\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/can-i-receive-points-in-the-drive-thru\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/can-i-receive-chick-fil-a-one-points-by-placing-an-order-through-a-third-party-delivery-platform\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/ordering-and-payment/missed-transactions/can-i-receive-points-for-my-purchase-if-i-forgot-to-scan\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/creating-and-managing-your-account/what-is-the-birthday-reward-for-each-membership-tier\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/creating-and-managing-your-account/how-long-can-i-use-the-birthday-reward\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/what-are-chick-fil-a-one-rewards-and-how-do-i-redeem-them\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/creating-and-managing-your-account/i-received-a-notification-that-chick-fil-a-has-made-updates-to-their-terms-conditions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a>.</p>"
+    "more": "<p>The rule that sets Chick-fil-A One apart is that points never expire, so an occasional customer can bank 200-point rewards with no deadline; the clock is on the tier side, where the count restarts every January 1. Higher tiers add perks: Silver members can gift rewards to friends and family, Red adds a free Backstage Tour at the Home Office, and Signature adds rewards only that tier can get. One housekeeping change: the minimum age to join rose from 13 to 18 on March 23, 2026. For today's verified Chick-fil-A offers and app promos, see the <a href=\"/chick-fil-a-deals\" style=\"color:var(--accent2)\">Chick-fil-A page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-31): <a href=\"https://www.chick-fil-a.com/one\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/one</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/benefits-and-tiers/what-are-the-chick-fil-a-one-membership-tiers\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/benefits-and-tiers/once-i-receive-status-as-a-chick-fil-a-one-silver-red-or-signature-member-how-long-does-it-last\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/benefits-and-tiers/do-chick-fil-a-one-reward-points-expire-at-the-end-of-the-year\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/do-chick-fil-a-one-points-expire\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/how-do-i-receive-points-towards-rewards-of-my-choice\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/can-i-receive-points-in-the-drive-thru\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/can-i-receive-chick-fil-a-one-points-by-placing-an-order-through-a-third-party-delivery-platform\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/ordering-and-payment/missed-transactions/can-i-receive-points-for-my-purchase-if-i-forgot-to-scan\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/creating-and-managing-your-account/what-is-the-birthday-reward-for-each-membership-tier\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/creating-and-managing-your-account/how-long-can-i-use-the-birthday-reward\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/what-are-chick-fil-a-one-rewards-and-how-do-i-redeem-them\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a> &middot; <a href=\"https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/creating-and-managing-your-account/i-received-a-notification-that-chick-fil-a-has-made-updates-to-their-terms-conditions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chick-fil-a.com/customer-support</a>.</p>"
   },
   {
     "slug": "panera-mypanera-rewards",
@@ -256,7 +256,7 @@ export const EXTRA_EXPLAINERS = [
     "title": "MyPanera Rewards: How the Points Program Works (2026)",
     "h1": "MyPanera Rewards, Explained",
     "desc": "MyPanera switched from visit-based surprise rewards to points in August 2026: 10 points per $1, a free bagel or mini bakery treat at 250 points, a full entree at 2,000. How to earn in cafe (your phone number) and online, the free birthday bakery treat, the MyPanera+ tier at $300 a year, 180-day point expiry, and what the paid Sip Club is.",
-    "answer": "MyPanera is Panera's free loyalty program, and it changed in <strong>August 2026</strong>: instead of surprise rewards unlocked by counting visits, members now earn <strong>10 points per $1</strong> of food and beverage subtotal and spend them on menu items of their choice, from <strong>250 points for a bagel or mini bakery treat</strong> up to <strong>2,000 points for a full entree</strong>. In the cafe you earn by giving the cashier the phone number on your account; online, in the app or at a kiosk you earn by ordering while signed in. Every member with a birthday on file gets a <strong>free individual bakery treat</strong> for their birthday, and members who spend $300 in a calendar year reach <strong>MyPanera+</strong>, which upgrades that to a free You Pick Two. Points expire after 180 days without a purchase or redemption. The Unlimited Sip Club is a separate paid subscription for self-serve drinks and is not needed to earn or redeem points.",
+    "answer": "MyPanera is Panera's free loyalty program, and it changed in <strong>August 2026</strong>: instead of surprise rewards unlocked by counting visits, members now earn <strong>10 points per $1</strong> of food and beverage subtotal and spend them on menu items of their choice, from <strong>250 points for a bagel or mini bakery treat</strong> up to <strong>2,000 points for a full entree</strong>. In the cafe you earn by giving the cashier the phone number on your account; online, in the app or at a kiosk you earn by ordering while signed in. Every member with a birthday on file gets a <strong>free individual bakery treat</strong> for their birthday, and members who spend $300 in a calendar year reach <strong>MyPanera+</strong>, which upgrades that to a free You Pick Two. Points expire after 180 days without a purchase or redemption. The Sip Club is a separate paid drink subscription, now capped at 30 drinks a month, and you don't need it to earn or redeem points.",
     "facts": [
       [
         "Earning rate",
@@ -288,7 +288,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Sip Club",
-        "Unlimited Sip Club is a paid add-on, $14.99 a month plus tax or $119.99 a year plus tax (terms effective April 15, 2026), for one self-serve beverage every two hours with free refills; the subscription fee earns no points"
+        "MyPanera+ Sip Club is a paid add-on, $14.99 a month plus tax or $119.99 a year plus tax. Since August 19, 2026 it is capped at 30 drinks per 30-day period, one every two hours. The fee earns no points"
       ],
       [
         "Verified",
@@ -321,15 +321,15 @@ export const EXTRA_EXPLAINERS = [
         "Yes, after 180 days without activity. Panera's terms define activity as a purchase linked to your account, a points redemption or a Sip Club beverage redemption; any one of those restarts the 180 days for the whole balance. Individual rewards, including the birthday reward, carry their own shorter expiration dates."
       ],
       [
-        "What is the Unlimited Sip Club, and do I need it?",
-        "It is Panera's paid beverage subscription, $14.99 a month plus tax or $119.99 a year, for one self-serve drink (drip coffee, iced coffee, hot or iced tea, lemonade or fountain soda) every two hours with free refills at participating cafes. It is optional: MyPanera points, rewards and the birthday treat work the same without it, and the subscription fee itself earns no points."
+        "What is the Panera Sip Club, and is it still unlimited?",
+        "It is Panera's paid drink subscription, now called MyPanera+ Sip Club, at $14.99 a month plus tax or $119.99 a year. It is no longer unlimited: since August 19, 2026 it covers up to 30 drinks per 30-day period, one every two hours. Drip coffee, cafe blend iced coffee, hot tea, fountain soda and some bubbler drinks count. It is optional: MyPanera points, rewards and the birthday treat work the same without it, and the subscription fee itself earns no points."
       ],
       [
         "Is there a sign-up offer?",
         "Panera's terms describe a one-time 500-point welcome offer for new members who make a qualifying purchase within 14 days of joining; it is a welcome offer, not an ongoing deal."
       ]
     ],
-    "more": "<p>Panera's switch to points puts MyPanera in line with most chain programs and makes the math visible: at 10 points per $1, the 250-point bagel is about $25 of spending and the 2,000-point entree about $200. The phone-number habit matters more than it used to, because the terms say orders checked out without account information earn nothing and retroactive credit stops at 30 days. For today's verified Panera offers see the <a href=\"/panera-deals\" style=\"color:var(--accent2)\">Panera page</a>; for the everyday value menu see <a href=\"/panera-4-99-mix-and-match\" style=\"color:var(--accent2)\">Panera's $4.99 Mix &amp; Match</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-10-20): <a href=\"https://www.panerabread.com/en-us/press/press-room/panera-unveils-all-new-points-based-mypanera-rewards-program.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/press</a> &middot; <a href=\"https://www.panerabread.com/en-us/legal/terms-of-use.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/legal/terms-of-use</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/meet-mypanera.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/mypanera</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/subscription.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/mypanera/subscription</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/subscription/terms-and-conditions.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/mypanera/subscription/terms-and-conditions</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/subscription/faqs.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/mypanera/subscription/faqs</a> &middot; <a href=\"https://www.panerabread.com/en-us/catering/catering-rewards-faq.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/catering</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/points/frequently-asked-questions.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com (MyPanera points FAQ)</a>.</p>"
+    "more": "<p>Panera's switch to points puts MyPanera in line with most chain programs and makes the math visible: at 10 points per $1, the 250-point bagel is about $25 of spending and the 2,000-point entree about $200. The phone-number habit matters more than it used to, because the terms say orders checked out without account information earn nothing and retroactive credit stops at 30 days. For today's verified Panera offers see the <a href=\"/panera-deals\" style=\"color:var(--accent2)\">Panera page</a>; for the everyday value menu see <a href=\"/panera-4-99-mix-and-match\" style=\"color:var(--accent2)\">Panera's $4.99 Mix &amp; Match</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-31): <a href=\"https://www.panerabread.com/en-us/press/press-room/panera-unveils-all-new-points-based-mypanera-rewards-program.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/press</a> &middot; <a href=\"https://www.panerabread.com/en-us/legal/terms-of-use.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/legal/terms-of-use</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/meet-mypanera.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/mypanera</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/subscription.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/mypanera/subscription</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/subscription/terms-and-conditions.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/mypanera/subscription/terms-and-conditions</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/subscription/faqs.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/mypanera/subscription/faqs</a> &middot; <a href=\"https://www.panerabread.com/en-us/catering/catering-rewards-faq.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com/en-us/catering</a> &middot; <a href=\"https://www.panerabread.com/en-us/mypanera/points/frequently-asked-questions.html\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">panerabread.com (MyPanera points FAQ)</a>.</p>"
   },
   {
     "slug": "chipotle-rewards",
@@ -339,7 +339,7 @@ export const EXTRA_EXPLAINERS = [
     "title": "Chipotle Rewards: Points per Dollar and Free Entree Cost (2026)",
     "h1": "Chipotle Rewards, Explained",
     "desc": "Chipotle Rewards is free and pays 10 points per $1 in the restaurant, in the app or on chipotle.com. A free entrée costs 1,625 points in the Rewards Exchange, points stay alive with one purchase a year, and the birthday reward is your pick of guac, queso, chips or a drink. What earns, what doesn't, and how Extras work.",
-    "answer": "Chipotle Rewards is Chipotle's free loyalty program. Members earn <strong>10 points per $1</strong> on qualifying purchases in the restaurant, in the Chipotle app or on chipotle.com (college students verified through Chipotle U earn 12). Points are spent in the <strong>Rewards Exchange</strong>, where a <strong>free entrée costs 1,625 points</strong> and smaller items cost less: 350 for chips and salsa, 400 for a side of guac or a fountain drink. Since the April 2026 relaunch, points stay active as long as you make <strong>one qualifying purchase a year</strong>; the terms put the cutoff at 365 days of inactivity. On your birthday you pick a free guac, queso, chips or fountain drink, and <strong>Extras</strong> challenges add bonus points and badges. Points come only from purchases made while scanned or logged in to your account, and Chipotle's rewards are not valid on third-party delivery orders.",
+    "answer": "Chipotle Rewards is Chipotle's free loyalty program. Members earn <strong>10 points per $1</strong> on qualifying purchases in the restaurant, in the Chipotle app or on chipotle.com (college students verified through Chipotle U earn 12). Points are spent in the <strong>Rewards Exchange</strong>, where a <strong>free entrée costs 1,625 points</strong> and smaller items cost less: 350 for chips, 400 for a fountain drink, 500 for guac. Since the April 2026 relaunch, points stay active as long as you make <strong>one qualifying purchase a year</strong>; the terms put the cutoff at 365 days of inactivity. On your birthday you pick a free guac, queso, chips or fountain drink, and <strong>Extras</strong> challenges add bonus points and badges. Points come only from purchases made while scanned or logged in to your account, and Chipotle's rewards are not valid on third-party delivery orders.",
     "facts": [
       [
         "Earning rate",
@@ -347,7 +347,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Rewards Exchange",
-        "1,625 points: free entrée (Chipotle's own example is a free quesadilla). 400 points: side of guac or a fountain drink. 350 points: chips and salsa. The April 2026 refresh added lower point thresholds, a 50%-off-an-entrée reward and group Build Your Own options; current prices are in the app"
+        "85 points: side tortilla. 350: chips. 400: fountain drink. 500: guac. 700: double protein. 815: 50% off an entrée. 1,625: entrée. 1,775: entrée and chips"
       ],
       [
         "Expiry",
@@ -400,82 +400,157 @@ export const EXTRA_EXPLAINERS = [
         "Chipotle's terms describe a one-time free chips and guac for new members, redeemable with a purchase of $5 or more within 7 days of being added to the account. Separately, Chipotle committed in April 2026 to monthly free-food drops for members (the Freepotle program), each with a $5 minimum purchase."
       ]
     ],
-    "more": "<p>Chipotle relaunched the program as \"Rewards on Repeat\" on April 13, 2026: longer point life, a cheaper Rewards Exchange and monthly Freepotle drops. The practical rule is unchanged: scan or log in on every order, since guest checkouts and third-party apps leave points on the table, and watch the 60-day clock on anything you redeem. For today's verified Chipotle offers and app promos, see the <a href=\"/chipotle-deals\" style=\"color:var(--accent2)\">Chipotle page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-10-20): <a href=\"https://www.chipotle.com/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/rewards</a> &middot; <a href=\"https://www.chipotle.com/rewards-terms\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/rewards-terms</a> &middot; <a href=\"https://newsroom.chipotle.com/2026-04-13-CHIPOTLE-RELAUNCHES-REWARDS-WITH-REWARDS-ON-REPEAT,-DELIVERING-MORE-VALUE-WITHOUT-TRADE-OFFS\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">newsroom.chipotle.com</a> &middot; <a href=\"https://newsroom.chipotle.com/2026-05-28-CHIPOTLES-SUMMER-OF-EXTRAS-RETURNS,-WITH-STREAK-BASED-REWARDS-AND-LOCAL-RANKINGS-TO-GAMIFY-THE-REWARDS-EXPERIENCE\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">newsroom.chipotle.com</a> &middot; <a href=\"https://www.chipotle.com/summer-of-extras-terms\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/summer-of-extras-terms</a> &middot; <a href=\"https://www.chipotle.com/national-quesadilla-day\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/national-quesadilla-day</a> &middot; <a href=\"https://www.chipotle.com/chipotle-u-rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/chipotle-u-rewards</a> &middot; <a href=\"https://www.chipotle.com/free-chips-guac\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/free-chips-guac</a>.</p>"
+    "more": "<p>Chipotle relaunched the program as \"Rewards on Repeat\" on April 13, 2026: longer point life, a cheaper Rewards Exchange and monthly Freepotle drops. The practical rule is unchanged: scan or log in on every order, since guest checkouts and third-party apps leave points on the table, and watch the 60-day clock on anything you redeem. For today's verified Chipotle offers and app promos, see the <a href=\"/chipotle-deals\" style=\"color:var(--accent2)\">Chipotle page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-31): <a href=\"https://www.chipotle.com/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/rewards</a> &middot; <a href=\"https://www.chipotle.com/rewards-terms\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/rewards-terms</a> &middot; <a href=\"https://newsroom.chipotle.com/2026-04-13-CHIPOTLE-RELAUNCHES-REWARDS-WITH-REWARDS-ON-REPEAT,-DELIVERING-MORE-VALUE-WITHOUT-TRADE-OFFS\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">newsroom.chipotle.com</a> &middot; <a href=\"https://newsroom.chipotle.com/2026-05-28-CHIPOTLES-SUMMER-OF-EXTRAS-RETURNS,-WITH-STREAK-BASED-REWARDS-AND-LOCAL-RANKINGS-TO-GAMIFY-THE-REWARDS-EXPERIENCE\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">newsroom.chipotle.com</a> &middot; <a href=\"https://www.chipotle.com/summer-of-extras-terms\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/summer-of-extras-terms</a> &middot; <a href=\"https://www.chipotle.com/national-quesadilla-day\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/national-quesadilla-day</a> &middot; <a href=\"https://www.chipotle.com/chipotle-u-rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/chipotle-u-rewards</a> &middot; <a href=\"https://www.chipotle.com/free-chips-guac\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">chipotle.com/free-chips-guac</a>.</p>"
   },
   {
     "slug": "subway-rewards",
     "brand": "Subway",
     "chainSlug": "subway-deals",
     "day": null,
-    "title": "Subway Sub Club: Points, $2 Subway Cash, Free Footlong (2026)",
-    "h1": "Subway Sub Club (formerly MVP Rewards), Explained",
-    "desc": "Subway's U.S. loyalty program is now Sub Club, launched December 2025: 10 points per $1, 400 points = $2 Subway Cash, 250 points for joining and every fourth footlong free. How it differs from the Pro, Captain and All-Star tiers of MVP Rewards, what doesn't earn, and when points expire.",
-    "answer": "Subway's U.S. loyalty program is <strong>Sub Club</strong>, which launched in December 2025 and has replaced MVP Rewards on subway.com. Members earn <strong>10 points per $1</strong> on eligible purchases, and <strong>400 points converts to $2 in Subway Cash</strong> to spend on a later order; new members get 250 bonus points for joining. The headline perk is that <strong>every fourth footlong is free</strong>, with the free footlong landing in your account within 24 hours. Points expire after <strong>six months with no activity</strong> on the account. Gift cards, alcohol, tax, tips, fees, catering and third-party delivery orders earn nothing. The Pro, Captain and All-Star tiers belonged to MVP Rewards (2023 to 2025); Subway's current U.S. page and terms do not list tiers.",
+    "title": "Subway Sub Club Points: What 250 to 1,200 Points Get You (2026)",
+    "h1": "Subway Sub Club Points and Rewards",
+    "desc": "Sub Club points now buy menu items instead of Subway Cash: 250 for a cookie or chips, 800 for a 6-inch, 1,200 for a footlong. What a point is worth, the free birthday cookie, and when points expire.",
+    "answer": "Subway Sub Club is free and pays <strong>10 points per $1</strong>. Points no longer turn into Subway Cash. You spend them on food: <strong>250 points</strong> for a cookie, chips or a regular drink, <strong>800 for a 6-inch sub</strong>, and <strong>1,200 for a footlong</strong>, wrap, protein bowl or chopped salad. So a free footlong takes about $120 of spending. Members also get a <strong>free cookie for their birthday</strong> with no purchase. Points expire after six months without activity.",
     "facts": [
       [
         "Program",
-        "Sub Club, free; launched December 2025 and now the program on subway.com's U.S. rewards page. MVP Rewards (launched September 2023) was the previous U.S. program, and the MVP name continues in Canada"
+        "Sub Club, free to join. It replaced MVP Rewards in the United States in December 2025"
       ],
       [
-        "Earning rate",
-        "10 points per $1 on eligible purchases at participating restaurants, in the app or online, after discounts and excluding tax, tips and fees; identify yourself by phone number, the QR code in the Subway app or a registered card before paying"
+        "Earning",
+        "10 points per $1 after discounts, before tax. Scan the app or give your phone number before you pay"
       ],
       [
-        "Redeeming",
-        "400 points = $2 in Subway Cash, redeemed in $2 increments against a future order; Subway Cash can cover up to $50 per order and works only at participating Subway restaurants"
+        "250 points",
+        "Cookie, chips, regular fountain drink or GoGo squeeZ"
       ],
       [
-        "Free fourth footlong",
-        "Every fourth footlong is free for Sub Club members; the free footlong appears in your account within 24 hours of the qualifying purchase, and Free Footlong coupons expire on the date printed on them. Not available on third-party delivery, catering or gift card purchases"
+        "400 points",
+        "Large fountain drink or a 6-pack of cookies"
       ],
       [
-        "Sign-up",
-        "250 bonus points for joining, no purchase required"
+        "800 points",
+        "6-inch sub, breakfast 6-inch, protein pocket or personal pizza"
+      ],
+      [
+        "1,200 points",
+        "Footlong, wrap, breakfast footlong, protein bowl or chopped salad"
+      ],
+      [
+        "Limit",
+        "One points reward per order. You can add one coupon and your birthday cookie if each covers a different item"
+      ],
+      [
+        "Birthday",
+        "A free regular cookie, no purchase needed, good for 2 weeks after your birthday"
       ],
       [
         "What doesn't earn",
-        "Gift card purchases, alcohol, taxes, tips and fees, catering, and orders placed through third-party delivery apps"
+        "Third-party delivery, catering, gift cards, alcohol, tax, tips and fees"
       ],
       [
         "Expiry",
-        "Points expire after six months with no activity on the account; any activity resets the clock. Points, Subway Cash and rewards are all forfeited if the account is closed"
-      ],
-      [
-        "Former MVP tiers",
-        "Pro (under $200 a year, 10 points per $1), Captain ($200 a year, 10% more points), All-Star ($400 a year, 20% more points plus free chips on Fridays with purchase), as published by Subway at the 2023 launch; not shown on Subway's current U.S. Sub Club page or terms"
-      ],
-      [
-        "Verified",
-        "Checked by DailyBite against subway.com's U.S. rewards page and Sub Club terms, Subway's newsroom and its Canadian MVP Rewards pages"
+        "Six months without activity on the account"
       ]
     ],
     "faq": [
       [
-        "Is Subway MVP Rewards still a thing?",
-        "Not in the United States. Subway's U.S. rewards page now says \"Join Sub Club\", its U.S. terms are titled Sub Club Terms of Use, and Subway's January 2026 newsroom release says Sub Club launched in December 2025. MVP Rewards, with its Pro, Captain and All-Star tiers, launched in September 2023 and is still the program name on Subway's Canadian site. Subway has not published a page explaining how existing MVP members or their status moved over, so if you held Captain or All-Star status, check your account in the app."
+        "What happened to Subway Cash?",
+        "Subway replaced it. Points used to convert at 400 for $2. Subway's Sub Club FAQ now says you redeem points for specific menu items instead, and that points you already had carry over."
       ],
       [
-        "How much is 400 Subway points worth?",
-        "$2 in Subway Cash. At 10 points per $1, 400 points is about $40 of pre-tax spending, so Sub Club returns roughly 5% of what you spend. Points convert to Subway Cash only when you redeem them, in $2 steps, and a single order can use at most $50 of Subway Cash."
+        "How much is a Subway point worth?",
+        "It depends on the reward. A footlong at 1,200 points takes $120 of spending, and a 6-inch at 800 points takes $80. If a footlong costs $10 at your store, that is about 8% back."
       ],
       [
-        "How does the free fourth footlong work?",
-        "Subway's wording is that every fourth footlong is free for Sub Club members. After the qualifying footlong purchase, a Free Footlong coupon appears in your account within 24 hours; each coupon has its own expiration date printed on it. Subway's restaurant pages say there is no limit to how many free footlongs you can earn. Footlongs bought through DoorDash, Uber Eats or other third-party apps, catering orders and gift card purchases do not count."
+        "Which reward is the best value?",
+        "The 1,200-point tier. The footlong, wrap, protein bowl and chopped salad all cost the same points, so pick the one with the highest price on your store's menu. Extra toppings and add-ons still cost money."
       ],
       [
-        "Do my Subway points expire?",
-        "Yes, after six months with no activity on your Sub Club account. Any activity in that window, earning or redeeming, resets the six months for your whole balance. Closing the account forfeits all points, Subway Cash and rewards."
+        "Does Subway give you something free on your birthday?",
+        "Yes. Sub Club members get a free regular cookie with no purchase. Your birth month and day must be in your profile. It works in the app, online or in the restaurant for 2 weeks after your birthday."
       ],
       [
-        "Is there a birthday reward in Sub Club?",
-        "Subway's U.S. Sub Club page and terms, as indexed when DailyBite checked, do not describe a birthday reward. Under MVP Rewards, Subway said birthday rewards varied by tier (a free six-inch, cookie or drink). Subway's FAQ notes that your birthday month and day must be in your profile for any birthday reward to be issued, so add it; DailyBite will update this page if Subway publishes Sub Club birthday terms."
+        "Is every fourth footlong still free?",
+        "Subway announced that perk in January 2026, but its current rewards page and Sub Club FAQ don't mention it. Check the rewards section of your app before counting on it."
       ],
       [
-        "Do I earn points when I order at the counter?",
-        "Yes, if you identify yourself before you pay: give your phone number, scan the QR code in the Subway app, or swipe a registered card. Subway's terms say to do this even on orders where you are not redeeming anything, or the purchase will not earn."
+        "Do Subway points expire?",
+        "Yes, after six months with no activity on your account."
+      ],
+      [
+        "Do DoorDash or Uber Eats orders earn points?",
+        "No. Third-party delivery and catering orders don't earn points, and you can't use rewards on them."
       ]
     ],
-    "more": "<p>Sub Club is simpler than MVP Rewards: one earning rate, one conversion (400 points to $2) and a free footlong every fourth one, with no spend tiers published. The things that trip people up are the same as under MVP: only orders placed through Subway's own app, site or counter with your account identified count, and six quiet months wipe the balance. Subway's U.S. terms page carries a November 3, 2026 effective date, so re-check it after that date. For today's verified Subway offers and app promo codes, see the <a href=\"/subway-deals\" style=\"color:var(--accent2)\">Subway page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-10-20): <a href=\"https://www.subway.com/en-us/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">subway.com/en-us/rewards</a> &middot; <a href=\"https://www.subway.com/en-us/legal/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">subway.com/en-us/legal/rewards</a> &middot; <a href=\"https://newsroom.subway.com/2026-01-07-Resolution-Ready-Subways-New-Year-Lineup-Delivers-Protein-Power-and-Bold-Flavor-at-Unbeatable-Value\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">newsroom.subway.com</a> &middot; <a href=\"https://restaurants.subway.com/united-states/pa/media/1491-n-providence-road\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">restaurants.subway.com</a> &middot; <a href=\"https://newsroom.subway.com/2023-09-07-Introducing-Subway-R-MVP-Rewards,-a-New-Loyalty-Program-with-More-Points,-More-Ways-to-Earn-and-of-Course,-More-Subs\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">newsroom.subway.com</a> &middot; <a href=\"https://newsroom.subway.com/2024-09-25-Subway-R-Celebrates-A-Year-of-MVP-Rewards-Savings-and-Unique-Guest-Perks\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">newsroom.subway.com</a> &middot; <a href=\"https://www.subway.com/en-ca/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">subway.com/en-ca/rewards</a> &middot; <a href=\"https://www.subway.com/en-us/legal/subway-card\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">subway.com/en-us/legal/subway-card</a>.</p>"
+    "more": "<p>If a purchase is missing, you have 30 days to claim the points. For Subway offers running today, see the <a href=\"/subway-deals\" style=\"color:var(--accent2)\">Subway page</a>. For other free birthday food, see the <a href=\"/birthday-freebies\" style=\"color:var(--accent2)\">birthday list</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-31): <a href=\"https://www.subway.com/en-us/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">subway.com/en-us/rewards</a> &middot; <a href=\"https://subway.service-now.com/guest_csp?id=faq_kb_category&kb_category=89310ce6fbc46a10ca0cff907befdc4e&country=US&lang=en\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">Subway Sub Club FAQ</a> &middot; <a href=\"https://www.subway.com/en-us/legal/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">Sub Club terms</a>.</p>"
+  },
+  {
+    "slug": "jamba-rewards",
+    "brand": "Jamba",
+    "chainSlug": "jamba-deals",
+    "day": null,
+    "title": "Jamba Rewards: Points, Gold Status and Birthday Gift (2026)",
+    "h1": "Jamba Rewards, Explained",
+    "desc": "Jamba Rewards pays 10 points per $1, and since September 30, 2026 the first reward starts at 200 points instead of 250. How Gold works, the 50% off welcome offer, and what doesn't earn.",
+    "answer": "Jamba Rewards is free and pays <strong>10 points per $1</strong>. The first reward now starts at <strong>200 points</strong>, or $20 of spending. It was 250 before the program changed on September 30, 2026. At <strong>1,200 points</strong> you reach Gold and earn 12 points per $1. New members get <strong>50% off a smoothie</strong>, and everyone gets a birthday gift each year.",
+    "facts": [
+      [
+        "Earning",
+        "10 points per $1, or 12 per $1 at Gold"
+      ],
+      [
+        "First reward",
+        "200 points, about $20 of spending ($17 at Gold)"
+      ],
+      [
+        "Gold status",
+        "1,200 points. Adds a yearly anniversary reward and a better birthday reward"
+      ],
+      [
+        "Welcome offer",
+        "50% off any smoothie when you join"
+      ],
+      [
+        "Refer a friend",
+        "100 points after they join with your code and make a first purchase"
+      ],
+      [
+        "What doesn't earn",
+        "Third-party delivery orders such as DoorDash and Uber Eats"
+      ],
+      [
+        "Forgot to scan",
+        "Enter or scan the receipt in the app within 7 days"
+      ],
+      [
+        "Inactivity",
+        "Jamba can remove points after 12 months with no purchase"
+      ]
+    ],
+    "faq": [
+      [
+        "How many points do you need for a free Jamba smoothie?",
+        "Rewards start at 200 points. Jamba doesn't publish the full list of what each item costs, so open the Rewards section of the app to see the points for a smoothie or bowl at your store."
+      ],
+      [
+        "What changed in Jamba Rewards in 2026?",
+        "On September 30, 2026 the first reward dropped from 250 points to 200, more menu items became redeemable, Gold members got better birthday and anniversary rewards, and Jamba added a referral bonus. The earning rate stayed at 10 points per $1."
+      ],
+      [
+        "Does Jamba give you something free on your birthday?",
+        "Jamba promises members a birthday gift every year but doesn't say on its rewards page what it is. Its terms say a minimum purchase or time as a member may be required. Add your birthday when you sign up, because it can't be changed later."
+      ],
+      [
+        "Do DoorDash orders earn Jamba points?",
+        "No. Jamba's terms exclude third-party delivery, and you can't use rewards there either."
+      ],
+      [
+        "Is there a fee to redeem a reward?",
+        "Jamba's terms add a service fee when you redeem on the website or app. Redeeming in the store has no service fee."
+      ]
+    ],
+    "more": "<p>To avoid the service fee, scan your app in the store when you redeem. For Jamba offers running today, see the <a href=\"/jamba-deals\" style=\"color:var(--accent2)\">Jamba page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-31): <a href=\"https://www.jamba.com/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">jamba.com/rewards</a> &middot; <a href=\"https://www.jamba.com/newsroom/CoffeeDay26\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">Jamba newsroom, September 29, 2026</a> &middot; <a href=\"https://www.jamba.com/legal\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">Jamba Rewards terms</a>.</p>"
   },
   {
     "slug": "potbelly-perks",
@@ -659,7 +734,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "What doesn't earn",
-        "Gift card purchases, alcohol, delivery fees, tips, and sales and other taxes"
+        "Orders placed through third-party delivery services, gift card purchases, alcohol, delivery fees, tips and taxes"
       ],
       [
         "Expiry",
@@ -693,14 +768,14 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Do DoorDash or Uber Eats orders earn points?",
-        "Noodles' terms name signed-in online orders, app scans and phone-number lookups as the ways to earn, and its rewards blog says a delivery order placed on noodles.com or in the app while signed in earns automatically. The official pages don't address third-party apps either way, and Noodles' bonus-point promotions exclude third-party delivery, call-in and catering orders, so treat those as not earning unless Noodles says otherwise."
+        "No. Noodles' terms, updated November 18, 2026, exclude orders placed through third-party delivery services. A delivery order placed on noodles.com or in the Noodles app while signed in does earn points."
       ],
       [
         "Is there a sign-up offer?",
         "Noodles' terms describe a welcome offer: a free regular entrée after a $10 purchase made while signed in within 30 days of joining, valid for 30 days after it is issued. It is a one-time offer, not an ongoing deal."
       ]
     ],
-    "more": "<p>Noodles Rewards has the steepest ladder of the chains DailyBite has covered, and the tiers are the point: a regular at Premier earns 50% more per dollar than a new member, and the birthday reward grows from a dessert to a full entrée. The 150-point add-on and the 300-point dessert are the only redemptions that arrive after a visit or two. Noodles also runs Extra Goodness, a rotating members-only daily perk announced as a $1 dessert with a qualifying purchase; the current offer changes monthly and shows in the app. For today's verified Noodles &amp; Company offers and app promos, see the <a href=\"/noodles-and-company-deals\" style=\"color:var(--accent2)\">Noodles &amp; Company page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-10-20): <a href=\"https://www.noodles.com/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/rewards</a> &middot; <a href=\"https://www.noodles.com/rewards/rewards-terms-conditions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/rewards/rewards-terms-conditions</a> &middot; <a href=\"https://www.noodles.com/app-termsandconditions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/app-termsandconditions</a> &middot; <a href=\"https://www.noodles.com/faqs\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/faqs</a> &middot; <a href=\"https://www.noodles.com/faq/when-do-rewards-expire\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/faq</a> &middot; <a href=\"https://www.noodles.com/blog/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/blog/rewards</a> &middot; <a href=\"https://www.noodles.com/blog/top-10-questions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/blog/top-10-questions</a> &middot; <a href=\"https://investor.noodles.com/news-releases/news-release-details/noodles-company-continues-expand-its-loyalty-program-extra\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">investor.noodles.com</a> &middot; <a href=\"https://investor.noodles.com/news-releases/news-release-details/crave-customize-and-collect-noodles-company-rolls-out-new\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">investor.noodles.com</a>.</p>"
+    "more": "<p>Noodles Rewards has the steepest ladder of the chains DailyBite has covered, and the tiers are the point: a regular at Premier earns 50% more per dollar than a new member, and the birthday reward grows from a dessert to a full entrée. The 150-point add-on and the 300-point dessert are the only redemptions that arrive after a visit or two. Noodles also runs Extra Goodness, a rotating members-only daily perk announced as a $1 dessert with a qualifying purchase; the current offer changes monthly and shows in the app. For today's verified Noodles &amp; Company offers and app promos, see the <a href=\"/noodles-and-company-deals\" style=\"color:var(--accent2)\">Noodles &amp; Company page</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-31): <a href=\"https://www.noodles.com/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/rewards</a> &middot; <a href=\"https://www.noodles.com/rewards/rewards-terms-conditions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/rewards/rewards-terms-conditions</a> &middot; <a href=\"https://www.noodles.com/app-termsandconditions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/app-termsandconditions</a> &middot; <a href=\"https://www.noodles.com/faqs\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/faqs</a> &middot; <a href=\"https://www.noodles.com/faq/when-do-rewards-expire\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/faq</a> &middot; <a href=\"https://www.noodles.com/blog/rewards\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/blog/rewards</a> &middot; <a href=\"https://www.noodles.com/blog/top-10-questions\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">noodles.com/blog/top-10-questions</a> &middot; <a href=\"https://investor.noodles.com/news-releases/news-release-details/noodles-company-continues-expand-its-loyalty-program-extra\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">investor.noodles.com</a> &middot; <a href=\"https://investor.noodles.com/news-releases/news-release-details/crave-customize-and-collect-noodles-company-rolls-out-new\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">investor.noodles.com</a>.</p>"
   },
   // 2026-12-08 (owner: "more healthy deals on the website that would incur more clicks and traffic"): GoatCounter shows visits
   // come to pages about named deals (Publix sushi Wednesday, Chick-fil-A One, Publix sub of the week), so each of these deals

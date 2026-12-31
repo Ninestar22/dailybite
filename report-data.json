@@ -1,117 +1,277 @@
 {
-  "edition": "2026-08-10 to 2026-10-02",
+  "edition": "2026-08-10 to 2026-12-31",
   "start": "2026-08-10",
-  "end": "2026-10-02",
-  "generated": "2026-10-02",
-  "days": 52,
-  "listings": 493,
-  "chains": 53,
+  "end": "2026-12-31",
+  "generated": "2026-12-31",
+  "days": 142,
+  "listings": 2211,
+  "chains": 139,
   "perDay": {
-    "average": 9.5,
-    "median": 9,
+    "average": 15.6,
+    "median": 14,
     "min": 6,
-    "max": 21
+    "max": 43
   },
   "byWeekday": [
     {
       "day": "Sunday",
-      "average": 8.1
+      "average": 13.2
     },
     {
       "day": "Monday",
-      "average": 9.3
+      "average": 15.8
     },
     {
       "day": "Tuesday",
-      "average": 8.9
+      "average": 18.4
     },
     {
       "day": "Wednesday",
-      "average": 12.8
+      "average": 21.7
     },
     {
       "day": "Thursday",
-      "average": 7.9
+      "average": 13.3
     },
     {
       "day": "Friday",
-      "average": 10.6
+      "average": 14
     },
     {
       "day": "Saturday",
-      "average": 8.4
+      "average": 12.6
     }
   ],
   "shares": {
-    "free": 4.3,
-    "needsFreeAccount": 35.5,
-    "grocery": 20.1,
-    "regional": 52.5,
-    "standing": 58,
-    "weeklyDay": 13.4,
-    "dated": 28.6
+    "free": 16.6,
+    "needsFreeAccount": 33.7,
+    "grocery": 19.6,
+    "regional": 79.7,
+    "standing": 28.9,
+    "weeklyDay": 26.2,
+    "dated": 44.8
   },
-  "medianStatedSaving": 3,
-  "listingsWithSaving": 307,
+  "medianStatedSaving": 5,
+  "listingsWithSaving": 1769,
   "chainDays": [
     {
-      "chain": "Panera Bread",
-      "days": 34
+      "chain": "Publix",
+      "days": 93
+    },
+    {
+      "chain": "WaBa Grill",
+      "days": 78
+    },
+    {
+      "chain": "El Pollo Loco",
+      "days": 74
     },
     {
       "chain": "Subway",
-      "days": 34
-    },
-    {
-      "chain": "Noodles & Company",
-      "days": 31
+      "days": 74
     },
     {
       "chain": "Naf Naf Grill",
-      "days": 27
+      "days": 71
     },
     {
-      "chain": "Publix",
-      "days": 27
+      "chain": "Rubio's Coastal Grill",
+      "days": 61
+    },
+    {
+      "chain": "Flame Broiler",
+      "days": 57
+    },
+    {
+      "chain": "Yoshinoya",
+      "days": 57
+    },
+    {
+      "chain": "Noodles & Company",
+      "days": 56
+    },
+    {
+      "chain": "Tijuana Flats",
+      "days": 52
+    },
+    {
+      "chain": "The Great Greek Mediterranean Grill",
+      "days": 51
+    },
+    {
+      "chain": "Roots Natural Kitchen",
+      "days": 47
+    },
+    {
+      "chain": "Nando's PERi-PERi",
+      "days": 46
+    },
+    {
+      "chain": "Hy-Vee",
+      "days": 45
+    },
+    {
+      "chain": "Panera Bread",
+      "days": 44
+    },
+    {
+      "chain": "Tropical Smoothie Cafe",
+      "days": 43
+    },
+    {
+      "chain": "Smoothie King",
+      "days": 40
+    },
+    {
+      "chain": "Safeway",
+      "days": 35
+    },
+    {
+      "chain": "Freebirds World Burrito",
+      "days": 32
+    },
+    {
+      "chain": "Just Salad",
+      "days": 31
+    },
+    {
+      "chain": "Luna Grill",
+      "days": 31
+    },
+    {
+      "chain": "Pita Way",
+      "days": 31
+    },
+    {
+      "chain": "Kroger",
+      "days": 29
+    },
+    {
+      "chain": "Moe's Southwest Grill",
+      "days": 29
     },
     {
       "chain": "Chili's",
       "days": 26
     },
     {
-      "chain": "El Pollo Loco",
+      "chain": "Corner Bakery Cafe",
       "days": 26
     },
     {
-      "chain": "Rubio's Coastal Grill",
-      "days": 25
+      "chain": "H-E-B",
+      "days": 24
+    },
+    {
+      "chain": "Pokeworks",
+      "days": 24
+    },
+    {
+      "chain": "Hannaford",
+      "days": 22
+    },
+    {
+      "chain": "Potbelly",
+      "days": 22
+    },
+    {
+      "chain": "Harris Teeter",
+      "days": 21
+    },
+    {
+      "chain": "Lowes Foods",
+      "days": 20
     },
     {
       "chain": "Salad and Go",
       "days": 19
     },
     {
-      "chain": "WaBa Grill",
+      "chain": "Sprouts Farmers Market",
       "days": 19
     },
     {
-      "chain": "Tijuana Flats",
-      "days": 15
+      "chain": "Schlotzsky's",
+      "days": 17
     },
     {
-      "chain": "Pokeworks",
-      "days": 13
+      "chain": "ShopRite",
+      "days": 17
+    },
+    {
+      "chain": "Food Lion",
+      "days": 16
+    },
+    {
+      "chain": "Inca Social",
+      "days": 16
+    },
+    {
+      "chain": "Pancheros Mexican Grill",
+      "days": 16
+    },
+    {
+      "chain": "Qdoba",
+      "days": 16
     },
     {
       "chain": "Chipotle",
+      "days": 15
+    },
+    {
+      "chain": "Dierbergs",
+      "days": 15
+    },
+    {
+      "chain": "Giant Food",
+      "days": 15
+    },
+    {
+      "chain": "Mezeh Mediterranean Grill",
+      "days": 15
+    },
+    {
+      "chain": "Weis Markets",
+      "days": 15
+    },
+    {
+      "chain": "Capriotti's",
+      "days": 14
+    },
+    {
+      "chain": "Jamba",
+      "days": 13
+    },
+    {
+      "chain": "Playa Bowls",
+      "days": 13
+    },
+    {
+      "chain": "Saladworks",
+      "days": 13
+    },
+    {
+      "chain": "Fresh Thyme",
       "days": 12
     },
     {
-      "chain": "Safeway",
+      "chain": "McAlister's Deli",
+      "days": 12
+    },
+    {
+      "chain": "Sushi Maki",
+      "days": 12
+    },
+    {
+      "chain": "The Fresh Market",
+      "days": 12
+    },
+    {
+      "chain": "Honeygrow",
       "days": 11
     },
     {
-      "chain": "Tropical Smoothie Cafe",
+      "chain": "Urban Plates",
       "days": 11
     },
     {
@@ -119,55 +279,183 @@
       "days": 10
     },
     {
+      "chain": "Westover Taco",
+      "days": 10
+    },
+    {
       "chain": "Wingstop",
       "days": 10
     },
     {
-      "chain": "Harris Teeter",
+      "chain": "Bento Asian Kitchen + Sushi",
+      "days": 9
+    },
+    {
+      "chain": "Island Fin Poke",
+      "days": 9
+    },
+    {
+      "chain": "Jason's Deli",
+      "days": 9
+    },
+    {
+      "chain": "Jewel-Osco",
+      "days": 9
+    },
+    {
+      "chain": "Lunds & Byerlys",
+      "days": 9
+    },
+    {
+      "chain": "Hot Head Burritos",
       "days": 8
     },
     {
-      "chain": "Hy-Vee",
+      "chain": "Nan Thai",
       "days": 8
     },
     {
-      "chain": "H-E-B",
+      "chain": "Pei Wei",
+      "days": 8
+    },
+    {
+      "chain": "Pollo Tropical",
+      "days": 8
+    },
+    {
+      "chain": "Vons",
+      "days": 8
+    },
+    {
+      "chain": "Acme Markets",
       "days": 7
     },
     {
-      "chain": "Smoothie King",
+      "chain": "Bandit Taco",
       "days": 7
     },
     {
-      "chain": "Kroger",
+      "chain": "Blowfish Poke",
+      "days": 7
+    },
+    {
+      "chain": "Earth Fare",
+      "days": 7
+    },
+    {
+      "chain": "Heinen's",
+      "days": 7
+    },
+    {
+      "chain": "Protein Bar & Kitchen",
+      "days": 7
+    },
+    {
+      "chain": "Raley's",
+      "days": 7
+    },
+    {
+      "chain": "Rouses Markets",
+      "days": 7
+    },
+    {
+      "chain": "Salata",
+      "days": 7
+    },
+    {
+      "chain": "Surfside",
+      "days": 7
+    },
+    {
+      "chain": "Taco Rock",
+      "days": 7
+    },
+    {
+      "chain": "Cowboy Chicken",
       "days": 6
     },
     {
-      "chain": "Sprouts Farmers Market",
+      "chain": "KJ's Market",
       "days": 6
     },
     {
-      "chain": "Potbelly",
+      "chain": "Kumo Sushi",
+      "days": 6
+    },
+    {
+      "chain": "Kusshi",
+      "days": 6
+    },
+    {
+      "chain": "Mezeh",
+      "days": 6
+    },
+    {
+      "chain": "Salata Salad Kitchen",
+      "days": 6
+    },
+    {
+      "chain": "SoBoL",
+      "days": 6
+    },
+    {
+      "chain": "The Big Greek Cafe",
+      "days": 6
+    },
+    {
+      "chain": "Torchy's Tacos",
+      "days": 6
+    },
+    {
+      "chain": "Sarku Japan",
       "days": 5
     },
     {
-      "chain": "Lowes Foods",
+      "chain": "Señor Ramon Taqueria",
+      "days": 5
+    },
+    {
+      "chain": "Teriyaki Madness",
+      "days": 5
+    },
+    {
+      "chain": "Blue Sushi Sake Grill",
       "days": 4
     },
     {
-      "chain": "Qdoba",
+      "chain": "CAVA",
       "days": 4
     },
     {
-      "chain": "ShopRite",
+      "chain": "Newk's Eatery",
       "days": 4
     },
     {
-      "chain": "Food Lion",
+      "chain": "Nugget Markets",
+      "days": 4
+    },
+    {
+      "chain": "Pressed Juicery",
       "days": 3
     },
     {
-      "chain": "McAlister's Deli",
+      "chain": "Rush Bowls",
+      "days": 3
+    },
+    {
+      "chain": "Sa-ao Thai & Sushi",
+      "days": 3
+    },
+    {
+      "chain": "Silver Diner",
+      "days": 3
+    },
+    {
+      "chain": "Starbucks",
+      "days": 3
+    },
+    {
+      "chain": "Sushi Prince",
       "days": 3
     },
     {
@@ -175,15 +463,35 @@
       "days": 3
     },
     {
+      "chain": "Taziki's Mediterranean Cafe",
+      "days": 3
+    },
+    {
       "chain": "Walmart",
       "days": 3
+    },
+    {
+      "chain": "California Fish Grill",
+      "days": 2
+    },
+    {
+      "chain": "California Tortilla",
+      "days": 2
     },
     {
       "chain": "Chick-fil-A",
       "days": 2
     },
     {
-      "chain": "Dierbergs",
+      "chain": "Crisp & Green",
+      "days": 2
+    },
+    {
+      "chain": "Del Taco",
+      "days": 2
+    },
+    {
+      "chain": "District Taco",
       "days": 2
     },
     {
@@ -191,15 +499,19 @@
       "days": 2
     },
     {
-      "chain": "Hannaford",
+      "chain": "Fresco y Más",
       "days": 2
     },
     {
-      "chain": "Island Fin Poke",
+      "chain": "Fuzzy's Taco Shop",
       "days": 2
     },
     {
-      "chain": "Jason's Deli",
+      "chain": "Joon",
+      "days": 2
+    },
+    {
+      "chain": "Kizuna Sushi & Ramen",
       "days": 2
     },
     {
@@ -211,12 +523,20 @@
       "days": 2
     },
     {
-      "chain": "Weis Markets",
+      "chain": "OCha Thai Kitchen",
       "days": 2
     },
     {
-      "chain": "CAVA",
-      "days": 1
+      "chain": "Pollo Campero",
+      "days": 2
+    },
+    {
+      "chain": "Supreme Thai Bistro",
+      "days": 2
+    },
+    {
+      "chain": "Uncle Julio's",
+      "days": 2
     },
     {
       "chain": "Chicken Salad Chick",
@@ -231,15 +551,31 @@
       "days": 1
     },
     {
-      "chain": "Jamba",
+      "chain": "DoorDash",
       "days": 1
     },
     {
-      "chain": "Just Salad",
+      "chain": "Frutta Bowls",
       "days": 1
     },
     {
-      "chain": "Luna Grill",
+      "chain": "Jersey Mike's",
+      "days": 1
+    },
+    {
+      "chain": "Jimmy John's",
+      "days": 1
+    },
+    {
+      "chain": "Kabobi by the Helmand",
+      "days": 1
+    },
+    {
+      "chain": "Kalypso's Sports Tavern",
+      "days": 1
+    },
+    {
+      "chain": "Marugame Udon",
       "days": 1
     },
     {
@@ -247,15 +583,15 @@
       "days": 1
     },
     {
-      "chain": "Playa Bowls",
+      "chain": "Passion Fin",
       "days": 1
     },
     {
-      "chain": "Saladworks",
+      "chain": "PassionFish",
       "days": 1
     },
     {
-      "chain": "Starbucks",
+      "chain": "Rosa's Cafe",
       "days": 1
     },
     {
@@ -264,6 +600,14 @@
     },
     {
       "chain": "The Halal Guys",
+      "days": 1
+    },
+    {
+      "chain": "Vitality Bowls",
+      "days": 1
+    },
+    {
+      "chain": "Wegmans",
       "days": 1
     }
   ],
@@ -277,11 +621,19 @@
       "recheck": "Not re-checked"
     },
     {
+      "chain": "Hy-Vee",
+      "day": "Monday",
+      "low": 1,
+      "high": 1,
+      "daysSeen": 1,
+      "recheck": "Not re-checked"
+    },
+    {
       "chain": "Dierbergs",
       "day": "Tuesday",
       "low": 6,
       "high": 6,
-      "daysSeen": 2,
+      "daysSeen": 15,
       "recheck": "Confirmed on the store's site"
     },
     {
@@ -289,7 +641,7 @@
       "day": "Wednesday",
       "low": 4.99,
       "high": 4.99,
-      "daysSeen": 4,
+      "daysSeen": 17,
       "recheck": "Last official post is from January 2025"
     },
     {
@@ -297,7 +649,7 @@
       "day": "Wednesday",
       "low": 5,
       "high": 5,
-      "daysSeen": 3,
+      "daysSeen": 16,
       "recheck": "No current official source found"
     },
     {
@@ -305,7 +657,7 @@
       "day": "Wednesday",
       "low": 5,
       "high": 5,
-      "daysSeen": 2,
+      "daysSeen": 14,
       "recheck": "Confirmed on the sushi vendor's site"
     },
     {
@@ -313,7 +665,7 @@
       "day": "Wednesday",
       "low": 5,
       "high": 6,
-      "daysSeen": 6,
+      "daysSeen": 18,
       "recheck": "Not re-checked"
     },
     {
@@ -321,23 +673,23 @@
       "day": "Wednesday",
       "low": 5,
       "high": 5,
-      "daysSeen": 6,
+      "daysSeen": 19,
       "recheck": "Not re-checked"
     },
     {
       "chain": "Sprouts Farmers Market",
       "day": "Wednesday",
       "low": 5,
-      "high": 5,
-      "daysSeen": 6,
-      "recheck": "Confirmed in store by the owner, Oct 7, 2026: now $6"
+      "high": 6,
+      "daysSeen": 19,
+      "recheck": "Not re-checked"
     },
     {
       "chain": "Weis Markets",
       "day": "Wednesday",
       "low": 5,
       "high": 5,
-      "daysSeen": 2,
+      "daysSeen": 15,
       "recheck": "No current official source found"
     },
     {
@@ -361,7 +713,7 @@
       "day": "Wednesday",
       "low": 5.99,
       "high": 5.99,
-      "daysSeen": 4,
+      "daysSeen": 17,
       "recheck": "Not re-checked"
     },
     {
@@ -377,7 +729,7 @@
       "day": "Wednesday",
       "low": 6,
       "high": 6,
-      "daysSeen": 4,
+      "daysSeen": 10,
       "recheck": "Not re-checked"
     },
     {
@@ -385,15 +737,15 @@
       "day": "Wednesday",
       "low": 7,
       "high": 7,
-      "daysSeen": 4,
+      "daysSeen": 17,
       "recheck": "Not re-checked"
     },
     {
       "chain": "Harris Teeter",
       "day": "Friday",
       "low": 5,
-      "high": 5,
-      "daysSeen": 7,
+      "high": 6,
+      "daysSeen": 18,
       "recheck": "Confirmed in store by the owner, Oct 2, 2026: now $6"
     },
     {
@@ -401,7 +753,7 @@
       "day": "Friday",
       "low": 5,
       "high": 5,
-      "daysSeen": 7,
+      "daysSeen": 18,
       "recheck": "Runs in some divisions, not all"
     },
     {
@@ -409,7 +761,7 @@
       "day": "Saturday",
       "low": 7,
       "high": 7,
-      "daysSeen": 3,
+      "daysSeen": 7,
       "recheck": "Not re-checked"
     }
   ],

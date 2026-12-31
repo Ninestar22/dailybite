@@ -85,9 +85,9 @@ const CHAINS = [
   { slug: "safeway-deals",      name: "Safeway", note: "Safeway's standing deal is $5 Friday: every Friday the lineup includes fresh sushi rolls for $5 (regularly $8 to $10) plus other prepared foods like an 8-piece chicken bag. The lineup posts Wednesdays in the weekly ad and varies by division: in November 2026 the sushi was in the Northern California ad but not in the DC-area ad. A free Safeway for U account is needed for the member price. It appears below on Fridays where it is confirmed." },
   { slug: "harris-teeter-deals", name: "Harris Teeter", note: "Harris Teeter's standing deal is $6 Sushi Friday: select Zenshi rolls (California, Vegetable, Spicy Tuna and Spicy Salmon) are $6 every Friday, regularly about $9.49 to $10.49, in store while supplies last. Seen in store on October 2, 2026. It appears below every Friday." },
   { slug: "kroger-deals",       name: "Kroger", note: "Kroger-family stores (Kroger, Fred Meyer, Fry's, King Soopers, Smith's, QFC, Ralphs) run a Wednesday Only sushi promo at their Snowfox and Zenshi counters: select rolls, spicy tuna and Philly included, at a flat promo price of $6 (up from $5 in 2025). It appears below every Wednesday." },
-  { slug: "sprouts-deals",      name: "Sprouts", note: "Sprouts runs Sushi Wednesday in most markets: select Oumi rolls from the in-store sushi case for $5 every Wednesday according to Sprouts' own site ($6 at the Herndon, Virginia store when checked in October 2026), no coupon or app needed. It appears below every Wednesday, alongside any other verified Sprouts deli deal." },
+  { slug: "sprouts-deals",      name: "Sprouts", note: "Sprouts runs Sushi Wednesday in most markets: select rolls from the in-store sushi case for $5 every Wednesday according to Sprouts' own site ($6 at the Herndon, Virginia store when checked in October 2026), no coupon or app needed. It appears below every Wednesday, alongside any other verified Sprouts deli deal." },
   { slug: "publix-deals",       name: "Publix", note: "Publix's standing deal is $5 Sushi Wednesday: select fresh-made rolls (spicy tuna, California, spicy shrimp and more) for $5 at stores with a sushi counter across FL & the Southeast, no coupon or app needed. It appears below every Wednesday." },
-  { slug: "heb-deals",          name: "H-E-B", note: "H-E-B's Sushiya counters price select rolls at $7 every Wednesday and again on Saturdays across Texas: no coupon or app needed. Each appears below on its day." },
+  { slug: "heb-deals",          name: "H-E-B", note: "H-E-B's Sushiya counters sell select rolls for $7 on Wednesdays in Texas, with no coupon or app. It only saves money on rolls that normally cost $8 or more." },
   { slug: "hy-vee-deals",       name: "Hy-Vee", note: "On Wednesdays, Hy-Vee's Daily Dining Deals ad lists Nori Sushi as buy one, get one free (limit 4, through January 3, 2027). Each store posts its own ad, so check yours on hy-vee.com. It appears below every Wednesday." },
   { slug: "shoprite-deals",     name: "ShopRite", note: "Participating ShopRite stores run $5.99 Sushi Wednesday: select fresh rolls for $5.99 (regularly $8 to $10), in store only. It appears below every Wednesday." },
   { slug: "meijer-deals",       name: "Meijer", note: "Participating Meijer stores run Sushi Wednesday: select fresh rolls for $5.99 (recently $5). It appears below every Wednesday when verified." },
@@ -550,7 +550,7 @@ function sushiPage(deals) {
   const desc = `$5 Sushi Wednesday at Publix, $5 to $6 at Sprouts, $6 at Kroger stores; $6 Zenshi rolls at Harris Teeter and $5 Friday sushi at Safeway. Every verified weekly sushi day in one place, re-checked daily. Updated ${prettyDate}.`;
   const ROWS = [
     ["Wednesday", "Publix", "$5 select fresh-made rolls (spicy tuna, California, spicy shrimp and more)", "FL & Southeast; no card or app needed"],
-    ["Wednesday", "Sprouts", "$5 select Oumi rolls per Sprouts' own site; $6 at some stores (seen in Herndon, VA, Oct 2026). Regularly $8 to $10", "Most markets; no card needed"],
+    ["Wednesday", "Sprouts", "$5 select rolls per Sprouts' own site; $6 at some stores (seen in Herndon, VA, Oct 2026). Regularly $7 to $10", "Most markets; no card needed"],
     ["Wednesday", "Kroger family (Fry's, King Soopers, Fred Meyer, Smith's, QFC)", "Wednesday Only Snowfox promo rolls, $6 (was $5 until 2025)", "Select states; Snowfox counters only"],
     ["Wednesday", "Safeway / Albertsons", "$5.99 to $6 Zenshi rolls in many divisions", "Select states"],
     ["Wednesday", "Food Lion", "$5 select Hissho rolls", "Mid-Atlantic & Southeast; no card needed"],
@@ -567,15 +567,14 @@ function sushiPage(deals) {
     ["Friday", "Safeway / Albertsons", "$5 Friday: fresh sushi rolls for $5, alongside other prepared-food deals", "Confirmed in California ads; not in the DC-area ad (November 2026). Free Safeway for U account needed"],
     ["Friday", "Harris Teeter", "$6 select Zenshi rolls: California, Vegetable, Spicy Tuna and Spicy Salmon (regularly about $9.49 to $10.49), in store, while supplies last", "Southeast & Mid-Atlantic; seen in store October 2, 2026"],
     ["Wednesday", "Hy-Vee", "Buy one Nori Sushi, get one free, limit 4 (Daily Dining Deals ad, through January 3, 2027)", "Midwest; each store posts its own ad"],
-    ["Wednesday", "H-E-B", "Select Sushiya rolls $7 (repeats on Saturdays)", "Texas"],
+    ["Wednesday", "H-E-B", "Select Sushiya rolls $7; best on rolls that are normally $9 to $11", "Texas"],
     ["Wednesday", "Meijer", "Select rolls $5.99 (recently raised from $5)", "Midwest; participating stores"],
     ["Wednesday", "ShopRite", "Select rolls $5.99", "NJ, NY, PA, CT, DE & MD; store-run"],
     ["Wednesday", "Stop & Shop", "Red Label sushi $5.99", "Northeast; participating stores"],
     ["Wednesday", "Giant Food", "Select Hissho rolls reported at $5.99 (not confirmed by Giant; check your store)", "DC, MD, VA & DE"],
     ["Wednesday", "Giant Eagle / Market District", "Select sushi about $5, some stores 4 to 7 PM only", "PA, OH, WV, MD & IN; participating stores"],
-    ["Saturday", "H-E-B", "$7 Saturday: select Sushiya rolls $7", "Texas"],
     ["Friday", "Whole Foods Market", "Sushi Friday discount needs a paid Amazon Prime membership; the guide lists no-membership alternatives", "National"],
-    ["Every day", "Wegmans", "$5 California roll at the everyday price, no deal day needed (seen at the Reston, VA store)", "Northeast & Mid-Atlantic"],
+    ["No deal day", "Wegmans", "California roll $6.99 every day at the Reston, VA store; no weekly sushi price", "Northeast & Mid-Atlantic"],
     ["Every week", "Publix deli", "Sub of the Week: $2 off the featured whole sub", "FL & Southeast; counter, online or app"],
   ];
   // Internal links (Search Console, 2026-10-12: these store guides were in the sitemap but linked from
@@ -635,7 +634,7 @@ ${crumbScript("Sushi Deals", "sushi-deals")}
   <div class="tblwrap"><table class="tbl"><tr><th>Day</th><th>Store</th><th>The deal</th><th>Where / what you need</th></tr>
 ${tableRows}
 </table></div>
-  <div class="note">Good to know: most grocery sushi counters are run by dedicated sushi companies (AFC, Snowfox, Zenshi, Oumi, Hissho) and rolls are made fresh that day, not factory-packed. Sushi-day pricing is while supplies last, and selection is usually the classics: California, spicy tuna, shrimp, and veggie rolls.</div>
+  <div class="note">Good to know: most grocery sushi counters are run by dedicated sushi companies (AFC, Snowfox, Zenshi, Hissho) and rolls are made fresh that day, not factory-packed. Sushi-day pricing is while supplies last, and selection is usually the classics: California, spicy tuna, shrimp, and veggie rolls.</div>
   ${todaysBlock}
   ${EMAIL_CAPTURE}
   <nav class="chains"><strong>Sushi &amp; poke pages:</strong> <a href="/kura-sushi-deals">Kura Sushi</a> &middot; <a href="/pokeworks-deals">Pokeworks</a> &middot; <a href="/sarku-japan-deals">Sarku Japan</a> &middot; <a href="/publix-deals">Publix</a> &middot; <a href="/kroger-deals">Kroger</a> &middot; <a href="/sprouts-deals">Sprouts</a> &middot; <a href="/safeway-deals">Safeway</a> &middot; <a href="/harris-teeter-deals">Harris Teeter</a> &middot; <a href="/">All of today&#39;s deals</a></nav>
@@ -887,7 +886,7 @@ const DAY_LINKS = {
   wednesday: [["The Fresh Market $7 meals", "fresh-market-7-dollar-meals"], ["Publix", "publix-5-sushi-wednesday"], ["Sprouts", "sprouts-sushi-wednesday"], ["Kroger family", "kroger-sushi-wednesday"], ["Hannaford", "hannaford-sushi-wednesday"], ["Hy-Vee", "hy-vee-sushi-wednesday"], ["H-E-B", "heb-sushi-wednesday"], ["Meijer", "meijer-sushi-wednesday"], ["ShopRite", "shoprite-sushi-wednesday"]],
   thursday: [["The Fresh Market $7 roasted chicken", "fresh-market-7-dollar-meals"]],
   friday: [["Safeway $5 Friday", "safeway-5-friday-sushi"], ["Harris Teeter $6 sushi", "harris-teeter-5-sushi-friday"], ["Smoothie King Free Upsize Friday", "smoothie-king-free-upsize-friday"], ["Whole Foods Sushi Friday (needs Prime)", "whole-foods-sushi-friday"]],
-  saturday: [["H-E-B $7 Saturday sushi", "heb-sushi-wednesday"]],
+  saturday: [["Every grocery sushi day", "sushi-deals"]],
 };
 const dayLinksHtml = day => { const l = DAY_LINKS[day]; return l && l.length ? `<p class="tag"><strong>Guides:</strong> ${l.map(([t, s]) => `<a href="/${s}">${esc(t)}</a>`).join(" &middot; ")}</p>` : ""; };
 const DAY_NOTES = {
@@ -896,7 +895,7 @@ const DAY_NOTES = {
   wednesday: "Wednesday is grocery sushi day almost everywhere: Publix, Food Lion, Weis and Hannaford run $5 select rolls, Lowes Foods $4.99, Sprouts $5 or $6, Kroger-family stores, Raley's and Heinen's $6, H-E-B $7, and Meijer, ShopRite, Earth Fare and Stop & Shop $5.99, while Hy-Vee runs buy one, get one free. All of it is at the in-store counter. Go before the lunch rush: the cheapest rolls sell out first.",
   thursday: "Chains tend to preview weekend offers on Thursdays: check the app deal tabs tonight for anything expiring Sunday.",
   friday: "Friday is grocery deal day: many Safeway and Albertsons divisions run $5 Friday on prepared foods like sushi and 8-piece chicken, Harris Teeter sells four Zenshi rolls for $6 on Fridays.",
-  saturday: "Weekends skew toward family bundles and delivery-app promos: single-visit value boxes still apply, breakfast deals run later than weekdays, and H-E-B repeats its $7 select-roll sushi price on Saturdays across Texas.",
+  saturday: "Weekends skew toward family bundles and delivery-app promos: single-visit value boxes still apply, and breakfast deals run later than weekdays.",
   sunday: "Sunday is prep-for-the-week day: stack what\u2019s left of weekend offers, and remember most app deal tabs refresh Monday morning.",
 };
 
@@ -959,11 +958,13 @@ ${ENDS_SCRIPT}
 
 const EXPLAINERS = [
   { slug: "publix-5-sushi-wednesday", brand: "Publix", chainSlug: "publix-deals", day: 3,
-    title: "Publix $5 Sushi Wednesday: What's $5, Which Stores & Tips (2026)",
+    title: "Publix $5 Sushi Wednesday: Normal Prices and What You Save",
     h1: "Publix $5 Sushi Wednesday",
-    desc: "Every Wednesday, Publix stores with a sushi counter sell select fresh-made rolls for $5 (regularly about $8 to $10). No coupon or app needed. Which rolls, which stores, and when to go.",
+    desc: "Every Wednesday, Publix stores with a sushi counter sell select fresh-made rolls for $5 (regularly about $8 to $10). No coupon or app needed. See what each roll normally costs, from $7.99 to $11.49, so you pick the one that saves the most.",
     answer: "Every Wednesday, Publix stores with an in-store sushi counter sell select fresh-made rolls for <strong>$5 each</strong>, regularly about $8 to $10. The lineup is the classics: spicy tuna, California, spicy shrimp and similar rolls. No coupon, card or app is needed. It runs at participating stores across Florida and the Southeast, while supplies last.",
-    facts: [["Day", "Every Wednesday, all day while supplies last"], ["Price", "$5 per select roll (regularly about $8 to $10)"], ["What", "Select fresh-made classic rolls: spicy tuna, California, spicy shrimp and more"], ["Where", "Publix stores with a sushi counter: Florida and the Southeast"], ["What you need", "Nothing: no coupon, card or app"], ["Verified", "Re-checked weekly by DailyBite and listed in the daily deal feed every Wednesday"]],
+    facts: [["Day", "Every Wednesday, all day while supplies last"], ["Price", "$5 per select roll (regularly $7.99 to $9.99)"], ["Biggest saving", "Spicy tuna, normally $9.99"], ["What", "Select fresh-made classic rolls: spicy tuna, California, spicy shrimp and more"], ["Where", "Publix stores with a sushi counter: Florida and the Southeast"], ["What you need", "Nothing: no coupon, card or app"], ["Before you go", "Stores set this themselves, so check the sign on the sushi case. DailyBite lists it on Wednesdays"]],
+    table: { head: ["Roll (10 pieces)", "Normal price", "Saved at $5"], rows: [["California", "$7.99", "$2.99"], ["Spicy salmon", "$9.49", "$4.49"], ["Spicy tuna", "$9.99", "$4.99"], ["Crunchy", "$9.99", "$4.99"], ["Crunchy shrimp tempura", "$11.49", "$6.49"]],
+      note: "Normal prices read on publix.com on December 31, 2026, for the West River store in Tampa. Each store picks its own $5 rolls, and the crunchy and tempura rolls are often left out." },
     faq: [["Is Publix sushi $5 every Wednesday?", "Yes, at participating stores with a sushi counter. It is a standing weekly promotion, not a limited-time offer, though a few stores opt out or run it on different terms, so check the sushi case sign."],
       ["Which rolls are $5?", "Select classic rolls, typically spicy tuna, California and spicy shrimp, plus veggie and similar rolls depending on the store. Premium and specialty rolls and party platters are usually excluded."],
       ["Do I need a coupon or the Publix app?", "No. The $5 price is on the shelf tag at the counter. Nothing to clip or scan."],
@@ -971,22 +972,22 @@ const EXPLAINERS = [
       ["Does every Publix have a sushi counter?", "No. Most larger Florida and Southeast stores do; smaller stores may not. The store locator on publix.com lists departments, or call ahead."]],
     more: `<p>Grocery sushi counters are usually run by dedicated sushi companies, and the rolls are made fresh that day, not factory-packed. The Wednesday price is roughly a third to half off the everyday price, which makes it one of the best value healthy lunches in the Southeast. If Wednesday doesn't suit, <a href="/sushi-deals" style="color:var(--accent2)">other chains run their own sushi days</a>: Sprouts and Kroger on Wednesday, Safeway and Harris Teeter on Friday.</p>` },
   { slug: "sprouts-sushi-wednesday", brand: "Sprouts", chainSlug: "sprouts-deals", day: 3,
-    title: "Sprouts Sushi Wednesday: $5 or $6 Oumi Rolls Every Week (2026)",
+    title: "Sprouts Sushi Wednesday: $5 or $6 Rolls Every Week (2026)",
     h1: "Sprouts Sushi Wednesday",
-    desc: "Every Wednesday, most Sprouts Farmers Market stores sell select Oumi sushi rolls for $5 or $6, regularly $8 to $10. No coupon or app needed. What's included and how it works.",
-    answer: "Every Wednesday, most Sprouts Farmers Market locations sell select rolls from the in-store Oumi sushi case for <strong>$5 or $6 each</strong>, regularly $8 to $10. Sprouts' own sushi page and FAQ say $5 for select items; DailyBite was charged $6 at the Herndon, Virginia store in October 2026, so the price depends on the store. Walk in, pick a marked roll, and pay at the register. No coupon, card or app is needed.",
-    facts: [["Day", "Every Wednesday, while supplies last"], ["Price", "$5 per select roll per Sprouts' own site; $6 at some stores (regularly $8 to $10)"], ["What", "Select Oumi rolls from the in-store sushi case"], ["Where", "Most Sprouts markets (the chain's own FAQ describes the promotion)"], ["What you need", "Nothing: no coupon, card or app"], ["Verified", "Price checked in store by DailyBite in October 2026; listed in the daily deal feed every Wednesday"]],
-    faq: [["Which Sprouts rolls are on sale on Wednesday?", "Select rolls marked in the sushi case, usually the classic California, spicy tuna and veggie-style rolls. The exact selection varies by store and by week."],
+    desc: "Every Wednesday, most Sprouts Farmers Market stores sell select sushi rolls for $5 or $6, regularly $7 to $10. No coupon or app needed. What's included and how it works.",
+    answer: "Every Wednesday, most Sprouts Farmers Market locations sell select rolls from the in-store sushi case for <strong>$5 or $6 each</strong>, regularly $7 to $10. Sprouts' own sushi page and FAQ say $5 for select items; DailyBite was charged $6 at the Herndon, Virginia store in October 2026, so the price depends on the store. Walk in, pick a marked roll, and pay at the register. No coupon, card or app is needed.",
+    facts: [["Day", "Every Wednesday, while supplies last"], ["Price", "$5 per select roll per Sprouts' own site; $6 at some stores (regularly $7 to $10)"], ["What", "Select rolls from the in-store sushi case"], ["Where", "Most Sprouts markets (the chain's own FAQ describes the promotion)"], ["What you need", "Nothing: no coupon, card or app"], ["Verified", "Price checked in store by DailyBite in October 2026; listed in the daily deal feed every Wednesday"]],
+    faq: [["Which Sprouts rolls are on sale on Wednesday?", "Look for the marked rolls in the sushi case. Regular prices on Sprouts' own shop are $6.99 for veggie, $7.99 for California, $8.99 for Philadelphia or spicy California and $9.99 for spicy tuna, so spicy tuna saves the most when it is included."],
       ["Do I need a Sprouts account or coupon?", "No. The Wednesday price is applied at the register for the marked rolls."],
-      ["Is it every Sprouts store?", "Most markets participate. A small number of stores without an Oumi counter, or in select regions, may not, so check the case signage or ask the sushi staff."],
+      ["Is it every Sprouts store?", "Most markets participate. A small number of stores without a sushi counter, or in select regions, may not, so check the case signage or ask the sushi staff."],
       ["When do the $5 rolls sell out?", "Rolls are made fresh in the morning; busy stores can run short of the $5 selection by mid-afternoon, so lunch is the safest time."]],
-    more: `<p>Sprouts' sushi counters are run by Oumi, which makes rolls in-store the same day. The Wednesday deal is the healthy-eating equivalent of a lunch special: a full roll for the price of a sandwich. See <a href="/sushi-deals" style="color:var(--accent2)">every grocery sushi day by weekday</a>, and today's live Sprouts deals on the <a href="/sprouts-deals" style="color:var(--accent2)">Sprouts page</a>.</p>` },
+    more: `<p>Sprouts' online shop now lists its rolls under Hissho Sushi, while its FAQ still names Oumi. The Wednesday price works the same either way. See <a href="/sushi-deals" style="color:var(--accent2)">every grocery sushi day by weekday</a>, and today's live Sprouts deals on the <a href="/sprouts-deals" style="color:var(--accent2)">Sprouts page</a>.</p>` },
   { slug: "kroger-sushi-wednesday", brand: "Kroger", chainSlug: "kroger-deals", day: 3,
     title: "Kroger Sushi Wednesday: $6 'Wednesday Only' Rolls (2026)",
     h1: "Kroger Sushi Wednesday",
     desc: "Kroger-family stores run a Wednesday Only sushi promotion at their Snowfox and Zenshi counters: select rolls at a flat promo price, now $6. Which banners, which rolls, and whether you need a Kroger Plus card.",
     answer: "Kroger and its banner stores (Fred Meyer, Fry's, King Soopers, Smith's, QFC, Ralphs and others) run a <strong>Wednesday Only</strong> sushi promotion at their Snowfox and Zenshi counters: select rolls such as spicy tuna, California and Philly at a flat promo price, <strong>$6 a roll</strong> as of September 2026 (it was $5 through 2025). A free Kroger Plus card may be needed for the promo price in some divisions.",
-    facts: [["Day", "Every Wednesday ('Wednesday Only' SKUs on kroger.com and in-store)"], ["Price", "$6 per select roll (was $5 until 2025)"], ["What", "Select Snowfox and Zenshi rolls: spicy tuna, California, Philly and similar"], ["Where", "Kroger, Fred Meyer, Fry's, King Soopers, Smith's, QFC, Ralphs and other Kroger banners with a sushi counter"], ["What you need", "Usually nothing; a free Kroger Plus card is required for the promo price at some stores"], ["Verified", "Re-checked weekly by DailyBite and listed in the daily deal feed every Wednesday"]],
+    facts: [["Day", "Every Wednesday ('Wednesday Only' SKUs on kroger.com and in-store)"], ["Price", "$6 per select roll (was $5 until 2025)"], ["What", "Select Snowfox and Zenshi rolls: spicy tuna, California, Philly and similar"], ["Where", "Kroger, Fred Meyer, Fry's, King Soopers, Smith's, QFC, Ralphs and other Kroger banners with a sushi counter"], ["What you need", "Usually nothing; a free Kroger Plus card is required for the promo price at some stores"], ["Before you go", "Stores set this themselves, so check the sign on the sushi case. DailyBite lists it on Wednesdays"]],
     faq: [["Which Kroger stores have $5 sushi on Wednesday?", "Stores with an in-store Snowfox or Zenshi sushi counter across the Kroger family of banners. The promotion is chain-wide but the price and lineup are set by division, so a King Soopers and a Ralphs may differ."],
       ["Do I need a Kroger Plus card?", "Sometimes. In several divisions the Wednesday price is a card price; the card is free and can be created at the register or in the app in a minute."],
       ["Which rolls are included?", "The 'Wednesday Only' rolls are usually the classics: spicy tuna, California, Philadelphia and a veggie option. Premium rolls and platters are excluded."],
@@ -995,15 +996,15 @@ const EXPLAINERS = [
   { slug: "safeway-5-friday-sushi", brand: "Safeway", chainSlug: "safeway-deals", day: 5,
     title: "Safeway $5 Friday Sushi: How It Works, Which Rolls (2026)",
     h1: "Safeway $5 Friday: Sushi for $5",
-    desc: "Safeway and Albertsons run $5 Friday every week: fresh sushi rolls for $5 (regularly $8 to $10) plus other prepared foods like an 8-piece chicken. How it works, what's in the lineup, and whether you need a Safeway for U account.",
-    answer: "Every Friday, Safeway and Albertsons stores run <strong>$5 Friday</strong>: a rotating lineup of items priced at $5, which in most divisions includes <strong>fresh sushi rolls for $5</strong> (regularly $8 to $10) alongside other prepared foods such as an 8-piece fried chicken bag. The lineup posts on Wednesdays in the weekly ad, varies by division, and a free Safeway for U account may be needed for the price.",
-    facts: [["Day", "Every Friday, while supplies last"], ["Price", "$5 per select sushi roll (regularly $8 to $10)"], ["What", "Select fresh sushi rolls plus other $5 Friday prepared foods; the lineup rotates weekly"], ["Where", "Safeway and Albertsons divisions that run $5 Friday (most of the West, Mountain states and Mid-Atlantic)"], ["What you need", "A free Safeway for U account in some divisions; the ad states it"], ["Verified", "Re-checked weekly by DailyBite and listed in the daily deal feed every Friday"]],
-    faq: [["Is Safeway sushi $5 every Friday?", "In divisions that run $5 Friday, sushi is one of the most common items in the lineup, but it is not guaranteed every single week. Check the weekly ad, which posts on Wednesday, for that Friday's list."],
+    desc: "Some Safeway areas put fresh sushi on the $5 Friday list and many don't. Northern California had it for January 1 to 3, 2027. Which areas showed it, and how to check yours in a minute.",
+    answer: "$5 Friday is a list of items that Safeway and its sister stores sell for $5, and in some areas it includes <strong>fresh sushi for $5</strong>. The list is set area by area. In the ads for the first week of January 2027, <strong>Northern California Safeway</strong> and <strong>Southern California Vons and Albertsons</strong> had $5 sushi. Safeway ads for Northern Virginia, Seattle, Denver and Phoenix did not. Check your weekly ad on Wednesday. You need a free for U account.",
+    facts: [["Day", "Every Friday, while supplies last"], ["Price", "$5 per select sushi roll (regularly $8 to $10)"], ["What", "Select fresh sushi rolls plus other $5 Friday prepared foods; the lineup rotates weekly"], ["Where", "First week of January 2027: Northern California Safeway, plus Vons and Albertsons in Southern California. Not in the ads checked for Northern Virginia, Seattle, Denver or Phoenix"], ["What you need", "A free Safeway for U account in some divisions; the ad states it"], ["Verified", "December 31, 2026, in the official weekly ads"]],
+    faq: [["Is Safeway sushi $5 every Friday?", "No. It depends on your area and the week. Check the weekly ad, which posts on Wednesday, for that Friday's list."],
       ["Do I need Safeway for U?", "Often yes: many divisions price $5 Friday items as member prices. The account is free and takes a minute to create in the app or at the register."],
       ["What else is $5 on Fridays?", "Typical lineups include an 8-piece chicken, a family-size salad, bakery items and sometimes a pizza. Sushi and the chicken are the reliable prepared-food picks."],
       ["Is it Safeway or Albertsons?", "Both. $5 Friday runs across the Albertsons Companies banners (Safeway, Albertsons, Vons, Tom Thumb, Randalls, Jewel-Osco, ACME, Shaw's) in the divisions that participate."],
-      ["Is there a Wednesday sushi deal too?", "Many Safeway divisions also price Zenshi rolls at $5.99 to $6 on Wednesdays. Friday is the better price when sushi makes the $5 Friday list."]],
-    more: `<p>$5 Friday is the single most reliable grocery prepared-food deal in the country because it is built into the weekly ad rather than run at the counter's discretion. If sushi is missing from your division's list one week, the <a href="/sushi-deals" style="color:var(--accent2)">grocery sushi guide</a> shows the other chains' days, and the <a href="/safeway-deals" style="color:var(--accent2)">Safeway page</a> carries whatever DailyBite verified today.</p>` },
+      ["Is it Friday only?", "Usually. The Northern California ad for the first week of January 2027 ran it Friday through Sunday."]],
+    more: `<p>If sushi is missing from your division's list one week, the <a href="/sushi-deals" style="color:var(--accent2)">grocery sushi guide</a> shows the other chains' days, and the <a href="/safeway-deals" style="color:var(--accent2)">Safeway page</a> carries whatever DailyBite verified today.</p>` },
   // Harris Teeter: the $5 price dated from the 2024 launch. The owner saw the current sign in a
   // Reston, VA store on 2026-10-02: Zenshi rolls, $6, four varieties. The slug keeps the old "5"
   // so the indexed URL does not break.
@@ -1022,27 +1023,29 @@ const EXPLAINERS = [
   { slug: "panera-4-99-mix-and-match", brand: "Panera", chainSlug: "panera-deals", day: null,
     title: "What Is the $4.99 Special at Panera? Mix & Match (2026)",
     h1: "Panera's $4.99 Special: Mix & Match",
-    desc: "Panera's $4.99 special is the Mix & Match value menu: half-size soups, salads and sandwiches from a set list for $4.99 each, every item with a free side. What's on it, how to order, and how to build a full meal under $10.",
-    answer: "Panera's $4.99 special is the <strong>Mix &amp; Match value menu</strong>: half-size soups, half salads and half sandwiches from a set list of roughly ten items, <strong>$4.99 each</strong>, and every item comes with a free side (baguette, chips or an apple). Pair any two for a full meal under $10. It is an everyday menu, not a limited-time promotion, at participating bakery-cafes.",
-    facts: [["Price", "$4.99 per item, every item with a free side"], ["What", "Half-size soups, half salads and half sandwiches from a roughly 10-item list (Toasted Italiano, Fuji Apple Chicken and more)"], ["When", "Every day, all day, at participating bakery-cafes"], ["How to order", "In the cafe, at the kiosk, in the Panera app or online; no code needed"], ["Account needed", "No; a free MyPanera account is optional"], ["Verified", "Re-checked every morning by DailyBite as a standing value menu"]],
+    desc: "Panera's $4.99 Mix & Match menu needs at least two items, so the real price is $9.98 with one free side. What's on it, how to order it, and how to keep it healthy.",
+    answer: "Panera's $4.99 special is the <strong>Mix &amp; Match value menu</strong>: cups of soup, half salads and half sandwiches from a set list, <strong>$4.99 each</strong>. You have to order <strong>at least two</strong>, so the lowest price is <strong>$9.98</strong>. Each order comes with one free side: baguette, chips or an apple. It is an everyday menu at participating cafes.",
+    facts: [["Price", "$4.99 per item, two items minimum ($9.98)"], ["Free side", "One per order: baguette, chips or an apple"], ["What", "Cups of soup, half salads and half sandwiches from an 11-item list (June 2026)"], ["When", "Every day, all day, at participating bakery-cafes"], ["How to order", "Order it as Mix & Match in the cafe, at the kiosk, in the app or online. No code and no substitutions; delivery can cost more"], ["Account needed", "No; a free MyPanera account is optional"], ["Verified", "Terms read in Panera's press releases, December 31, 2026. The latest one that states $4.99 is from June 2026, so check the price at your cafe"]],
     faq: [["Is the $4.99 deal at every Panera?", "It is a national menu at participating bakery-cafes. A small number of locations, and some airport and campus cafes, price differently, so check the menu board or app for your cafe."],
       ["Do I need the Panera app or MyPanera?", "No. The $4.99 price shows on the regular menu. The app is convenient for ordering ahead, and MyPanera is free, but neither is required."],
       ["What items are $4.99?", "A set list of half-size soups, half salads and half sandwiches, roughly ten items that rotate seasonally, such as Toasted Italiano and Fuji Apple Chicken salad. Full-size items and premium sandwiches are not included."],
-      ["Is a side really free?", "Yes: each Mix & Match item includes a choice of baguette, chips or an apple at no charge."],
-      ["What's the cheapest filling meal?", "Two Mix & Match items, for example a half sandwich and a cup of soup with the baguette sides, comes to $9.98 before tax and is a complete lunch."]],
-    more: `<p>This is the deal Panera searchers most often ask about, and it is one of the few standing value menus at a healthier chain, which is why it appears in DailyBite's daily list most days. For today's verified Panera promo codes and app offers, which change more often than the value menu, see the <a href="/panera-deals" style="color:var(--accent2)">Panera page</a>.</p>` },
+      ["Can I buy just one item for $4.99?", "No. Panera's terms set a minimum of two different Mix & Match items, so an order starts at $9.98 before tax."],
+      ["Is a side really free?", "Yes, one side per order: a baguette, chips or an apple. It is not one side for each item."],
+      ["What's the cheapest filling meal?", "Two Mix & Match items, for example a half salad and a cup of soup with an apple, come to $9.98 before tax."]],
+    more: `<p>This is the deal Panera searchers most often ask about, and it is one of the few standing value menus at a healthier chain. For today's verified Panera promo codes and app offers, which change more often than the value menu, see the <a href="/panera-deals" style="color:var(--accent2)">Panera page</a>.</p>` },
   { slug: "heb-sushi-wednesday", brand: "H-E-B", chainSlug: "heb-deals", day: 3,
-    title: "H-E-B $7 Sushi Wednesday (and $7 Saturday): Sushiya Rolls Explained (2026)",
+    title: "H-E-B $7 Sushi Wednesday: Which Rolls Are Worth It",
     h1: "H-E-B $7 Sushi Wednesday",
-    desc: "Every Wednesday and Saturday, H-E-B stores with a Sushiya counter sell select fresh rolls for $7, regularly $9 to $12. Which rolls, which stores, and when to go.",
-    answer: "Every Wednesday, H-E-B stores with an in-store Sushiya counter sell <strong>select fresh rolls for $7</strong>, regularly about $9 to $12, and the same $7 price repeats on <strong>Saturdays</strong>. No coupon or app is needed. H-E-B's own coupon fine print names both promotions ('Sushi Wednesdays' and '$7 Saturdays'), so they are chain-wide, though selection varies by store.",
-    facts: [["Days", "Every Wednesday and every Saturday, while supplies last"], ["Price", "$7 per select roll (regularly about $9 to $12)"], ["What", "Select Sushiya rolls made fresh in store: California, spicy tuna, salmon and similar classics"], ["Where", "H-E-B stores across Texas with a Sushiya counter"], ["What you need", "Nothing: no coupon, card or app"], ["Verified", "Re-checked weekly by DailyBite and listed in the daily deal feed on Wednesdays and Saturdays"]],
-    faq: [["Is H-E-B sushi $5 or $7 on Wednesday?", "It is $7 in 2026. Older posts mention $5, but the current Sushiya promotion prices select rolls at $7 on Wednesdays and Saturdays."],
-      ["Which rolls are $7?", "Select rolls marked in the Sushiya case, usually the classics. Premium rolls, combo packs and party trays are excluded, and the selection differs by store."],
-      ["Do I need an H-E-B account or the app?", "No. The $7 price is on the case tag. Digital coupons in the app are separate and usually exclude the Wednesday and Saturday specials."],
-      ["When do the $7 rolls sell out?", "Sushiya counters make rolls fresh in the morning; big stores can run short of the $7 selection by dinner, so lunch is the safest time."]],
-    more: `<p>H-E-B's Sushiya counters are among the largest in-store sushi programs in the country, and the twice-weekly $7 price is the most consistent sushi deal in Texas. See <a href="/sushi-deals" style="color:var(--accent2)">every grocery sushi day by weekday</a>, and today's verified H-E-B deals on the <a href="/heb-deals" style="color:var(--accent2)">H-E-B page</a>.</p>` },
-  { slug: "hy-vee-sushi-wednesday", brand: "Hy-Vee", chainSlug: "hy-vee-deals", day: 3,
+    desc: "Some H-E-B rolls cost less than $7 every day, so the Wednesday price only helps on certain ones. Regular prices for 16 Sushiya rolls and what you save on each.",
+    answer: "On Wednesdays, H-E-B's Sushiya counters sell <strong>select rolls for $7</strong>. Skip it for a California roll, which is <strong>$5.49 every day</strong>. The $7 price pays off on rolls that normally cost $8.99 to $10.99, such as Firecracker, Rio Grande, San Antonio or Rainbow, if your store includes them. No coupon or app is needed.",
+    facts: [["Day", "Wednesdays, while supplies last"], ["Price", "$7 for select rolls"], ["Best saving", "Rolls that are normally $8.99 or more"], ["Not worth it", "California ($5.49), Spicy California ($5.99) and avocado cucumber ($4.99) cost less than $7 every day"], ["Where", "Texas H-E-B stores with a Sushiya counter. The rolls included vary by store"], ["Checked", "Regular prices read on heb.com on December 31, 2026. H-E-B doesn't post the $7 list online"]],
+    table: { head: ["Roll (10 pieces)", "Regular price", "Saved at $7"], rows: [["Avocado cucumber", "$4.99", "None"], ["California", "$5.49", "None"], ["Spicy California", "$5.99", "None"], ["Philadelphia, imitation crab", "$5.99", "None"], ["Crunchy California", "$7.99", "$0.99"], ["Spicy tuna", "$7.99", "$0.99"], ["Philadelphia, smoked salmon", "$7.99", "$0.99"], ["Firecracker", "$8.99", "$1.99"], ["Rio Grande", "$8.99", "$1.99"], ["San Antonio", "$9.99", "$2.99"], ["Temptation", "$9.99", "$2.99"], ["Houstonian", "$9.99", "$2.99"], ["Gulf Coast", "$9.99", "$2.99"], ["Rainbow", "$10.99", "$3.99"], ["Austin", "$10.99", "$3.99"], ["Spicy Poke", "$10.99", "$3.99"]],
+      note: "The saving applies only if your store includes that roll in the Wednesday price. Prices can differ by store." },
+    faq: [["Is H-E-B sushi $5 or $7 on Wednesday?", "The Wednesday price is $7 for select rolls. Older posts mention $5. A plain California roll is $5.49 any day of the week."],
+      ["Which rolls are $7?", "Your store decides, so look for the Wednesday sign on the Sushiya case. Combo packs and party trays are usually not included."],
+      ["Is there a $7 Saturday too?", "H-E-B's coupon fine print mentions $7 Saturdays but doesn't say what is included. Ask at the counter before making a trip for it."],
+      ["Do I need an H-E-B account or the app?", "No. The Wednesday price is on the case tag."]],
+    more: `<p>For other stores and days, see <a href="/sushi-deals" style="color:var(--accent2)">every grocery sushi day by weekday</a>. H-E-B offers running today are on the <a href="/heb-deals" style="color:var(--accent2)">H-E-B page</a>.</p>` },  { slug: "hy-vee-sushi-wednesday", brand: "Hy-Vee", chainSlug: "hy-vee-deals", day: 3,
     title: "Hy-Vee Sushi Wednesday: Buy One Nori Sushi, Get One Free (2026)",
     h1: "Hy-Vee Sushi Wednesday",
     desc: "On Wednesdays, Hy-Vee's Daily Dining Deals ad lists Nori Sushi as buy one, get one free, limit 4, through January 3, 2027. How it works and how to check your store.",
@@ -1058,7 +1061,7 @@ const EXPLAINERS = [
     h1: "ShopRite $5.99 Sushi Wednesday",
     desc: "Every Wednesday, participating ShopRite stores sell select fresh sushi rolls for $5.99, regularly $8 to $10. Which rolls, which stores, and how it works.",
     answer: "Every Wednesday, participating ShopRite stores sell <strong>select fresh sushi rolls for $5.99</strong>, regularly $8 to $10: spicy crab, California, shrimp and similar rolls from the in-store counter. It is in-store only and needs no coupon or card. ShopRite stores are independently owned, so the deal is run store by store and the selection varies.",
-    facts: [["Day", "Every Wednesday, while supplies last"], ["Price", "$5.99 per select roll (regularly $8 to $10)"], ["What", "Select fresh rolls from the in-store sushi counter"], ["Where", "Participating ShopRite stores in New Jersey, New York, Pennsylvania, Connecticut, Delaware and Maryland"], ["What you need", "Nothing: no coupon, card or app"], ["Verified", "Re-checked weekly by DailyBite and listed in the daily deal feed every Wednesday"]],
+    facts: [["Day", "Every Wednesday, while supplies last"], ["Price", "$5.99 per select roll (regularly $8 to $10)"], ["What", "Select fresh rolls from the in-store sushi counter"], ["Where", "Participating ShopRite stores in New Jersey, New York, Pennsylvania, Connecticut, Delaware and Maryland"], ["What you need", "Nothing: no coupon, card or app"], ["Before you go", "Stores set this themselves, so check the sign on the sushi case. DailyBite lists it on Wednesdays"]],
     faq: [["Is it every ShopRite?", "Most stores with a sushi counter run it, and many post it on their store Facebook pages each week, but because ShopRite is a cooperative of independent owners, a few stores skip it or price differently."],
       ["Which rolls are $5.99?", "Select rolls marked in the case, typically spicy crab, California, shrimp and veggie rolls. Specialty rolls and platters are excluded."],
       ["Do I need a Price Plus card?", "No. The Wednesday price is on the case tag. The free Price Plus card is only needed for digital coupons."],
@@ -1069,7 +1072,7 @@ const EXPLAINERS = [
     h1: "Meijer Sushi Wednesday",
     desc: "Every Wednesday, participating Meijer stores sell select fresh sushi rolls for $5.99 (recently raised from $5). What's included and which stores.",
     answer: "Every Wednesday, participating Meijer stores sell <strong>select fresh sushi rolls for $5.99</strong>, a price that was $5 until recently. Rolls are made in store that day, the deal is a case price with no coupon or mPerks needed, and selection varies by store.",
-    facts: [["Day", "Every Wednesday, while supplies last"], ["Price", "$5.99 per select roll (regularly $8 to $10); was $5 before the 2025 increase"], ["What", "Select fresh rolls from the in-store sushi counter"], ["Where", "Participating Meijer stores in Michigan, Ohio, Indiana, Illinois, Kentucky and Wisconsin"], ["What you need", "Nothing: no coupon, card or app"], ["Verified", "Re-checked weekly by DailyBite and listed in the daily deal feed every Wednesday"]],
+    facts: [["Day", "Every Wednesday, while supplies last"], ["Price", "$5.99 per select roll (regularly $8 to $10); was $5 before the 2025 increase"], ["What", "Select fresh rolls from the in-store sushi counter"], ["Where", "Participating Meijer stores in Michigan, Ohio, Indiana, Illinois, Kentucky and Wisconsin"], ["What you need", "Nothing: no coupon, card or app"], ["Before you go", "Stores set this themselves, so check the sign on the sushi case. DailyBite lists it on Wednesdays"]],
     faq: [["Is Meijer sushi still $5 on Wednesday?", "No. Most stores now price the Wednesday special at $5.99. It is still roughly 40% off the everyday price."],
       ["Which rolls are included?", "Select rolls marked in the case, usually California, spicy tuna, salmon and veggie rolls. Premium rolls and platters are excluded."],
       ["Do I need mPerks?", "No. The Wednesday price is on the shelf tag. mPerks is only for digital coupons and rewards."],
@@ -1079,8 +1082,8 @@ const EXPLAINERS = [
     title: "Publix Sub of the Week: How the $2-Off Deli Sub Deal Works (2026)",
     h1: "Publix Sub of the Week",
     desc: "Every week Publix takes $2 off one featured whole deli sub, in store, online or in the app. How to find this week's sub, example prices, and how to make it a healthy lunch.",
-    answer: "Every week, Publix takes <strong>$2 off one featured whole deli sub</strong>: a Boar's Head turkey sub for about $8.99 instead of $10.99, or the Publix Deli Ultimate Sub for about $7.99 instead of $9.99, for example. The featured sub changes with the weekly ad, you can customize it however you like, and it works at the counter, online and in the Publix app with no coupon.",
-    facts: [["When", "Every week, all week; the featured sub changes with the weekly ad"], ["Price", "$2 off the featured whole sub (typically $7.99 to $9.99 after the discount)"], ["What", "One featured whole sub each week, fully customizable (bread, cheese, toppings)"], ["Where", "Every Publix deli in Florida and the Southeast"], ["What you need", "Nothing: no coupon, card or app; ordering ahead in the app is optional"], ["Verified", "Re-checked weekly by DailyBite against the deli's weekly specials page"]],
+    answer: "Every week, Publix takes <strong>$2 off one featured whole deli sub</strong>: for example, the Boar's Head turkey sub was $9.49 instead of about $11.49 in the last week of December 2026. The featured sub changes with the weekly ad, you can customize it however you like, and it works at the counter, online and in the Publix app with no coupon.",
+    facts: [["When", "Every week, all week; the featured sub changes with the weekly ad"], ["Price", "$2 off the featured whole sub (the turkey sub was $9.49 in late December 2026)"], ["What", "One featured whole sub each week, fully customizable (bread, cheese, toppings)"], ["Where", "Every Publix deli in Florida and the Southeast"], ["What you need", "Nothing: no coupon, card or app; ordering ahead in the app is optional"], ["Verified", "Re-checked weekly by DailyBite against the deli's weekly specials page"]],
     faq: [["How do I know which sub is on sale this week?", "Publix lists it on the deli weekly specials page at publix.com, in the weekly ad, and in the app's order-ahead deli section. The deal runs for the full ad week."],
       ["Can I customize the sub?", "Yes. The $2 discount applies to the featured sub regardless of bread, cheese and toppings, so you can build it your way."],
       ["Does it work on half subs?", "The discount is on the whole sub. A whole sub is two meals for most people, which is part of the value."],
@@ -1122,7 +1125,7 @@ const EXPLAINERS = [
     faq: [["Is Whole Foods sushi $5 on Fridays?", "No. The Friday offer is buy one, get one 50% off packaged rolls for Prime members. Two rolls at $10 each would cost $15, or $7.50 apiece."],
       ["Do I need Amazon Prime?", "Yes. The offer is for Prime members only, and you identify yourself at checkout with the app code. Without Prime, the rolls are regular price."],
       ["Is the deal permanent?", "Whole Foods lists it for a dated window and has renewed it before. The window posted on October 19, 2026 runs October 7, 2026 through March 30, 2027 (the previous one ended October 6, 2026), so check the Whole Foods Days of Deals page for the current dates."],
-      ["Where can I get cheap sushi without a paid membership?", "Publix and Hannaford sell select rolls for $5 on Wednesdays with no membership. Sprouts charges $5 or $6 and Kroger-family stores $6 on Wednesdays, and Dierbergs $6 on Tuesdays. Wegmans sells a California roll for $5 every day at its Reston, Virginia store."],
+      ["Where can I get cheap sushi without a paid membership?", "Publix and Hannaford sell select rolls for $5 on Wednesdays with no membership. Sprouts charges $5 or $6 and Kroger-family stores $6 on Wednesdays, and Dierbergs $6 on Tuesdays."],
       ["Why doesn't DailyBite list this as a deal?", "Because it requires a paid membership. The daily list only includes offers anyone can claim, at most with a free account."]],
     more: `<p>If you already have Prime, the Friday offer is worth using on two higher-priced rolls, since the discount comes off the cheaper one. If you do not, the no-membership sushi days are the better value: see <a href="/publix-5-sushi-wednesday" style="color:var(--accent2)">Publix</a>, <a href="/sprouts-sushi-wednesday" style="color:var(--accent2)">Sprouts</a>, <a href="/hannaford-sushi-wednesday" style="color:var(--accent2)">Hannaford</a> and <a href="/kroger-sushi-wednesday" style="color:var(--accent2)">Kroger</a> on Wednesdays, or the full <a href="/sushi-deals" style="color:var(--accent2)">grocery sushi guide</a>.</p>` },
   { slug: "smoothie-king-free-upsize-friday", brand: "Smoothie King", chainSlug: "smoothie-king-deals", day: 5,
@@ -1138,17 +1141,18 @@ const EXPLAINERS = [
       ["Is it open to non-members?", "Not normally. Smoothie King opened it to all guests for summer 2025 only."]],
     more: `<p>A weekly special like this is listed in DailyBite's daily feed on Fridays only. See the <a href="/smoothie-king-deals" style="color:var(--accent2)">Smoothie King page</a> for anything else running today, and <a href="/food-deals-by-day" style="color:var(--accent2)">deals by day of the week</a> for the rest of the calendar.</p>` },
   { slug: "wegmans-sushi-prices", brand: "Wegmans",
-    title: "Wegmans Sushi Prices: The $5 California Roll, No Deal Day Needed (2026)",
+    title: "Wegmans Sushi Prices: Every Roll, and Is There a $5 Day? (2026)",
     h1: "Wegmans Sushi Prices",
-    desc: "Wegmans does not run a weekly sushi deal day. It does sell a California roll for $5 every day at its Reston, Virginia store. Shelf prices for the common rolls, checked on wegmans.com.",
-    answer: "Wegmans <strong>does not run a weekly sushi deal day</strong>: no official source shows one, and half-price claims on social media could not be confirmed. What it has instead is a low everyday price. At the Reston, Virginia store, a <strong>California roll is $5.00 every day</strong>, the same as the Wednesday price at chains that discount once a week. Prices vary by store.",
-    facts: [["Deal day", "None"], ["California roll (5 oz)", "$5.00"], ["Avocado cucumber roll", "$6.99"], ["Spicy shrimp roll", "$7.00"], ["Crunchy California roll", "$7.49"], ["Philadelphia roll", "$8.49"], ["Spicy tuna roll", "$8.99"], ["Checked", "October 2, 2026, on wegmans.com with the store set to Reston, Virginia. Other stores may differ."]],
-    faq: [["Does Wegmans have $5 sushi?", "Yes, for the California roll: $5.00 every day at the Reston, Virginia store when checked on October 2, 2026. Other rolls run from about $7 to $9."],
+    desc: "Wegmans has no weekly sushi deal day, and its California roll now costs $6.99, not $5. Prices for 14 rolls read on wegmans.com for the Reston, Virginia store, plus the chains that do run a $5 or $6 day.",
+    answer: "Wegmans <strong>does not run a weekly sushi deal day</strong>. At its Reston, Virginia store a <strong>California roll is $6.99</strong> and most other rolls are $7.49 to $10.49. The California roll was $5.00 there in October 2026, so the price has gone up. Prices vary by store.",
+    facts: [["Deal day", "None"], ["Cheapest roll", "California or avocado cucumber, $6.99"], ["Most rolls", "$7.49 to $10.49"], ["Checked", "December 31, 2026, on wegmans.com with the store set to Reston, Virginia"]],
+    table: { head: ["Roll (white rice)", "Price"], rows: [["California", "$6.99"], ["Avocado cucumber", "$6.99"], ["Crunchy California", "$7.49"], ["Philly California", "$7.49"], ["Spicy California salad", "$7.49"], ["Philadelphia", "$8.49"], ["Spicy shrimp", "$8.99"], ["Spicy tuna", "$8.99"], ["Shrimp tempura", "$9.49"], ["Coconut shrimp", "$9.49"], ["Shrimp kimbap", "$9.49"], ["Cajun hot honey king salmon", "$9.99"], ["Shrimp po boy volcano", "$10.49"], ["Crunchy teriyaki king salmon", "$10.49"]],
+      note: "Prices are for the Reston, Virginia store. Set your own store on wegmans.com to see yours." },
+    faq: [["Does Wegmans have $5 sushi?", "Not at the Reston, Virginia store. The California roll was $5.00 there in October 2026 and is $6.99 as of December 31, 2026."],
       ["Does Wegmans have a sushi Wednesday or half-price sushi?", "No official Wegmans source shows a weekly sushi day or a half-price offer. The only claims found were on social media."],
       ["Who makes Wegmans sushi?", "Wegmans sells it under its own name and makes it in house, rather than through an outside sushi company."],
       ["Are the prices the same at every Wegmans?", "No. Wegmans prices by store. Set your store on wegmans.com to see the price near you."]],
-    more: `<p>For a single roll, Wegmans' everyday California roll matches the best weekly deal price at other chains, with no need to plan around a day. For the chains that do discount once a week, see the <a href="/sushi-deals" style="color:var(--accent2)">grocery sushi guide</a>.</p>` },
-  // Rotisserie chicken comparison (owner request, 2026-10-02). Every price was read that day
+    more: `<p>If you want a roll for $5 or $6, go to a chain with a weekly sushi day instead. The <a href="/sushi-deals" style="color:var(--accent2)">grocery sushi guide</a> lists them by weekday.</p>` },  // Rotisserie chicken comparison (owner request, 2026-10-02). Every price was read that day
   // on the retailer's own site for the store named in the table, except Costco, which does
   // not list the chicken online (Consumer Reports, June 2026). Per-pound figures are
   // calculated only where the retailer states a weight. Lidl could not be verified and is
@@ -1156,9 +1160,9 @@ const EXPLAINERS = [
   { slug: "rotisserie-chicken-prices", brand: "Rotisserie Chicken",
     title: "Rotisserie Chicken Prices by Store (2026): Costco to Wegmans",
     h1: "Rotisserie Chicken Prices by Store",
-    desc: "What a whole hot rotisserie chicken costs at 16 grocery chains, checked on each store's own site on October 2, 2026: the cheapest without a membership, the best price per pound, and which discount days are real.",
+    desc: "What a whole hot rotisserie chicken costs at 16 grocery chains, checked on each store's own site: the cheapest without a membership, the best price per pound, and which discount days are real.",
     answer: "A whole hot rotisserie chicken costs <strong>from about $5 to $10</strong> depending on the store. The warehouse clubs are cheapest at <strong>$4.98 to $4.99 for about 3 pounds</strong>, but they need a paid membership. Without one, <strong>Walmart is $5.97</strong> nationwide and H-E-B's Hill Country Fare chicken is $4.97 in Texas. Most supermarkets charge $7 to $10 for a smaller bird, so the price per pound varies far more than the sticker price.",
-    facts: [["Cheapest overall", "Sam's Club $4.98, Costco $4.99, BJ's $4.99 (about 3 lb each; paid membership)"], ["Cheapest with no membership", "H-E-B Hill Country Fare $4.97 (Texas); Walmart $5.97 (2.25 lb)"], ["Best price per pound", "The warehouse clubs at about $1.66 a pound; Walmart is $2.65"], ["Most expensive per pound", "Sprouts: $9.99 for 25 oz, about $6.39 a pound"], ["On sale when checked", "Giant Food $5.99 (regular $7.99) and Food Lion $5.99 (regular $6.99)"], ["Checked", "October 2, 2026, on each retailer's own site. Prices are for the store named and vary by location."]],
+    facts: [["Cheapest overall", "Sam's Club $4.98, Costco $4.99, BJ's $4.99 (about 3 lb each; paid membership)"], ["Cheapest with no membership", "H-E-B Hill Country Fare $4.97 (Texas); Walmart $5.97 (2.25 lb)"], ["Best price per pound", "The warehouse clubs at about $1.66 a pound; Walmart is $2.65"], ["Most expensive per pound", "Sprouts: $9.99 for 25 oz, about $6.39 a pound"], ["On sale when checked", "Giant Food $6.99 (regular $7.99, late December) and Food Lion $5.99 (regular $6.99, October)"], ["Checked", "H-E-B, BJ's, Target, Whole Foods, Wegmans, Sprouts, Giant Food and Publix re-read December 31, 2026; the rest October 2, 2026. Prices vary by location."]],
     table: { head: ["Store", "Price", "Size", "Per pound", "Membership", "Store checked"],
       rows: [
         ["H-E-B (Hill Country Fare)", "$4.97", "Not stated", "", "None", "Victoria, TX"],
@@ -1170,9 +1174,9 @@ const EXPLAINERS = [
         ["H-E-B (Meal Simple)", "$6.47", "Not stated", "", "None", "Victoria, TX"],
         ["Food Lion", "$6.99 ($5.99 on sale)", "28 oz", "$3.99", "None", "Halifax Rd store, VA"],
         ["Kroger (Private Selection)", "$7.99", "32 oz", "$4.00", "None", "Mechanicsville, VA"],
-        ["Giant Food", "$7.99 ($5.99 on sale)", "30 oz", "$4.26", "None", "giantfood.com listing"],
+        ["Giant Food", "$7.99 ($6.99 on sale)", "30 oz", "$4.26", "None", "giantfood.com listing"],
         ["Harris Teeter", "$7.99", "Not stated", "", "None", "Northern Virginia store"],
-        ["Publix (delivery and curbside price)", "$8.85", "Not stated", "", "None", "In-store price not published"],
+        ["Publix (lemon pepper)", "$7.99", "Not stated", "", "None", "Tampa, FL"],
         ["Albertsons", "$8.99", "Not stated", "", "None", "Boise, ID"],
         ["Whole Foods (online, chilled)", "$9.59", "About 1.75 lb", "$5.48", "None", "wholefoodsmarket.com listing"],
         ["Safeway", "$9.99", "Not stated", "", "None", "Oakland, CA"],
@@ -1196,7 +1200,7 @@ const EXPLAINERS = [
     h1: "Cheap Japanese Food: Real Meals Under $10",
     desc: "Where a Japanese-style meal is actually cheap in the US: $5.99 udon at Marugame, Yoshinoya bowls from $4.69, Kura Sushi by the plate, Sarku Japan teriyaki, $4 onigiri in DC, and grocery sushi days. Prices read on each chain's own site on October 3, 2026, with what is and is not near Washington, DC.",
     answer: "Japanese fast casual is where the US comes closest to a cheap meal that is also good for you: broth, rice, grilled protein and vegetables at a fixed everyday price. The catch is geography. The two chains that publish mains under $7, <strong>Marugame Udon ($5.99 kake udon)</strong> and <strong>Yoshinoya ($4.69 vegetable bowl, $8.99 grilled chicken bowl)</strong>, are West Coast only. Near Washington, DC the verified options are <strong>Sarku Japan</strong> (teriyaki bowls, nutrition published, price varies by mall), <strong>Kura Sushi in Tysons</strong> (about $3.79 a plate), <strong>Hana Japanese Market's $4 onigiri</strong> in DC, and the <a href=\"/sushi-deals\" style=\"color:var(--accent2)\">grocery sushi days</a>.",
-    facts: [["Cheapest full meal", "Yoshinoya Regular Mixed Vegetables bowl, $4.69 (California only)"], ["Cheapest noodle bowl", "Marugame Udon kake or bukkake udon, regular, $5.99 (California, Hawaii, Washington)"], ["Best protein per dollar", "Yoshinoya grilled chicken bowl, $8.99, 580 calories, 37 g protein"], ["Near Washington, DC", "Sarku Japan (Dulles Town Center, Fairfax, Pentagon City and more), Kura Sushi Tysons, Hana Japanese Market in DC, Wegmans Reston $5 California roll"], ["Not near DC", "Marugame Udon and Yoshinoya have no Virginia, Maryland or DC stores"], ["Checked", "October 3, 2026, on each chain's own ordering site, locator or nutrition page; the Hana price is from the GW Hatchet, April 2026"]],
+    facts: [["Cheapest full meal", "Yoshinoya Regular Mixed Vegetables bowl, $4.69 (California only)"], ["Cheapest noodle bowl", "Marugame Udon kake or bukkake udon, regular, $5.99 (California, Hawaii, Washington)"], ["Best protein per dollar", "Yoshinoya grilled chicken bowl, $8.99, 580 calories, 37 g protein"], ["Near Washington, DC", "Sarku Japan (Dulles Town Center, Fairfax, Pentagon City and more), Kura Sushi Tysons, Hana Japanese Market in DC, Wegmans Reston ($6.99 California roll)"], ["Not near DC", "Marugame Udon and Yoshinoya have no Virginia, Maryland or DC stores"], ["Checked", "October 3, 2026, on each chain's own ordering site, locator or nutrition page; the Hana price is from the GW Hatchet, April 2026"]],
     table: { head: ["Place", "Item", "Price", "Calories, protein", "Where", "Nearest to Reston, VA"],
       rows: [
         ["Yoshinoya", "Regular Mixed Vegetables bowl", "$4.69", "470 cal, 11 g protein, 530 mg sodium", "California only", "None"],
@@ -1204,7 +1208,7 @@ const EXPLAINERS = [
         ["Marugame Udon", "Bukkake udon, hot or cold, regular", "$5.99 (large $7.49)", "Not published", "California, Hawaii, Washington", "None"],
         ["Hana Japanese Market", "Onigiri (salmon, chicken mayo, kinpira gobo, ume)", "$4 each, 2 for $7", "Not published", "Washington, DC (one store), Wednesday to Sunday", "2000 17th St NW, Washington, DC"],
         ["Trader Joe's", "Teriyaki Chicken Bowl (frozen)", "$4.79", "370 cal, 18 g protein, 880 mg sodium", "National", "Reston"],
-        ["Wegmans", "California roll (5 oz)", "$5.00", "Not published", "Price read at the Reston store", "Reston"],
+        ["Wegmans", "California roll (5 oz)", "$6.99", "Not published", "Price read at the Reston store, December 31, 2026", "Reston"],
         ["Kura Sushi", "Revolving sushi, per plate", "About $3.79 average (company filing, 2025)", "60 to 100 cal per nigiri plate", "22 states and DC (88 stores)", "Tysons Corner, 8461 Leesburg Pike"],
         ["Yoshinoya", "Regular grilled chicken bowl (teriyaki or habanero)", "$8.99", "580 cal, 37 g protein, 920 mg sodium", "California only", "None"],
         ["Yoshinoya", "Regular Original Gyudon beef bowl", "$8.99", "Ordering site says 600 cal; the nutrition sheet says more", "California only", "None"],
@@ -1225,6 +1229,23 @@ EXPLAINERS.push(...EXTRA_EXPLAINERS);
 // slug -> date of that check. Everything else keeps the year it was last checked in.
 const GUIDE_CHECKED = {
   "yoshinoya-coupons": "2026-12-31",
+  "chipotle-rewards": "2026-12-31",
+  "panera-mypanera-rewards": "2026-12-31",
+  "noodles-rewards": "2026-12-31",
+  "starbucks-rewards": "2026-12-31",
+  "chick-fil-a-one-rewards": "2026-12-31",
+  "sweetgreen-rewards": "2026-12-31",
+  "subway-rewards": "2026-12-31",
+  "jamba-rewards": "2026-12-31",
+  "dierbergs-sushi-tuesday": "2026-12-31",
+  "whole-foods-sushi-friday": "2026-12-31",
+  "hannaford-sushi-wednesday": "2026-12-31",
+  "safeway-5-friday-sushi": "2026-12-31",
+  "albertsons-5-friday": "2026-12-31",
+  "sprouts-sushi-wednesday": "2026-12-31",
+  "publix-sub-of-the-week": "2026-12-31",
+  "wegmans-sushi-prices": "2026-12-31",
+  "rotisserie-chicken-prices": "2026-12-31",
 };
 for (const x of EXPLAINERS) {
   x.checked = GUIDE_CHECKED[x.slug] || null;
@@ -1252,28 +1273,29 @@ function reportPage(R) {
   const sushiRows = R.sushi.filter(s => s.daysSeen >= 2);
   const money = n => "$" + (n % 1 ? n.toFixed(2) : n);
   const best = [...R.byWeekday].sort((a, b) => b.average - a.average);
+  const nDays = n => { const d = daysOf(n); return d + (d === 1 ? " day" : " days"); };
   const title = `What Healthy Food Deals Actually Exist: ${R.days} Days of Daily Checks (2026 Report)`;
-  const desc = `We checked healthy restaurant chains and grocery counters every morning for ${R.days} days and logged ${R.listings} verified deal listings across ${R.chains} chains. Which chains really discount, which days are best, what grocery sushi costs, and the full dataset to download.`;
+  const desc = `We checked healthy restaurant chains and grocery counters every morning for ${R.days} days and logged ${R.listings.toLocaleString("en-US")} verified deal listings across ${R.chains} chains. Which chains really discount, which days are best, what grocery sushi costs, and the full dataset to download.`;
   const artLd = { "@context": "https://schema.org", "@type": "Article", "headline": title, "datePublished": R.generated, "dateModified": R.generated, "author": { "@type": "Person", "name": "Jacob Elsayed" }, "publisher": { "@type": "Organization", "name": "DailyBite", "url": SITE } };
-  const dataLd = { "@context": "https://schema.org", "@type": "Dataset", "name": `DailyBite healthy food deals dataset, ${R.edition}`, "description": `Every verified healthy food deal listed by DailyBite on each of ${R.days} days (${R.listings} rows): date, chain, deal, category, region, expiry, estimated saving, whether it was free and whether it needed a free account.`, "url": `${SITE}/${REPORT_SLUG}`, "temporalCoverage": `${R.start}/${R.end}`, "spatialCoverage": "United States", "creator": { "@type": "Organization", "name": "DailyBite", "url": SITE }, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "distribution": [{ "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": `${SITE}/healthy-food-deals-dataset.csv` }] };
+  const dataLd = { "@context": "https://schema.org", "@type": "Dataset", "name": `DailyBite healthy food deals dataset, ${R.edition}`, "description": `Every verified healthy food deal listed by DailyBite on each of ${R.days} days (${R.listings.toLocaleString("en-US")} rows): date, chain, deal, category, region, expiry, estimated saving, whether it was free and whether it needed a free account.`, "url": `${SITE}/${REPORT_SLUG}`, "temporalCoverage": `${R.start}/${R.end}`, "spatialCoverage": "United States", "creator": { "@type": "Organization", "name": "DailyBite", "url": SITE }, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "distribution": [{ "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": `${SITE}/healthy-food-deals-dataset.csv` }] };
   const css = `.tblwrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 12px;margin:12px 0}.tbl{width:100%;border-collapse:collapse;font-size:14px}.tbl th,.tbl td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}.tbl tr:last-child td{border-bottom:0}.tbl th{color:var(--muted);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.bar{display:inline-block;width:120px;max-width:30vw;height:8px;border-radius:99px;background:var(--chip);vertical-align:middle;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}.cite{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.55;color:var(--ink);margin:12px 0}.dl{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 14px;border-radius:10px;margin:6px 0}details.all{margin:10px 2px}details.all summary{cursor:pointer;color:var(--accent2);font-size:14px;font-weight:600}`;
   return pageHead(title, desc, REPORT_SLUG, [artLd, dataLd], css) + `
   <div class="date">Edition: ${esc(span)}</div>
   <h1>What Healthy Food Deals Actually Exist: ${R.days} Days of Daily Checks</h1>
-  <p class="answer">Every morning from ${esc(span)}, DailyBite checked healthy restaurant chains and grocery prepared-food counters for deals anyone could claim that day, and listed what passed its checks against official sources. Over <strong>${R.days} days</strong> that produced <strong>${R.listings} deal listings</strong> from <strong>${R.chains} chains</strong>, about ${R.perDay.average} a day. The short version: the best-known healthy chains almost never discount, grocery sushi counters are the most dependable healthy deal in the country, and truly free food is rare.</p>
+  <p class="answer">Every morning from ${esc(span)}, DailyBite checked healthy restaurant chains and grocery prepared-food counters for deals anyone could claim that day, and listed what passed its checks against official sources. Over <strong>${R.days} days</strong> that produced <strong>${R.listings.toLocaleString("en-US")} deal listings</strong> from <strong>${R.chains} chains</strong>, about ${R.perDay.average} a day. The short version: the best-known healthy chains rarely discount, grocery sushi days are the deals that come back every week, and "free" nearly always means free with a purchase.</p>
   <div class="facts">
     <b>Period</b><span>${esc(span)} (${R.days} daily checks)</span>
-    <b>Deal listings</b><span>${R.listings}, from ${R.chains} chains</span>
+    <b>Deal listings</b><span>${R.listings.toLocaleString("en-US")}, from ${R.chains} chains</span>
     <b>Per day</b><span>${R.perDay.average} on average (median ${R.perDay.median}, range ${R.perDay.min} to ${R.perDay.max})</span>
-    <b>Truly free</b><span>${R.shares.free}% of listings</span>
+    <b>Free item</b><span>${R.shares.free}% of listings, nearly all of them free with a purchase</span>
     <b>Needs a free account</b><span>${R.shares.needsFreeAccount}% of listings (an app, rewards program or store card that costs nothing)</span>
-    <b>Standing value menus</b><span>${R.shares.standing}% of listings; dated promotions were ${R.shares.dated}% and weekly day specials ${R.shares.weeklyDay}%</span>
+    <b>Offers with no end date</b><span>${R.shares.standing}% of listings; dated promotions were ${R.shares.dated}% and weekly day specials ${R.shares.weeklyDay}%</span>
     <b>Regional</b><span>${R.shares.regional}% of listings were not available nationwide</span>
-    <b>Typical saving</b><span>About ${money(R.medianStatedSaving)} per order (median of ${R.listingsWithSaving} listings with an estimate)</span>
+    <b>Typical saving</b><span>About ${money(R.medianStatedSaving)} per order (median of ${R.listingsWithSaving.toLocaleString("en-US")} listings with an estimate)</span>
   </div>
   <div class="prose">
-  <h2>1. The best-known healthy chains almost never run a deal</h2>
-  <p>The table counts the days, out of ${R.days}, on which the daily check found and verified at least one deal for each chain. CAVA appeared on ${daysOf("CAVA")} day, Starbucks on ${daysOf("Starbucks")}, Chick-fil-A on ${daysOf("Chick-fil-A")} and Sweetgreen on ${daysOf("Sweetgreen")}. Chipotle, which markets promotions heavily, had one on ${daysOf("Chipotle")} days. The chains that show up most are the ones with a permanent value menu or a standing promo code.</p>
+  <h2>1. The best-known healthy chains rarely run a deal</h2>
+  <p>The table counts the days, out of ${R.days}, on which the daily check found and verified at least one deal for each chain. CAVA appeared on ${nDays("CAVA")}, Starbucks on ${nDays("Starbucks")}, Chick-fil-A on ${nDays("Chick-fil-A")} and Sweetgreen on ${nDays("Sweetgreen")}. Chipotle, which markets promotions heavily, had one on ${nDays("Chipotle")}. The most frequent names were ${R.chainDays.slice(0, 4).map(c => esc(c.chain) + " (" + c.days + " days)").join(", ")}.</p>
   </div>
   <div class="tblwrap"><table class="tbl"><thead><tr><th>Chain</th><th class="n">Days with a verified deal</th><th>Share of ${R.days} days</th></tr></thead><tbody>
   ${headlineRows.map(([n, d]) => `<tr><td>${esc(n)}</td><td class="n">${d}</td><td>${bar(d)}</td></tr>`).join("\n  ")}
@@ -1283,8 +1305,8 @@ function reportPage(R) {
   ${R.chainDays.map(c => `<tr><td>${esc(c.chain)}</td><td class="n">${c.days}</td></tr>`).join("\n  ")}
   </tbody></table></div></details>
   <div class="prose">
-  <h2>2. Grocery sushi counters are the most dependable healthy deal</h2>
-  <p>Grocery chains were only ${R.shares.grocery}% of listings, but their weekly sushi days were the one deal that returned on schedule every week at a stated price, with no app in most cases. These are the prices logged, for every chain and weekday seen on at least two check days. Prices are per select roll and vary by store and division.</p>
+  <h2>2. Grocery sushi days come back every week</h2>
+  <p>Grocery chains were only ${R.shares.grocery}% of listings, but their weekly sushi days returned on schedule at a stated price, with no app in most cases. These are the prices logged, for every chain and weekday seen on at least two check days. Prices are per select roll and vary by store and division.</p>
   <p>The last column is a separate source check made on ${esc(fmtDate(R.recheckDate || R.end))}: it looked for a current official page (the store, its weekly ad, or the company that runs the sushi counter) for each one. Three were confirmed (Harris Teeter in person by the owner, who found the price is now $6), three had no current official source, and Safeway's $5 Friday sushi ran in some divisions and not others that week. Treat every price here as what was logged, not a guarantee: check the sushi case or call the store.</p>
   </div>
   <div class="tblwrap"><table class="tbl"><thead><tr><th>Day</th><th>Chain</th><th class="n">Price logged</th><th>Source re-check</th></tr></thead><tbody>
@@ -1292,21 +1314,21 @@ function reportPage(R) {
   </tbody></table></div>
   <div class="prose">
   <p>The full weekday guide, with what each store includes and whether a card is needed, is on the <a href="/sushi-deals" style="color:var(--accent2)">grocery sushi days page</a>.</p>
-  <h2>3. Wednesday and Friday are the best days to look</h2>
-  <p>${esc(best[0].day)} averaged ${best[0].average} verified deals and ${esc(best[1].day)} ${best[1].average}, against ${best[best.length - 1].average} on ${esc(best[best.length - 1].day)}, the thinnest day. The difference is almost entirely the grocery sushi days.</p>
+  <h2>3. ${esc(best[0].day)} and ${esc(best[1].day)} are the best days to look</h2>
+  <p>${esc(best[0].day)} averaged ${best[0].average} verified deals and ${esc(best[1].day)} ${best[1].average}, against ${best[best.length - 1].average} on ${esc(best[best.length - 1].day)}, the thinnest day. Wednesday is grocery sushi day at most chains, and Tuesday is taco day.</p>
   </div>
   <div class="tblwrap"><table class="tbl"><thead><tr><th>Weekday</th><th class="n">Average verified deals</th><th></th></tr></thead><tbody>
   ${R.byWeekday.map(w => `<tr><td>${esc(w.day)}</td><td class="n">${w.average}</td><td><span class="bar"><i style="width:${Math.round(100 * w.average / best[0].average)}%"></i></span></td></tr>`).join("\n  ")}
   </tbody></table></div>
   <div class="prose">
-  <h2>4. Most healthy "deals" are standing menus, not promotions</h2>
-  <p>${R.shares.standing}% of listings were everyday value menus that do not expire, ${R.shares.dated}% were dated promotions and ${R.shares.weeklyDay}% were weekly day specials. Only ${R.shares.free}% were free food. About a third (${R.shares.needsFreeAccount}%) needed a free account, which is where healthy chains put most of their offers: inside an app, where web search does not see them.</p>
+  <h2>4. Most deals have a date or a weekday, and "free" comes with a purchase</h2>
+  <p>${R.shares.dated}% of listings were promotions with an end date, ${R.shares.weeklyDay}% ran only on certain weekdays and ${R.shares.standing}% had no end date. ${R.shares.free}% offered something free, but nearly all of those needed a purchase first: buy one get one free, or a free kids meal with an adult one. About a third (${R.shares.needsFreeAccount}%) needed a free account, which is where healthy chains put most of their offers: inside an app, where web search does not see them.</p>
   <h2>How this was measured, and what it cannot tell you</h2>
   <p>Each morning at about 7 AM Eastern an automated check searches official chain pages, weekly ads and newsrooms, and keeps only deals that pass the site's rules: claimable by anyone that day, a stated price or discount, an official source. Paid memberships, first-order promotions, birthday rewards, points games and targeted offers are excluded. Standing weekly grocery deals that were verified once are listed on their day without a new search. One snapshot per calendar day was taken from the site's public history.</p>
-  <p>So this is a record of what one daily check found and listed, not a census of every promotion that ran. Weekly grocery deals that were verified once were carried forward on their day, and the source re-check above shows that some of those could not be confirmed again from an official page. A chain with zero or one day here may have run app-only offers the check could not see. The list of chains covered changed during the period (four casual-dining chains were dropped on September 7, 2026 and more bowl and Mediterranean chains were added), and the saving is an editorial estimate against the regular menu price. The numbers are counts, not rankings of quality.</p>
+  <p>So this is a record of what one daily check found and listed, not a census of every promotion that ran. Weekly grocery deals that were verified once were carried forward on their day, and the source re-check above shows that some of those could not be confirmed again from an official page. A chain with zero or one day here may have run app-only offers the check could not see. The list of chains covered changed during the period (four casual-dining chains were dropped on September 7, 2026 and more bowl, Mediterranean, taco and grocery chains were added later), and so did the rules: in November and December the site stopped listing everyday low prices and began listing smaller savings and more regional offers. That is part of why the daily count rose, so do not read the rise as chains discounting more. The saving is an editorial estimate against the regular price. The numbers are counts, not rankings of quality.</p>
   <h2>Download and cite</h2>
   <p>The dataset is one row per listing per day: date, weekday, chain, deal, category, region, expiry, estimated saving, free or not, account needed or not, and the source link.</p>
-  <p><a class="dl" href="/healthy-food-deals-dataset.csv" download>Download the dataset (CSV, ${R.listings} rows)</a></p>
+  <p><a class="dl" href="/healthy-food-deals-dataset.csv" download>Download the dataset (CSV, ${R.listings.toLocaleString("en-US")} rows)</a></p>
   <div class="cite">Cite as: DailyBite, "What Healthy Food Deals Actually Exist: ${R.days} Days of Daily Checks", ${esc(span)}. ${SITE}/${REPORT_SLUG}. Data free to reuse with attribution (CC BY 4.0).</div>
   <p>Questions or corrections: jacob@dailybitedeals.com. See also the <a href="/verification-log" style="color:var(--accent2)">daily verification log</a> and the <a href="/cheap-healthy-meals" style="color:var(--accent2)">cheapest healthy meals index</a>.</p>
   </div>

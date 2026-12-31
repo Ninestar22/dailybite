@@ -61,7 +61,8 @@ for (const s of snaps) {
     if (Number.isFinite(x.est_savings) && x.est_savings > 0) savings.push(x.est_savings);
     if (isGrocery && /sushi/i.test(x.cat || "")) {
       const m = String(x.deal || "").match(/\$\s?(\d+(?:\.\d{2})?)/);
-      if (m) { const k = x.brand + "|" + wd; (sushi[k] ||= { prices: new Set(), days: 0 }); sushi[k].prices.add(Number(m[1])); sushi[k].days++; }
+      if (m && Number(m[1]) >= 3) { const k = x.brand + "|" + wd; // under $3 is "$1 off", not a roll price
+        (sushi[k] ||= { prices: new Set(), days: 0 }); sushi[k].prices.add(Number(m[1])); sushi[k].days++; }
     }
     rows.push([s.d, wd, x.brand, x.deal, x.cat || "", x.region || "National", ex, Number.isFinite(x.est_savings) ? x.est_savings : "", isFree ? "yes" : "no", needsAccount ? "yes" : "no", kind, x.url || ""]);
   }
