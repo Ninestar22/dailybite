@@ -576,7 +576,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Birthday reward",
-        "Terms: a cookie at Rookie Level, a cookie or shake at Pro, a cookie, shake or entrée at Boss. Potbelly's FAQ words the same tiers as a cookie or Dream Bar, a dessert, and a dessert or entrée. Your birthday must be on file at least 7 days ahead, and the reward is valid on the day itself"
+        "Terms: a cookie at Rookie Level, a cookie or shake at Pro, a cookie, shake or entrée at Boss. Potbelly's FAQ words the same tiers as a cookie or Dream Bar, a dessert, and a dessert or entrée. Your birthday must be on file at least 7 days ahead, you need at least one coin-earning order before your birthday each year, and the reward is valid on the day itself"
       ],
       [
         "What earns",
@@ -606,7 +606,7 @@ export const EXTRA_EXPLAINERS = [
       ],
       [
         "Is there a birthday reward?",
-        "Yes. Potbelly's terms list a cookie for Rookie members, a cookie or shake for Pro, and a cookie, shake or entrée for Boss; its FAQ describes the same tiers as a cookie or Dream Bar, a dessert, and a dessert or entrée. Either way, join and add your birthday at least 7 days before the day, and use the reward on your birthday, since the terms say it is valid only on that date."
+        "Yes. Potbelly's terms list a cookie for Rookie members, a cookie or shake for Pro, and a cookie, shake or entrée for Boss; its FAQ describes the same tiers as a cookie or Dream Bar, a dessert, and a dessert or entrée. Either way, join and add your birthday at least 7 days before the day, place at least one coin-earning order before your birthday each year, and use the reward on your birthday, since the terms say it is valid only on that date."
       ],
       [
         "Do my coins expire?",
