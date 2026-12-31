@@ -1205,4 +1205,27 @@ export const EXTRA_EXPLAINERS = [
     ],
     "more": "<p>Taco Tuesday is one of the most common weekly restaurant deals, and prices change often. Every row here was read on the restaurant's own site, and the deals that are live show on <a href=\"/\" style=\"color:var(--accent2)\">today's list</a> each Tuesday. For Tijuana Flats' other weekday prices see the <a href=\"/tijuana-flats-deals\" style=\"color:var(--accent2)\">Tijuana Flats page</a>; every other repeating deal is in <a href=\"/food-deals-by-day\" style=\"color:var(--accent2)\">food deals by day</a>.</p><p class=\"tag\" style=\"font-size:12px\">Official sources checked (2026-12-08): <a href=\"https://rubios.com/weekly-deals/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">rubios.com</a> &middot; <a href=\"https://hotheadburritos.com/deals\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">hotheadburritos.com</a> &middot; <a href=\"https://www.tijuanaflats.com/promotions/specials-and-deals\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">tijuanaflats.com</a> &middot; <a href=\"https://freebirds.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">freebirds.com</a> &middot; <a href=\"https://bandittacodc.com/washington-bandit-taco-happy-hours-specials\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">bandittacodc.com</a> &middot; <a href=\"https://westovertaco.com/specials\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">westovertaco.com</a> &middot; <a href=\"https://www.senorramon.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">senorramon.com</a> &middot; <a href=\"https://surfsidedc.com/weekly-specials/\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent2)\">surfsidedc.com</a></p>"
   },
+  // Added 2026-12-31. Google shows this site around position 6 for the codes themselves ("ce41fldf", "crsa6mce", "c9m7p979"),
+  // but there was no page for them. All six codes and the terms were read that day on yoshinoyaamerica.com/coupons.
+  // No end date is printed: re-check the page monthly, together with the Yoshinoya card in injected-deals.mjs.
+  { slug: "yoshinoya-coupons", brand: "Yoshinoya", chainSlug: null, day: null,
+    title: "Yoshinoya Coupon Codes: All 6 from Its Own Site (2026)",
+    h1: "Yoshinoya Coupon Codes",
+    desc: "Six Yoshinoya codes that are on the chain's own coupon page: $5 off two bowls (CE41FLDF), or 20%, 25% and 30% off orders of $20, $25 and $30. Which one saves the most, and where they work.",
+    answer: "Yoshinoya has six coupon codes on its own website. <strong>CE41FLDF</strong> takes $5 off two regular rice bowls, and <strong>CHW1VI09</strong> takes 30% off an order of $30 or more, up to $10. Use any of them in store, online or in the app. You don't need an account.",
+    facts: [["Best for two people", "CE41FLDF: $5 off two regular rice bowls"], ["Best for a bigger order", "CHW1VI09: 30% off $30 or more, up to $10 off"], ["Where", "Participating Yoshinoya restaurants, all in California"], ["How", "Enter the code at checkout online or in the app, or show it in store"], ["Limit", "One code per order"], ["End date", "None is printed on the coupons"]],
+    table: { head: ["Code", "What you get", "What you save"], rows: [
+      ["CE41FLDF", "$5 off two regular rice bowls", "$5"],
+      ["CRSA6MCE", "$5 off two large rice bowls", "$5"],
+      ["C6Z88J4A", "$5 off two combo rice bowls", "$5"],
+      ["C9M7P979", "20% off $20 or more", "$4 on a $20 order"],
+      ["C3FBHN3D", "25% off $25 or more", "$6.25 on a $25 order"],
+      ["CHW1VI09", "30% off $30 or more", "$9 on a $30 order, $10 at most"]],
+      note: "In CHW1VI09, the character after W is the number one and the character after V is the letter I. Savings are before tax." },
+    faq: [["Does Yoshinoya have a coupon code?", "Yes, six of them, all on its own coupon page. The simplest is CE41FLDF for $5 off two regular rice bowls."],
+      ["Can I use two Yoshinoya codes on one order?", "No. The coupons say they cannot be combined with any other offer, promotion or discount."],
+      ["Which bowls don't count for the $5 off?", "Ribeye, salmon and limited-time bowls don't count for CE41FLDF."],
+      ["Which Yoshinoya code saves the most?", "For two regular bowls, use CE41FLDF: $5 off about $18 is better than 20% off, which needs a $20 order. Once your order reaches $25, the 25% code saves more, and at $30 the 30% code saves $9."],
+      ["Do I need an account?", "No. The codes work without one, in store, online or in the app."]],
+    more: `<p>For a lighter meal, pick the grilled chicken bowl with vegetables. DailyBite's guide to <a href="/cheap-japanese-food" style="color:var(--accent2)">cheap Japanese food</a> has calories, protein and prices for Yoshinoya and similar chains.</p><p class="tag" style="font-size:12px">Official source checked: <a href="https://www.yoshinoyaamerica.com/coupons/" target="_blank" rel="noopener" style="color:var(--accent2)">yoshinoyaamerica.com/coupons</a></p>` },
 ];

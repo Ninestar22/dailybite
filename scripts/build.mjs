@@ -9,6 +9,7 @@ import { createHash } from "node:crypto";
 import { assignDealIds } from "./deal-id.mjs";
 import { bestDealUrl } from "./deal-pages.mjs";
 import { EXTRA_EXPLAINERS } from "./explainers-extra.mjs";
+import { hoursFor, clock } from "./store-hours.mjs";
 import { loadMeals, mealRow, money } from "./meals.mjs";
 import { EVERGREEN as INJECTED_DEALS } from "./injected-deals.mjs";
 import { fileURLToPath } from "node:url";
@@ -428,6 +429,24 @@ function redirectPage(chain, target = SITE + "/") {
 `;
 }
 
+// Search description for a chain with nothing live today: say so, and say what the page does hold. The old text
+// ("fast-food deals from all major chains") was the same on 33 pages and described a different site (2026-12-31).
+function emptyChainDesc(chain, deals) {
+  const name = chain.name, others = deals.filter(d => !d.starts_at_local && canonBrand(d.brand) !== canonBrand(name)).length;
+  const rewards = REWARDS_PAGES.some(x => x.chainSlug === chain.slug);
+  const holds = GUIDES[chain.slug] ? `how ${name} deals work and when new ones appear` : rewards ? `how ${name}'s rewards program works` : `what to watch for at ${name}`;
+  return `No ${name} deal is open to everyone today, checked ${prettyDate}. See ${holds}, plus ${others} verified deals at other healthy places.`;
+}
+
+const LOCATIONS = (() => { try { return JSON.parse(readFileSync(join(root, "locations.json"), "utf8")); } catch { return null; } })();
+const hoursKey = name => { const k = String(name).toLowerCase().replace(/[^a-z0-9]/g, ""); const b = (LOCATIONS && LOCATIONS.b) || {}; return b[k] ? k : Object.keys(b).filter(x => k.startsWith(x)).sort((x, y) => y.length - x.length)[0]; };
+function hoursLine(name) {
+  const h = hoursFor(LOCATIONS, hoursKey(name));
+  if (!h) return "";
+  const usual = `the most common weeknight closing time is ${clock(h.usualClose)}`;
+  return `<p class="tag">Hours: ${usual}, and ${h.past10 ? h.past10 + "%" : "almost none"} of ${esc(name)} locations stay open past 10 PM on a weeknight (${h.stores.toLocaleString("en-US")} store listings, ${new Date(LOCATIONS.built + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })}). <a href="/late-night-food-deals" style="color:var(--accent2)">Healthy places open late</a></p>`;
+}
+
 function chainPage(chain, deals) {
   if (chain.banned) return redirectPage(chain);
   const list = dealsFor(chain.name, deals);
@@ -443,7 +462,7 @@ function chainPage(chain, deals) {
     ? `DailyBite verifies deals from healthier, quality chains only, so ${chain.name} isn't listed. See today's verified healthier deals instead: checked ${prettyDate}.`
     : list.length
     ? `${list.length} verified ${chain.name} deal${list.length > 1 ? "s" : ""} today: ${list.slice(0, 2).map(d => d.deal).join("; ")}. Checked ${prettyDate}.`
-    : `Current ${chain.name} app deals and rewards offers, checked daily. See today's verified fast-food deals from all major chains.`;
+    : emptyChainDesc(chain, deals);
   const alternatives = `<div class="grid">${groupCards([...deals].filter(d => canonBrand(d.brand) !== canonBrand(chain.name)).sort((a, b) => (b.value || 0) - (a.value || 0)).slice(0, 6))}</div>`;
   const body = chain.banned
     ? `<div class="empty" style="text-align:left">An honest answer instead of an empty page: <strong style="color:var(--ink)">DailyBite doesn&#39;t list ${esc(chain.name)} deals, on purpose.</strong> We verify deals only from healthier, quality chains, and ${esc(chain.name)} doesn&#39;t meet that bar: no exceptions, even when a promo looks tempting. If you searched for ${esc(chain.name)} deals to eat cheap today, the verified deals below are where we&#39;d spend the same money.</div>
@@ -510,6 +529,7 @@ ${crumbScript(`${chain.name} Deals`, chain.slug)}
   ${(() => { const r = REWARDS_PAGES.find(x => x.chainSlug === chain.slug); return r ? `<p class="tag"><a href="/${r.slug}" style="color:var(--accent2);font-weight:700">How ${esc(chain.name)}&#39;s rewards program works &rarr;</a></p>` : ""; })()}
   ${body}
   ${guideHtml}
+  ${hoursLine(chain.name)}
   ${EMAIL_CAPTURE}
     <nav class="chains"><strong>Deals by restaurant:</strong> ${chainNav(chain.slug)} &middot; <a href="/">All deals</a></nav>\n  <nav class="chains"><strong>More:</strong> <a href="/free-food-today">Free Food Today</a> &middot; <a href="/food-deals-by-day">Deals by day of the week</a>${relatedNav(chain.slug)}</nav>\n  ${GUIDES_NAV}
   ${REWARDS_NAV}
@@ -526,7 +546,7 @@ ${ENDS_SCRIPT}
 function sushiPage(deals) {
   const SUSHI_CHAINS = new Set(["kura sushi", "sarku japan", "rock n roll sushi", "sushi maki", "pokeworks", "island fin poke", "blowfish poke", "bento asian kitchen + sushi", "blue sushi sake grill"]);
   const todays = deals.filter(d => /sushi|poke/i.test(d.cat || "") || SUSHI_CHAINS.has(canonBrand(d.brand)));
-  const title = "$5 Sushi Days: Publix Wednesday, Kroger, Safeway $5 Friday & More (2026)";
+  const title = "$5 Sushi Days: Publix Wednesday, Kroger, Safeway $5 Friday & More (" + iso.slice(0, 4) + ")";
   const desc = `$5 Sushi Wednesday at Publix, $5 to $6 at Sprouts, $6 at Kroger stores; $6 Zenshi rolls at Harris Teeter and $5 Friday sushi at Safeway. Every verified weekly sushi day in one place, re-checked daily. Updated ${prettyDate}.`;
   const ROWS = [
     ["Wednesday", "Publix", "$5 select fresh-made rolls (spicy tuna, California, spicy shrimp and more)", "FL & Southeast; no card or app needed"],
@@ -1201,6 +1221,15 @@ const EXPLAINERS = [
     more: `<p>The pattern across every chain here is the same: the cheap, healthy item is the plain one. Kake udon, the vegetable bowl, the onigiri, the California roll. Add protein and the price climbs toward $10; add fried toppings and the nutrition falls apart. For a Japanese-style meal that is cheap everywhere, the frozen <a href="/cheap-healthy-meals" style="color:var(--accent2)">Trader Joe's teriyaki bowl</a> and the weekly <a href="/sushi-deals" style="color:var(--accent2)">grocery sushi days</a> are the two that work in every state. This page will grow as prices verify: Maruichi in Rockville, Mitsuwa, Nijiya, Tokyo Central and H Mart's prepared-food counters are next.</p>` },
 ];
 EXPLAINERS.push(...EXTRA_EXPLAINERS);
+// A guide's title may carry the new year only once its facts were re-read on the official pages for that year.
+// slug -> date of that check. Everything else keeps the year it was last checked in.
+const GUIDE_CHECKED = {
+  "yoshinoya-coupons": "2026-12-31",
+};
+for (const x of EXPLAINERS) {
+  x.checked = GUIDE_CHECKED[x.slug] || null;
+  if (x.checked && iso >= "2027-01-01") x.title = x.title.replace("(2026)", "(2027)");
+}
 const REWARDS_PAGES = EXPLAINERS.filter(x => x.day == null && /rewards|perks|gift-card/.test(x.slug));
 const REWARDS_NAV = `<nav class="chains"><strong>Rewards programs explained:</strong> ${REWARDS_PAGES.map(x => `<a href="/${x.slug}">${esc(x.h1.replace(/,? Explained$/i, "").replace(/^(.*?):.*$/, "$1"))}</a>`).join(" &middot; ")}</nav>`;
 const EXPLAINER_NAV = `<nav class="chains"><strong>Weekly deals explained:</strong> ${EXPLAINERS.map(x => `<a href="/${x.slug}">${esc(x.h1)}</a>`).join(" &middot; ")} &middot; <a href="/food-deals-by-day">Deals by day</a></nav>`;
@@ -1293,13 +1322,13 @@ function explainerPage(x, deals) {
   const tableBlock = x.table ? `<div class="tblwrap"><table class="tbl"><thead><tr>${x.table.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${x.table.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${x.table.note ? `<p class="tblnote">${esc(x.table.note)}</p>` : ""}` : "";
   const live = deals.filter(d => canonBrand(d.brand) === canonBrand(x.brand));
   const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": x.faq.map(([q, a]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": a } })) };
-  const artLd = { "@context": "https://schema.org", "@type": "Article", "headline": x.title, "dateModified": iso, "author": { "@type": "Person", "name": "Jacob Elsayed", "url": SITE + "/about" }, "publisher": { "@type": "Organization", "name": "DailyBite", "url": SITE, "logo": { "@type": "ImageObject", "url": SITE + "/icon-512.png" } } };
+  const artLd = { "@context": "https://schema.org", "@type": "Article", "headline": x.title, "dateModified": live.length || !x.checked ? iso : x.checked, "author": { "@type": "Person", "name": "Jacob Elsayed", "url": SITE + "/about" }, "publisher": { "@type": "Organization", "name": "DailyBite", "url": SITE, "logo": { "@type": "ImageObject", "url": SITE + "/icon-512.png" } } };
   const todayNote = x.day != null ? (dowET === x.day ? `<div class="note" style="border-color:var(--accent)">Today is ${WEEKDAYS[x.day]}: this deal is on right now.</div>` : `<div class="note">Next ${WEEKDAYS[x.day]} is the next time this deal runs. The daily list shows it on the day.</div>`) : "";
   const liveBlock = live.length ? `<h2 style="font-size:19px;margin:26px 2px 8px">Verified ${esc(x.brand)} deals live today</h2><div class="grid">${groupCards(live)}</div>` : "";
   return pageHead(x.title, x.desc, x.slug, [faqLd, artLd], x.table ? EXPLAINER_TBL_CSS : "") + `
   <div class="date">Updated ${esc(prettyDate)}</div>
   <h1>${esc(x.h1)}</h1>
-  <p class="tag" style="margin:0 2px 6px;font-size:12.5px">By <a href="/about" style="color:var(--accent2);text-decoration:none">Jacob Elsayed</a>, re-verified against official sources each morning</p>
+  <p class="tag" style="margin:0 2px 6px;font-size:12.5px">By <a href="/about" style="color:var(--accent2);text-decoration:none">Jacob Elsayed</a>${x.checked ? `. Facts checked on official pages ${esc(new Date(x.checked + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }))}` : ""}. Live deals re-checked every morning</p>
   <p class="quick"><strong>In short:</strong> ${esc(x.desc)}</p>
   <p class="answer">${x.answer}</p>
   <div class="facts">${x.facts.map(([k, v]) => `<b>${esc(k)}</b><span>${esc(v)}</span>`).join("")}</div>
@@ -1317,10 +1346,55 @@ function explainerPage(x, deals) {
 ` + PAGE_FOOT;
 }
 
+// Late-night guide, rebuilt 2026-12-31 around closing times from the chains' own store finders. Google shows the page
+// for "healthy food open late"; the old hand-kept version listed Chipotle twice and gave no real hours.
+const LATE_RESTAURANTS = [["Pollo Tropical", "pollotropical", "Grilled chicken with rice, beans or salad (Florida)"], ["Shah's Halal", "shahshalal", "Chicken or falafel over rice or salad"], ["Chipotle", "chipotle", "Burrito bowl or salad"], ["Pancheros", "pancheros", "Burrito bowl or salad"], ["CAVA", "cava", "Greens and grains bowl"], ["Moe's Southwest Grill", "moes", "Burrito bowl or salad"], ["Noodles & Company", "noodles", "Zucchini noodles or a salad with chicken"], ["Qdoba", "qdoba", "Burrito bowl or salad"], ["honeygrow", "honeygrow", "Stir-fry or salad"], ["Chick-fil-A", "chickfila", "Grilled nuggets or a grilled chicken salad"], ["Potbelly", "potbelly", "Salad or a skinny sandwich"], ["Jimmy John's", "jimmyjohns", "Any sub as a lettuce-wrap Unwich"], ["Sweetgreen", "sweetgreen", "Salad or warm bowl"], ["Tropical Smoothie Cafe", "tropicalsmoothie", "Wrap or flatbread"], ["Panera", "panera", "Soup, salad or half sandwich"], ["Nando's", "nandos", "Grilled peri-peri chicken"], ["Just Salad", "justsalad", "Salad or warm bowl"]];
+const LATE_GROCERS = [["Wegmans", "wegmans"], ["Meijer", "meijer"], ["Ralphs", "ralphs"], ["QFC", "qfc"], ["Jewel-Osco", "jewelosco"], ["Smith's", "smiths"], ["Safeway", "safeway"], ["H-E-B", "heb"], ["King Soopers", "kingsoopers"], ["Tom Thumb", "tomthumb"], ["Food Lion", "foodlion"], ["Kroger", "kroger"]];
+function lateNightPage(deals) {
+  const row = ([name, key, order]) => ({ name, order, h: hoursFor(LOCATIONS, key) });
+  const eat = LATE_RESTAURANTS.map(row).filter(r => r.h).sort((a, b) => b.h.past10 - a.h.past10 || b.h.weekendPast10 - a.h.weekendPast10);
+  const shops = LATE_GROCERS.map(row).filter(r => r.h).sort((a, b) => b.h.midnight - a.h.midnight || b.h.past10 - a.h.past10);
+  if (eat.length < 8) return null;
+  const by = n => eat.find(r => r.name === n);
+  const link = n => { const c = CHAINS.find(x => !x.banned && canonBrand(x.name) === canonBrand(n)); return c ? `<a href="/${c.slug}" style="color:var(--accent2)">${esc(n)}</a>` : esc(n); };
+  const p = x => x ? x + "%" : "None";
+  const built = new Date(LOCATIONS.built + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+  const total = eat.reduce((a, r) => a + r.h.stores, 0).toLocaleString("en-US");
+  const chip = by("Chipotle"), top = eat[0], cava = by("CAVA"), panera = by("Panera"), sg = by("Sweetgreen");
+  const title = "Healthy Food Open Late: Which Chains Stay Open Past 10 PM";
+  const desc = `${chip.h.past10}% of Chipotles stay open past 10 PM on weeknights, against ${cava.h.past10}% of CAVAs and ${panera.h.past10}% of Paneras. ${eat.length} healthier chains ranked by real closing times, plus grocery stores open until midnight.`;
+  const faq = [
+    ["What healthy fast food is open late?", `Chipotle is the easiest to find: ${chip.h.past10}% of its restaurants close after 10 PM on weeknights, most at ${clock(chip.h.usualClose)}. ${top.name} stays open latest (${top.h.midnight}% are open until midnight or later) but is only in Florida. Shah's Halal and Pancheros are the other late options.`],
+    ["What healthy food is open after 11 PM?", `Very little. Of the ${eat.length} chains here, only ${eat.filter(r => r.h.past11 >= 10).map(r => r.name).join(", ")} have more than one in ten locations open past 11 PM on a weeknight. A late grocery store is the better bet: ${shops[0].name}, ${shops[1].name} and ${shops[2].name} mostly close at midnight or later.`],
+    ["Is Panera open late?", `No. The most common weeknight closing time is ${clock(panera.h.usualClose)}, and only ${panera.h.past10}% of locations stay open past 10 PM.`],
+    ["Is Sweetgreen open late?", `Rarely. The most common weeknight closing time is ${clock(sg.h.usualClose)}, and ${sg.h.past10}% of locations stay open past 10 PM.`],
+  ];
+  const ld = [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq.map(([q, a]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": a } })) }];
+  const table = (head, rows) => `<div class="tblwrap"><table class="tbl"><thead><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  return pageHead(title, desc, "late-night-food-deals", ld, EXPLAINER_TBL_CSS) + `
+  <div class="date">Store hours read ${esc(built)}</div>
+  <h1>Healthy Food Open Late</h1>
+  <p class="answer">Most healthier chains close by 9 or 10 PM. The main exception is <strong>Chipotle: ${chip.h.past10}% of its restaurants stay open past 10 PM</strong>, most until ${clock(chip.h.usualClose)}. We counted the posted closing times of ${total} restaurants to rank the rest.</p>
+  <h2 style="font-size:19px;margin:24px 2px 4px">Restaurants, most often open late first</h2>
+  ${table(["Chain", "Usual close", "Open past 10 PM", "Past 11 PM", "Past 10 PM Fri or Sat", "What to order"], eat.map(r => [link(r.name), clock(r.h.usualClose), p(r.h.past10), p(r.h.past11), p(r.h.weekendPast10), esc(r.order)]))}
+  <p class="tblnote">Share of each chain's locations. Closing times are for weeknights (Wednesday).</p>
+  <h2 style="font-size:19px;margin:24px 2px 4px">Grocery stores open late</h2>
+  <p class="tag">After 11 PM, a grocery store is usually the healthiest thing open. The hot bar and sushi counter stop earlier than the store does, so expect packaged salads, fruit, yogurt and whatever sushi is left in the case.</p>
+  ${table(["Store", "Usual close", "Open to midnight or later", "Open past 10 PM"], shops.map(r => [link(r.name), clock(r.h.usualClose), p(r.h.midnight), p(r.h.past10)]))}
+  <div class="faq"><h2 style="font-size:19px;margin:24px 2px 4px">Questions people ask</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}</div>
+  <h2 style="font-size:19px;margin:26px 2px 8px">Today's top deals</h2>
+  <div class="grid">${groupCards([...deals].sort((a, b) => (b.value || 0) - (a.value || 0)).slice(0, 6))}</div>
+  <div class="note">Where the numbers come from: opening hours that each chain publishes in its own store finder, collected by the open All The Places project and counted by DailyBite in ${esc(built)}. Hours change and holidays differ, so check your store before you go.</div>
+  ${EXPLAINER_NAV}
+  ${GUIDES_NAV}
+  ${REWARDS_NAV}
+` + PAGE_FOOT;
+}
+
 // One page for the week (owner request, 2026-09-08): the seven day-of-week pages were
 // near-duplicates that Google left in "discovered, not indexed"; they now redirect here.
 function byDayPage(deals) {
-  const title = "Food Deals by Day of the Week: Sushi Wednesday, $5 Friday, Taco Tuesday & More (2026)";
+  const title = "Food Deals by Day of the Week: Sushi Wednesday, $5 Friday, Taco Tuesday & More (" + iso.slice(0, 4) + ")";
   const desc = `Which healthy food deals repeat on which weekday: Wednesday sushi days at Publix, Sprouts and Kroger, $5 Friday at Safeway and $6 Zenshi rolls at Harris Teeter, Taco Tuesdaze at Tijuana Flats, and what refreshes on Mondays. Updated ${prettyDate}.`;
   const sections = DAYS.map((day, i) => {
     const cap = day[0].toUpperCase() + day.slice(1);
@@ -2260,6 +2334,7 @@ function main() {
   const REPORT = loadReport();
   if (REPORT) { writeFileSync(join(root, `${REPORT_SLUG}.html`), reportPage(REPORT)); console.log(`Built ${REPORT_SLUG}.html (${REPORT.days} days, ${REPORT.listings} listings).`); }
   writeFileSync(join(root, "food-deals-by-day.html"), byDayPage(deals));
+  { const late = lateNightPage(deals); if (late) writeFileSync(join(root, "late-night-food-deals.html"), late); else console.log("Late-night guide kept as is: store hours missing."); }
   if (mealsOn) {
     writeFileSync(join(root, "meals.json"), JSON.stringify({ updated: MEALS.updated, note: "Nutrition is from official chain sources; prices are typical and vary by location. protein_per_dollar = protein / price.", meals: MEALS.meals }, null, 2) + "\n");
     writeFileSync(join(root, "cheap-healthy-meals.html"), mealsPage(MEALS.meals, MEALS.updated));
