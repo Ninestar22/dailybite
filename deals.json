@@ -1,6 +1,6 @@
 {
   "updated": "2027-01-01",
-  "updatedAt": "2027-01-01T11:06:52.130Z",
+  "updatedAt": "2027-01-01T20:07:13.754Z",
   "deals": [
     {
       "brand": "Rubio's Coastal Grill",
@@ -213,26 +213,6 @@
       "expires_on": "2027-01-05",
       "verified_on": "2027-01-01",
       "id": "83dd192c",
-      "isNew": false,
-      "endingSoon": false
-    },
-    {
-      "tags": [],
-      "best": false,
-      "cat": "Sandwiches",
-      "brand": "Safeway",
-      "color": "#e31837",
-      "ic": "SF",
-      "deal": "$9.99 Super Sub, Enough for Two",
-      "desc": "Safeway and Albertsons through Jan. 5: large ready-made subs, usually $13.49, with a free for U account.",
-      "value": 4,
-      "expires": "Through Jan. 5, 2027",
-      "url": "https://www.safeway.com/weeklyad",
-      "region": "Washington state only",
-      "est_savings": 3.5,
-      "expires_on": "2027-01-05",
-      "verified_on": "2027-01-01",
-      "id": "0d327430",
       "isNew": false,
       "endingSoon": false
     },
@@ -486,6 +466,70 @@
       "expires_on": null,
       "verified_on": "2027-01-01",
       "id": "dc1705e8"
+    },
+    {
+      "brand": "Noodles & Company",
+      "cat": "Noodles",
+      "color": "#8dc63f",
+      "ic": "N",
+      "deal": "Free Side with Any Entree Today",
+      "desc": "Order ahead online or in app; free side with a regular entree today only.",
+      "tags": [
+        "app"
+      ],
+      "value": 3,
+      "expires": "Today only, January 1, 2027",
+      "url": "https://www.noodles.com/coupons",
+      "est_savings": 3,
+      "id": "285b92e4",
+      "isNew": true,
+      "endingSoon": false,
+      "expires_on": "2027-01-01",
+      "verified_on": "2027-01-01",
+      "region": "National",
+      "best": false
+    },
+    {
+      "brand": "Pei Wei",
+      "cat": "Asian",
+      "color": "#c8102e",
+      "ic": "P",
+      "deal": "27% Off Orders of $15 or More",
+      "desc": "Apply in the Pei Wei Rewards app or online at checkout.",
+      "tags": [
+        "app"
+      ],
+      "value": 4,
+      "expires": "Through January 3, 2027",
+      "url": "https://order.peiwei.com/account/rewards",
+      "est_savings": 4,
+      "id": "a130357a",
+      "isNew": true,
+      "endingSoon": true,
+      "expires_on": "2027-01-03",
+      "verified_on": "2027-01-01",
+      "region": "National",
+      "best": false
+    },
+    {
+      "tags": [],
+      "best": false,
+      "cat": "Sandwiches",
+      "brand": "Safeway",
+      "color": "#e31837",
+      "ic": "SF",
+      "deal": "$9.99 Super Sub, Enough for Two",
+      "desc": "Safeway and Albertsons through Jan. 5: large ready-made subs, usually $13.49, with a free for U account.",
+      "value": 4,
+      "expires": "Through Jan. 5, 2027",
+      "url": "https://www.safeway.com/weeklyad",
+      "region": "Washington state only",
+      "est_savings": 3.5,
+      "isNew": false,
+      "endingSoon": false,
+      "expires_on": "2027-01-05",
+      "verified_on": "2027-01-01",
+      "id": "0d327430"
     }
   ]
 }
