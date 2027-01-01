@@ -18,7 +18,7 @@
       "fulfillment": "pickup or delivery",
       "id": "cf845f6f",
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2027-01-01",
       "verified_on": "2027-01-01",
       "best": false
@@ -130,7 +130,7 @@
       "verified_on": "2027-01-01",
       "id": "20de0dc5",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "tags": [
@@ -152,7 +152,7 @@
       "verified_on": "2027-01-01",
       "id": "e63dbf6b",
       "isNew": false,
-      "endingSoon": true
+      "endingSoon": false
     },
     {
       "tags": [
@@ -333,7 +333,7 @@
       "region": "Florida only",
       "est_savings": 3.01,
       "isNew": true,
-      "endingSoon": true,
+      "endingSoon": false,
       "expires_on": "2027-01-01",
       "verified_on": "2027-01-01",
       "id": "f5ee9306"
