@@ -3,27 +3,6 @@
   "updatedAt": "2027-01-01T20:07:13.754Z",
   "deals": [
     {
-      "brand": "Rubio's Coastal Grill",
-      "cat": "Mexican",
-      "color": "#00a19a",
-      "ic": "R",
-      "deal": "2 Entrees for $20 (Code NEWYR)",
-      "desc": "Get 2 entrees for $20 with code NEWYR at checkout online or in the app. New Year offer, today only.",
-      "tags": [],
-      "value": 3,
-      "expires": "Through January 1, 2027",
-      "url": "https://www.rubios.com/menu",
-      "region": "CA, AZ & NV",
-      "est_savings": 3,
-      "fulfillment": "pickup or delivery",
-      "id": "cf845f6f",
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2027-01-01",
-      "verified_on": "2027-01-01",
-      "best": false
-    },
-    {
       "brand": "Smoothie King",
       "cat": "Smoothies",
       "color": "#ed1c24",
@@ -111,48 +90,6 @@
       "id": "7363f12a",
       "isNew": false,
       "endingSoon": true
-    },
-    {
-      "brand": "Publix",
-      "cat": "Sandwiches",
-      "color": "#3d8a3a",
-      "ic": "PX",
-      "deal": "$9.49 Whole Boar's Head Turkey Sub",
-      "desc": "A whole turkey sub with your choice of cheese and toppings, up to $2 off. Enough for two meals. At the deli or order ahead.",
-      "tags": [],
-      "value": 3,
-      "expires": "Through Jan. 1, 2027",
-      "url": "https://www.publix.com/savings/weekly-ad/deli",
-      "best": false,
-      "region": "Florida only",
-      "est_savings": 2,
-      "expires_on": "2027-01-01",
-      "verified_on": "2027-01-01",
-      "id": "20de0dc5",
-      "isNew": false,
-      "endingSoon": false
-    },
-    {
-      "tags": [
-        "app"
-      ],
-      "best": true,
-      "cat": "Asian",
-      "brand": "Teriyaki Madness",
-      "color": "#e4002b",
-      "ic": "TM",
-      "deal": "20% Off Orders of $20 or More",
-      "desc": "Through Jan. 1 with a free Mad Rewards account. Teriyaki chicken, salmon or tofu bowls with rice and stir-fried vegetables.",
-      "value": 4,
-      "expires": "Through Jan. 1, 2027",
-      "url": "https://teriyakimadness.com/",
-      "region": "30+ states (West, Mountain, Midwest & South)",
-      "est_savings": 4,
-      "expires_on": "2027-01-01",
-      "verified_on": "2027-01-01",
-      "id": "e63dbf6b",
-      "isNew": false,
-      "endingSoon": false
     },
     {
       "tags": [
@@ -297,26 +234,6 @@
       "expires_on": null,
       "verified_on": "2027-01-01",
       "id": "1226a324"
-    },
-    {
-      "brand": "Fresco y Más",
-      "cat": "Deli",
-      "color": "#c8102e",
-      "ic": "F",
-      "deal": "$9.98 Baked Fish and Two Sides",
-      "desc": "Friday's hot counter special at Fresco y Más stores in South and Central Florida. Up to $3.01 off. No coupon needed.",
-      "tags": [],
-      "value": 4,
-      "expires": "Friday, Jan. 1, 2027 only",
-      "url": "https://www.frescoymas.com/weekly-ad",
-      "best": false,
-      "region": "Florida only",
-      "est_savings": 3.01,
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2027-01-01",
-      "verified_on": "2027-01-01",
-      "id": "f5ee9306"
     },
     {
       "brand": "Torchy's Tacos",
@@ -468,28 +385,6 @@
       "id": "dc1705e8"
     },
     {
-      "brand": "Noodles & Company",
-      "cat": "Noodles",
-      "color": "#8dc63f",
-      "ic": "N",
-      "deal": "Free Side with Any Entree Today",
-      "desc": "Order ahead online or in app; free side with a regular entree today only.",
-      "tags": [
-        "app"
-      ],
-      "value": 3,
-      "expires": "Today only, January 1, 2027",
-      "url": "https://www.noodles.com/coupons",
-      "est_savings": 3,
-      "id": "285b92e4",
-      "isNew": true,
-      "endingSoon": false,
-      "expires_on": "2027-01-01",
-      "verified_on": "2027-01-01",
-      "region": "National",
-      "best": false
-    },
-    {
       "brand": "Pei Wei",
       "cat": "Asian",
       "color": "#c8102e",
@@ -509,7 +404,7 @@
       "expires_on": "2027-01-03",
       "verified_on": "2027-01-01",
       "region": "National",
-      "best": false
+      "best": true
     },
     {
       "tags": [],
